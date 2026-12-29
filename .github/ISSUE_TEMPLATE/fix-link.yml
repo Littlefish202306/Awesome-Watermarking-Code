@@ -1,0 +1,13 @@
+name: "🔗 Broken / wrong link / 链接失效或错误"
+description: Report a dead repository, wrong paper link or wrong metadata
+title: "[Fix] "
+labels: ["fix"]
+body:
+  - type: input
+    id: entry
+    attributes: { label: Which entry? / 哪个条目 }
+    validations: { required: true }
+  - type: textarea
+    id: problem
+    attributes: { label: What is wrong and what is the correct info? / 问题与正确信息 }
+    validations: { required: true }

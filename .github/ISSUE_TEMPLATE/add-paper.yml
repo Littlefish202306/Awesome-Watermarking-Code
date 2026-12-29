@@ -1,0 +1,42 @@
+name: "📄 Add a paper / 推荐论文"
+description: Suggest a watermarking paper that has public code
+title: "[Paper] "
+labels: ["new paper"]
+body:
+  - type: input
+    id: title
+    attributes: { label: Paper title / 论文标题 }
+    validations: { required: true }
+  - type: input
+    id: paper
+    attributes: { label: Paper link (arXiv / venue) / 论文链接 }
+    validations: { required: true }
+  - type: input
+    id: code
+    attributes: { label: Code link / 代码链接 }
+    validations: { required: true }
+  - type: input
+    id: venue
+    attributes: { label: Venue & year / 会议或期刊及年份, placeholder: "e.g. ICLR 2025" }
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category / 类别
+      options:
+        - LLM / Text
+        - Image (post-hoc)
+        - Diffusion / Generative model
+        - Audio & Speech
+        - Video
+        - Model / Dataset watermark & fingerprint
+        - 3D / Traditional / Other
+  - type: checkboxes
+    id: official
+    attributes:
+      label: Code status / 代码情况
+      options:
+        - label: Official implementation by the authors / 作者官方实现
+        - label: Pretrained weights available / 提供预训练权重
+  - type: textarea
+    id: notes
+    attributes: { label: Notes (reproduction tips, gotchas) / 备注（复现经验、注意事项） }

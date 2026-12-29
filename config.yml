@@ -1,0 +1,9 @@
+# Repository settings
+repo: YOUR_GITHUB_ID/Awesome-Watermarking-Code   # <- change to your GitHub "owner/name"
+site_url: ""                                     # optional; default https://<owner>.github.io/<name>/
+readme_latest: 30                                # number of auto-tracked papers shown in README
+
+tracker:
+  days: 14            # weekly job looks back this many days (overlap is deduplicated)
+  max_results: 1000   # max arXiv results per run
+  max_entries: 1500   # cap of data/tracked.yaml

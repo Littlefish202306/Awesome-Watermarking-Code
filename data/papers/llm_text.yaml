@@ -1,0 +1,300 @@
+category: llm_text
+entries:
+- title: A Watermark for Large Language Models
+  arxiv: '2301.10226'
+  venue: ICML
+  year: 2023
+  code: https://github.com/jwkirchenbauer/lm-watermarking
+  framework: PyTorch
+  type: Decoding-time (logit bias)
+  tags: [KGW, green-red list, zero-bit]
+- title: On the Reliability of Watermarks for Large Language Models
+  arxiv: '2306.04634'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/jwkirchenbauer/lm-watermarking
+  framework: PyTorch
+  type: Decoding-time (logit bias)
+  tags: [KGW, robustness, paraphrase]
+- title: Provable Robust Watermarking for AI-Generated Text
+  arxiv: '2306.17439'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/XuandongZhao/Unigram-Watermark
+  framework: PyTorch
+  type: Decoding-time (logit bias)
+  tags: [Unigram, provable]
+- title: Robust Distortion-free Watermarks for Language Models
+  arxiv: '2307.15593'
+  venue: TMLR
+  year: 2024
+  code: https://github.com/jthickstun/watermark
+  framework: PyTorch
+  type: Sampling-based (distortion-free)
+  tags: [EXP-edit, ITS, Levenshtein]
+- title: Unbiased Watermark for Large Language Models
+  arxiv: '2310.10669'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/xiaoniu-578fa6bff964d005/UnbiasedWatermark
+  framework: PyTorch
+  type: Sampling-based (distortion-free)
+  tags: [unbiased, reweight]
+- title: 'A Resilient and Accessible Distribution-Preserving Watermark for Large Language Models'
+  arxiv: '2310.07710'
+  venue: ICML
+  year: 2024
+  code: https://github.com/yihwu/DiPmark
+  framework: PyTorch
+  type: Sampling-based (distortion-free)
+  tags: [DiPmark]
+- title: 'GumbelSoft: Diversified Language Model Watermarking via the GumbelMax-trick'
+  arxiv: '2402.12948'
+  venue: ACL
+  year: 2024
+  code: https://github.com/PorUna-byte/Gumbelsoft
+  framework: PyTorch
+  type: Sampling-based (distortion-free)
+  tags: [Gumbel-max, diversity]
+- title: A Semantic Invariant Robust Watermark for Large Language Models
+  arxiv: '2310.06356'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/THU-BPM/Robust_Watermark
+  framework: PyTorch
+  type: Semantic / sentence-level
+  tags: [SIR, semantic, paraphrase-robust]
+- title: An Unforgeable Publicly Verifiable Watermark for Large Language Models
+  arxiv: '2307.16230'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/THU-BPM/unforgeable_watermark
+  framework: PyTorch
+  type: Publicly verifiable
+  tags: [UPV, public detection]
+- title: 'SemStamp: A Semantic Watermark with Paraphrastic Robustness for Text Generation'
+  arxiv: '2310.03991'
+  venue: NAACL
+  year: 2024
+  code: https://github.com/abehou/SemStamp
+  framework: PyTorch
+  type: Semantic / sentence-level
+  tags: [LSH, sentence-level]
+- title: 'k-SemStamp: A Clustering-Based Semantic Watermark for Detection of Machine-Generated Text'
+  arxiv: '2402.11399'
+  venue: ACL Findings
+  year: 2024
+  code: https://github.com/abehou/SemStamp
+  framework: PyTorch
+  type: Semantic / sentence-level
+  tags: [k-means, sentence-level]
+- title: 'Can Watermarks Survive Translation? On the Cross-lingual Consistency of Text Watermark for Large Language Models'
+  arxiv: '2402.14007'
+  venue: ACL
+  year: 2024
+  code: https://github.com/zwhe99/X-SIR
+  framework: PyTorch
+  type: Semantic / sentence-level
+  tags: [X-SIR, cross-lingual, CWRA attack]
+- title: Who Wrote this Code? Watermarking for Code Generation
+  arxiv: '2305.15060'
+  venue: ACL
+  year: 2024
+  code: https://github.com/hongcheki/sweet-watermark
+  framework: PyTorch
+  type: Low-entropy / code
+  tags: [SWEET, code, entropy threshold]
+- title: An Entropy-based Text Watermarking Detection Method
+  arxiv: '2403.13485'
+  venue: ACL
+  year: 2024
+  code: https://github.com/luyijian3/EWD
+  framework: PyTorch
+  type: Low-entropy / code
+  tags: [EWD, detection]
+- title: Token-Specific Watermarking with Enhanced Detectability and Semantic Coherence for Large Language Models
+  arxiv: '2402.18059'
+  venue: ICML
+  year: 2024
+  code: https://github.com/mignonjia/TS_watermark
+  framework: PyTorch
+  type: Decoding-time (logit bias)
+  tags: [TS-watermark, multi-objective]
+- title: Towards Codable Watermarking for Injecting Multi-bits Information to LLMs
+  arxiv: '2307.15992'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/lancopku/codable-watermarking-for-llm
+  framework: PyTorch
+  type: Multi-bit
+  tags: [Balance-Marking, multi-bit]
+- title: 'Advancing Beyond Identification: Multi-bit Watermark for Large Language Models'
+  arxiv: '2308.00221'
+  venue: NAACL
+  year: 2024
+  code: https://github.com/bangawayoo/mb-lm-watermarking
+  framework: PyTorch
+  type: Multi-bit
+  tags: [MPAC, multi-bit]
+- title: Robust Multi-bit Natural Language Watermarking through Invariant Features
+  arxiv: '2305.01904'
+  venue: ACL
+  year: 2023
+  code: https://github.com/bangawayoo/nlp-watermarking
+  framework: PyTorch
+  type: Post-hoc (edit-based)
+  tags: [lexical substitution, multi-bit]
+- title: 'REMARK-LLM: A Robust and Efficient Watermarking Framework for Generative Large Language Models'
+  arxiv: '2310.12362'
+  venue: USENIX Security
+  year: 2024
+  code: https://github.com/ruisizhang123/REMARK-LLM
+  framework: PyTorch
+  type: Multi-bit
+  tags: [learning-based, multi-bit]
+- title: 'Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding'
+  arxiv: '2009.03015'
+  venue: IEEE S&P
+  year: 2021
+  code: https://github.com/S-Abdelnabi/awt
+  framework: PyTorch
+  type: Post-hoc (edit-based)
+  tags: [AWT, learning-based]
+- title: 'PostMark: A Robust Blackbox Watermark for Large Language Models'
+  arxiv: '2406.14517'
+  venue: EMNLP
+  year: 2024
+  code: https://github.com/lilakk/PostMark
+  framework: PyTorch
+  type: Post-hoc (edit-based)
+  tags: [black-box, post-hoc]
+- title: 'Waterfall: Framework for Robust and Scalable Text Watermarking and Provenance for LLMs'
+  arxiv: '2407.04411'
+  venue: EMNLP
+  year: 2024
+  code: https://github.com/aoi3142/Waterfall
+  framework: PyTorch
+  type: Post-hoc (edit-based)
+  tags: [paraphrase-based, scalable]
+- title: Three Bricks to Consolidate Watermarks for Large Language Models
+  arxiv: '2308.00113'
+  venue: WIFS
+  year: 2023
+  code: https://github.com/facebookresearch/three_bricks
+  framework: PyTorch
+  type: Detection / statistical test
+  tags: [p-value, multi-bit]
+- title: Scalable watermarking for identifying large language model outputs
+  paper: https://www.nature.com/articles/s41586-024-08025-4
+  venue: Nature
+  year: 2024
+  code: https://github.com/google-deepmind/synthid-text
+  framework: JAX / PyTorch
+  type: Sampling-based (distortion-free)
+  tags: [SynthID-Text, tournament sampling, production]
+  note: Also integrated in HuggingFace transformers (SynthIDTextWatermarkingConfig).
+- title: 'WaterSeeker: Pioneering Efficient Detection of Watermarked Segments in Large Documents'
+  arxiv: '2409.05112'
+  venue: NAACL Findings
+  year: 2025
+  code: https://github.com/THU-BPM/WaterSeeker
+  framework: PyTorch
+  type: Detection / statistical test
+  tags: [segment detection, long documents]
+- title: Watermarking LLMs with Weight Quantization
+  arxiv: '2310.11237'
+  venue: EMNLP Findings
+  year: 2023
+  code: https://github.com/Twilight92z/Quantize-Watermark
+  framework: PyTorch
+  type: Model-weight watermark
+  tags: [quantization, open-source LLM]
+- title: Watermarking Makes Language Models Radioactive
+  arxiv: '2402.14904'
+  venue: NeurIPS
+  year: 2024
+  code: https://github.com/facebookresearch/radioactive-watermark
+  framework: PyTorch
+  type: Radioactivity / distillation
+  tags: [radioactivity, contamination]
+- title: On the Learnability of Watermarks for Language Models
+  arxiv: '2312.04469'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/chenchenygu/watermark-learnability
+  framework: PyTorch
+  type: Radioactivity / distillation
+  tags: [distillation, learnability]
+- title: 'Can LLM Watermarks Robustly Prevent Unauthorized Knowledge Distillation?'
+  arxiv: '2502.11598'
+  venue: ACL
+  year: 2025
+  code: https://github.com/THU-BPM/Watermark-Radioactivity-Attack
+  framework: PyTorch
+  type: Radioactivity / distillation
+  tags: [distillation, attack]
+- title: Watermark Stealing in Large Language Models
+  arxiv: '2402.19361'
+  venue: ICML
+  year: 2024
+  code: https://github.com/eth-sri/watermark-stealing
+  framework: PyTorch
+  type: Attack
+  tags: [spoofing, scrubbing]
+- title: Black-Box Detection of Language Model Watermarks
+  arxiv: '2405.20777'
+  venue: ICLR
+  year: 2025
+  code: https://github.com/eth-sri/watermark-detection
+  framework: PyTorch
+  type: Attack
+  tags: [watermark presence detection]
+- title: 'Watermarks in the Sand: Impossibility of Strong Watermarking for Generative Models'
+  arxiv: '2311.04378'
+  venue: ICML
+  year: 2024
+  code: https://github.com/hlzhang109/impossibility-watermark
+  framework: PyTorch
+  type: Attack
+  tags: [random walk, impossibility]
+- title: Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense
+  arxiv: '2303.13408'
+  venue: NeurIPS
+  year: 2023
+  code: https://github.com/martiansideofthemoon/ai-detection-paraphrases
+  framework: PyTorch
+  type: Attack
+  tags: [DIPPER, paraphrase attack]
+- title: 'Ward: Provable RAG Dataset Inference via LLM Watermarks'
+  arxiv: '2410.03537'
+  venue: ICLR
+  year: 2025
+  code: https://github.com/eth-sri/ward
+  framework: PyTorch
+  type: Radioactivity / distillation
+  tags: [RAG, dataset inference]
+- title: 'MarkLLM: An Open-Source Toolkit for LLM Watermarking'
+  arxiv: '2405.10051'
+  venue: EMNLP Demo
+  year: 2024
+  code: https://github.com/THU-BPM/MarkLLM
+  framework: PyTorch
+  type: Toolkit / benchmark
+  tags: [toolkit, KGW, Unigram, SWEET, UPV, SIR, EXP, SynthID, ...]
+  note: Recommended starting point - unified implementations of 15+ LLM watermark algorithms with evaluation pipelines.
+- title: 'MarkMyWords: Analyzing and Evaluating Language Model Watermarks'
+  arxiv: '2312.00273'
+  venue: SaTML
+  year: 2025
+  code: https://github.com/wagner-group/MarkMyWords
+  framework: PyTorch
+  type: Toolkit / benchmark
+  tags: [benchmark]
+- title: 'WaterBench: Towards Holistic Evaluation of Watermarks for Large Language Models'
+  arxiv: '2311.07138'
+  venue: ACL
+  year: 2024
+  code: https://github.com/THU-KEG/WaterBench
+  framework: PyTorch
+  type: Toolkit / benchmark
+  tags: [benchmark]

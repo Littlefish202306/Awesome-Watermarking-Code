@@ -1,0 +1,114 @@
+category: model_data
+entries:
+- title: Embedding Watermarks into Deep Neural Networks
+  arxiv: '1701.04082'
+  venue: ICMR
+  year: 2017
+  code: https://github.com/yu4u/dnn-watermark
+  framework: Keras
+  type: White-box (weight) watermark
+  tags: [weight regularizer]
+- title: 'Turning Your Weakness Into a Strength: Watermarking Deep Neural Networks by Backdooring'
+  arxiv: '1802.04633'
+  venue: USENIX Security
+  year: 2018
+  code: https://github.com/adiyoss/WatermarkNN
+  framework: PyTorch
+  type: Black-box (backdoor) watermark
+  tags: [backdoor, trigger set]
+- title: 'Rethinking Deep Neural Network Ownership Verification: Embedding Passports to Defeat Ambiguity Attacks'
+  arxiv: '1909.07830'
+  venue: NeurIPS
+  year: 2019
+  code: https://github.com/kamwoh/DeepIPR
+  framework: PyTorch
+  type: White-box (weight) watermark
+  tags: [passport, ambiguity attack]
+- title: Entangled Watermarks as a Defense against Model Extraction
+  arxiv: '2002.12200'
+  venue: USENIX Security
+  year: 2021
+  code: https://github.com/cleverhans-lab/entangled-watermark
+  framework: TensorFlow
+  type: Black-box (backdoor) watermark
+  tags: [EWE, model extraction]
+- title: 'Dataset Inference: Ownership Resolution in Machine Learning'
+  arxiv: '2104.10706'
+  venue: ICLR
+  year: 2021
+  code: https://github.com/cleverhans-lab/dataset-inference
+  framework: PyTorch
+  type: Fingerprinting
+  tags: [model stealing, ownership]
+- title: 'SoK: How Robust is Image Classification Deep Neural Network Watermarking?'
+  arxiv: '2108.04974'
+  venue: IEEE S&P
+  year: 2022
+  code: https://github.com/dnn-security/Watermark-Robustness-Toolbox
+  framework: PyTorch
+  type: Toolkit / benchmark
+  tags: [toolbox, removal attacks]
+- title: 'Radioactive data: tracing through training'
+  arxiv: '2002.00937'
+  venue: ICML
+  year: 2020
+  code: https://github.com/facebookresearch/radioactive_data
+  framework: PyTorch
+  type: Dataset watermark
+  tags: [radioactive data, dataset ownership]
+- title: 'Untargeted Backdoor Watermark: Towards Harmless and Stealthy Dataset Copyright Protection'
+  arxiv: '2210.00875'
+  venue: NeurIPS
+  year: 2022
+  code: https://github.com/THUYimingLi/Untargeted_Backdoor_Watermark
+  framework: PyTorch
+  type: Dataset watermark
+  tags: [UBW, dataset ownership verification]
+- title: Black-box Dataset Ownership Verification via Backdoor Watermarking
+  arxiv: '2209.06015'
+  venue: IEEE TIFS
+  year: 2023
+  code: https://github.com/THUYimingLi/DVBW
+  framework: PyTorch
+  type: Dataset watermark
+  tags: [DVBW]
+- title: 'Domain Watermark: Effective and Harmless Dataset Copyright Protection is Closed at Hand'
+  arxiv: '2310.14942'
+  venue: NeurIPS
+  year: 2023
+  code: https://github.com/JunfengGo/Domain-Watermark
+  framework: PyTorch
+  type: Dataset watermark
+  tags: [harmless]
+- title: 'MOVE: Effective and Harmless Ownership Verification via Embedded External Features'
+  arxiv: '2208.02820'
+  venue: arXiv
+  year: 2022
+  code: https://github.com/THUYimingLi/MOVE
+  framework: PyTorch
+  type: Fingerprinting
+  tags: [external features]
+- title: 'Are You Copying My Model? Protecting the Copyright of Large Language Models for EaaS via Backdoor Watermark'
+  arxiv: '2305.10036'
+  venue: ACL
+  year: 2023
+  code: https://github.com/yjw1029/EmbMarker
+  framework: PyTorch
+  type: Black-box (backdoor) watermark
+  tags: [EmbMarker, embedding-as-a-service]
+- title: Instructional Fingerprinting of Large Language Models
+  arxiv: '2401.12255'
+  venue: NAACL
+  year: 2024
+  code: https://github.com/cnut1648/Model-Fingerprint
+  framework: PyTorch
+  type: Fingerprinting
+  tags: [LLM fingerprint, instruction tuning]
+- title: 'HuRef: HUman-REadable Fingerprint for Large Language Models'
+  arxiv: '2312.04828'
+  venue: NeurIPS
+  year: 2024
+  code: https://github.com/LUMIA-Group/HuRef
+  framework: PyTorch
+  type: Fingerprinting
+  tags: [LLM fingerprint, training-free]

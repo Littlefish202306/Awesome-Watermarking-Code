@@ -1,0 +1,25 @@
+category: other
+entries:
+- title: 'CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields'
+  arxiv: '2307.11526'
+  venue: ICCV
+  year: 2023
+  code: https://github.com/luo-ziyuan/CopyRNeRF
+  framework: PyTorch
+  type: 3D / NeRF
+  tags: [NeRF]
+- title: invisible-watermark (DWT-DCT / DWT-DCT-SVD / RivaGAN)
+  venue: Tool
+  year: 2020
+  code: https://github.com/ShieldMnt/invisible-watermark
+  framework: Python / OpenCV
+  type: Traditional (frequency domain)
+  tags: [DWT, DCT, SVD, used by Stable Diffusion]
+  note: Default watermark library used in the original Stable Diffusion release.
+- title: blind_watermark (DWT-DCT-SVD blind watermarking)
+  venue: Tool
+  year: 2019
+  code: https://github.com/guofei9987/blind_watermark
+  framework: Python / NumPy
+  type: Traditional (frequency domain)
+  tags: [DWT, DCT, SVD, pip package]

@@ -1,0 +1,34 @@
+name: Verify Links & Refresh Stars
+
+on:
+  schedule:
+    - cron: "0 2 1 * *"   # monthly
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - name: Verify arXiv IDs and GitHub repos
+        env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
+        run: |
+          python scripts/verify.py --include-tracked | tee verify.log
+          { echo '## Verification report'; echo '```'; tail -n 80 verify.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Rebuild & commit
+        run: |
+          python scripts/build.py
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/meta.json README.md README_zh.md TRACKED.md docs/data
+          git diff --cached --quiet || { git commit -m "chore: refresh stars / metadata [auto]"; git push; }
+      - name: Redeploy website
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run build.yml --ref main

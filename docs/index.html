@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Awesome Watermarking with Code</title>
+<meta name="description" content="Searchable collection of watermarking papers with open-source code: LLM text, image, diffusion, audio, video, model and dataset watermarking.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap head">
+    <div>
+      <h1>💧 Awesome Watermarking <span class="accent">with Code</span></h1>
+      <p class="sub" data-i18n="subtitle">Watermarking papers with open-source code — curated for reproducibility, auto-tracked weekly.</p>
+    </div>
+    <div class="head-actions">
+      <button id="lang" class="btn ghost">中文</button>
+      <a id="gh" class="btn" href="#" target="_blank" rel="noopener">★ GitHub</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="stats" id="stats"></section>
+
+  <nav class="tabs" id="tabs">
+    <button data-tab="curated" class="active" data-i18n="tabCurated">Curated</button>
+    <button data-tab="tracked" data-i18n="tabTracked">Latest (auto-tracked)</button>
+  </nav>
+
+  <section class="controls">
+    <input id="q" type="search" placeholder="Search title, author, tag, repo…" autocomplete="off">
+    <select id="fcat"></select>
+    <select id="ftype"></select>
+    <select id="fyear"></select>
+    <select id="sort">
+      <option value="year" data-i18n="sortYear">Newest first</option>
+      <option value="stars" data-i18n="sortStars">Most stars</option>
+      <option value="title" data-i18n="sortTitle">Title A–Z</option>
+    </select>
+    <label class="chk"><input type="checkbox" id="official"> <span data-i18n="officialOnly">Official code only</span></label>
+  </section>
+
+  <div class="chips" id="chips"></div>
+  <p class="count" id="count"></p>
+  <section id="list" class="list"></section>
+</main>
+
+<footer class="wrap">
+  <p data-i18n="footer">Data lives in <code>data/papers/*.yaml</code>. Missing a paper? Open an issue or PR.</p>
+  <p class="muted" id="updated"></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

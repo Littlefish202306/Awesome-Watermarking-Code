@@ -1,0 +1,140 @@
+category: image
+entries:
+- title: 'HiDDeN: Hiding Data With Deep Networks'
+  arxiv: '1807.09937'
+  venue: ECCV
+  year: 2018
+  code: https://github.com/ando-khachatryan/HiDDeN
+  official: false
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [HiDDeN, noise layers]
+  note: Widely used PyTorch re-implementation; the original Lua/Torch code is at https://github.com/jirenz/HiDDeN.
+- title: 'StegaStamp: Invisible Hyperlinks in Physical Photographs'
+  arxiv: '1904.05343'
+  venue: CVPR
+  year: 2020
+  code: https://github.com/tancik/StegaStamp
+  framework: TensorFlow
+  type: Encoder-decoder (post-hoc)
+  tags: [print-camera, physical]
+- title: 'MBRS: Enhancing Robustness of DNN-based Watermarking by Mini-Batch of Real and Simulated JPEG Compression'
+  arxiv: '2108.08211'
+  venue: ACM MM
+  year: 2021
+  code: https://github.com/jzyustc/MBRS
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [JPEG robustness]
+- title: Watermarking Images in Self-Supervised Latent Spaces
+  arxiv: '2112.09581'
+  venue: ICASSP
+  year: 2022
+  code: https://github.com/facebookresearch/ssl_watermarking
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [SSL, DINO, optimization-based]
+- title: 'Towards Blind Watermarking: Combining Invertible and Non-invertible Mechanisms'
+  arxiv: '2212.12678'
+  venue: ACM MM
+  year: 2022
+  code: https://github.com/rmpku/CIN
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [CIN, invertible]
+- title: 'SepMark: Deep Separable Watermarking for Unified Source Tracing and Deepfake Detection'
+  arxiv: '2305.06321'
+  venue: ACM MM
+  year: 2023
+  code: https://github.com/sh1newu/SepMark
+  framework: PyTorch
+  type: Proactive forensics
+  tags: [deepfake, semi-fragile]
+- title: 'RoSteALS: Robust Steganography using Autoencoder Latent Space'
+  arxiv: '2304.03400'
+  venue: CVPR Workshop
+  year: 2023
+  code: https://github.com/TuBui/RoSteALS
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [latent space, VQGAN]
+- title: 'TrustMark: Universal Watermarking for Arbitrary Resolution Images'
+  arxiv: '2311.18297'
+  venue: arXiv
+  year: 2023
+  code: https://github.com/adobe/trustmark
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [Adobe, C2PA, pip package]
+- title: 'EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection'
+  arxiv: '2312.08883'
+  venue: CVPR
+  year: 2024
+  code: https://github.com/xuanyuzhang21/EditGuard
+  framework: PyTorch
+  type: Proactive forensics
+  tags: [tamper localization]
+- title: Watermark Anything with Localized Messages
+  arxiv: '2411.07231'
+  venue: ICLR
+  year: 2025
+  code: https://github.com/facebookresearch/watermark-anything
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [WAM, localized, multiple watermarks]
+- title: 'InvisMark: Invisible and Robust Watermarking for AI-generated Image Provenance'
+  arxiv: '2411.07795'
+  venue: WACV
+  year: 2025
+  code: https://github.com/microsoft/InvisMark
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [high-resolution]
+- title: 'Robust Watermarking Using Generative Priors Against Image Editing: From Benchmarking to Advances'
+  arxiv: '2410.18775'
+  venue: ICLR
+  year: 2025
+  code: https://github.com/Shilin-LU/VINE
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [VINE, W-Bench, image editing]
+- title: 'Invisible Image Watermarks Are Provably Removable Using Generative AI'
+  arxiv: '2306.01953'
+  venue: NeurIPS
+  year: 2024
+  code: https://github.com/XuandongZhao/WatermarkAttacker
+  framework: PyTorch
+  type: Attack
+  tags: [regeneration attack]
+- title: 'Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks'
+  arxiv: '2310.00076'
+  venue: ICLR
+  year: 2024
+  code: https://github.com/mehrdadsaberi/watermark_robustness
+  framework: PyTorch
+  type: Attack
+  tags: [diffusion purification, spoofing]
+- title: 'UnMarker: A Universal Attack on Defensive Image Watermarking'
+  arxiv: '2405.08363'
+  venue: IEEE S&P
+  year: 2025
+  code: https://github.com/andrekassis/ai-watermark
+  framework: PyTorch
+  type: Attack
+  tags: [spectral attack]
+- title: Image Watermarks are Removable Using Controllable Regeneration from Clean Noise
+  arxiv: '2410.05470'
+  venue: ICLR
+  year: 2025
+  code: https://github.com/yepengliu/CtrlRegen
+  framework: PyTorch
+  type: Attack
+  tags: [CtrlRegen, regeneration]
+- title: 'WAVES: Benchmarking the Robustness of Image Watermarks'
+  arxiv: '2401.08573'
+  venue: ICML
+  year: 2024
+  code: https://github.com/umd-huang-lab/WAVES
+  framework: PyTorch
+  type: Toolkit / benchmark
+  tags: [benchmark]

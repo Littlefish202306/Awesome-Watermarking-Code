@@ -1,0 +1,26 @@
+category: video
+entries:
+- title: Robust Invisible Video Watermarking with Attention
+  arxiv: '1909.01285'
+  venue: arXiv
+  year: 2019
+  code: https://github.com/DAI-Lab/RivaGAN
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [RivaGAN, attention]
+- title: 'Video Seal: Open and Efficient Video Watermarking'
+  arxiv: '2412.09492'
+  venue: arXiv
+  year: 2024
+  code: https://github.com/facebookresearch/videoseal
+  framework: PyTorch
+  type: Encoder-decoder (post-hoc)
+  tags: [Meta, open-source, training code]
+- title: 'VideoShield: Regulating Diffusion-based Video Generation Models via Watermarking'
+  arxiv: '2501.14195'
+  venue: ICLR
+  year: 2025
+  code: https://github.com/hurunyi/VideoShield
+  framework: PyTorch
+  type: Initial-noise (semantic)
+  tags: [video diffusion, tamper localization, training-free]
