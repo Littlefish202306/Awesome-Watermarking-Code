@@ -38,6 +38,7 @@ CATS = ["cs.CR", "cs.CL", "cs.CV", "cs.LG", "cs.AI", "cs.MM", "cs.SD", "eess.AS"
 # keyword rules -> category (first match wins, evaluated on lower-cased title + abstract)
 RULES = [
     ("llm_text", r"diffusion language model|\bdllms?\b|masked diffusion lm"),
+    ("3d", r"nerf|radiance field|gaussian splatting|3dgs|\b3d (asset|model|scene|mesh|content)|\bmesh(es)?\b|point cloud"),
     ("video", r"\bvideo"),
     ("audio", r"\baudio|speech|voice|music|\bsound"),
     ("model_data", r"dataset (ownership|copyright|protection)|ownership verification|model (ownership|stealing|extraction|fingerprint)|"

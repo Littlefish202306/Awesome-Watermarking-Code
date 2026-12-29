@@ -1,47 +1,115 @@
 <div align="center">
 
-# 💧 Awesome Watermarking with Code（有代码的水印论文合集）
+<a href="https://your_github_id.github.io/Awesome-Watermarking-Code/"><img src="docs/assets/banner.svg" width="100%" alt="Awesome Watermarking with Code"></a>
 
-**只收录「开源了代码」的水印论文，面向复现，并自动追踪最新工作。**
+<h3>只收录「开源了代码」的水印论文 —— 面向复现，每周自动追踪最新工作。</h3>
 
-[![Website](https://img.shields.io/badge/🌐_网站-检索与筛选-blue)](https://your_github_id.github.io/Awesome-Watermarking-Code/)
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Website](https://img.shields.io/badge/🌐_网站-检索_·_筛选_·_演示-6366f1?style=for-the-badge)](https://your_github_id.github.io/Awesome-Watermarking-Code/)
+[![Watermark Lab](https://img.shields.io/badge/🧪_在线实验室-浏览器即玩-22d3ee?style=for-the-badge)](https://your_github_id.github.io/Awesome-Watermarking-Code/#lab)
+[![Videos](https://img.shields.io/badge/🎬_视频-26-e879f9?style=for-the-badge)](#-视频讲座科普与短视频)
+
+![papers](https://img.shields.io/badge/精选论文-116-22d3ee)
+![repos](https://img.shields.io/badge/代码仓库-114-818cf8)
+![stars](https://img.shields.io/badge/累计Star-32k-fbbf24)
+![tracked](https://img.shields.io/badge/自动追踪-157-e879f9)
 [![Track arXiv](https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code/actions/workflows/track.yml/badge.svg)](https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code/actions/workflows/track.yml)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
-[![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) | **简体中文**
 
-**96** 篇精选论文（均附代码，**94** 个代码仓库）· **157** 篇自动追踪的最新论文 · 更新于 2026-12-29
+**116** 篇精选论文（均附代码，**114** 个代码仓库）· **157** 篇自动追踪的最新论文 · 更新于 2026-12-29
 
 </div>
 
-## 为什么做这个仓库？
+## ✨ 为什么做这个仓库？
 
-很多水印论文难以复现：代码分散、非官方实现质量参差、仓库迁移或根本没有开源。本仓库：
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- **只收录有公开代码的论文**，并标注框架、是否官方实现、是否被统一工具包支持；
-- 🔎 **[检索网站](https://your_github_id.github.io/Awesome-Watermarking-Code/)**：全文搜索，按模态 / 方法类型 / 年份 / 会议筛选，按 GitHub Star 排序；
-- 🗂️ **结构化数据**：所有条目维护在 [`data/papers/*.yaml`](data/papers)，README 与网站均由脚本自动生成；
-- 🤖 **自动追踪**：[`track.yml`](.github/workflows/track.yml) 每周扫描 arXiv 与 Hugging Face Papers，自动将带代码的新论文加入「最新论文」列表并创建待整理 Issue；
-- 🩺 **链接体检**：[`verify.yml`](.github/workflows/verify.yml) 每月检查所有仓库与 arXiv 编号是否有效并刷新 Star 数。
+### 🔎 几秒找到代码
+**只收录有公开代码的论文**，标注会议、框架、是否官方实现、Star 数与复现备注，可在 **[网站](https://your_github_id.github.io/Awesome-Watermarking-Code/)** 上检索筛选。
 
-### 🚀 复现快速入口
+</td>
+<td width="50%" valign="top">
+
+### 🧪 亲手感受水印原理
+**[水印实验室](https://your_github_id.github.io/Awesome-Watermarking-Code/#lab)** 在浏览器里运行 KGW 红绿表文本水印与盲扩频图像水印 —— 嵌入、攻击、检测一气呵成。
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+### 🤖 不错过任何新工作
+GitHub Action 每周扫描 **arXiv + Hugging Face Papers**，自动把带代码的新水印论文加入[「最新论文」](#-最新带代码论文自动追踪)列表。
+
+</td>
+<td valign="top">
+
+### 🎬 学习与推广
+精选 B 站 / YouTube 上的**学术报告、科普讲解与短视频**，方便新同学入门，也方便向大众推广水印技术。
+
+</td>
+</tr>
+</table>
+
+## 🚀 复现快速入口
 
 | 研究方向 | 推荐从这个统一代码库入手 |
 |---|---|
 | 大模型文本水印（KGW、Unigram、SWEET、UPV、SIR、EXP、SynthID 等） | [THU-BPM/MarkLLM](https://github.com/THU-BPM/MarkLLM) |
 | 扩散模型图像/视频水印（Tree-Ring、Gaussian Shading、ROBIN、PRC 等） | [THU-BPM/MarkDiffusion](https://github.com/THU-BPM/MarkDiffusion) |
 | 图像水印鲁棒性评测 | [WAVES](https://github.com/umd-huang-lab/WAVES)、[W-Bench (VINE)](https://github.com/Shilin-LU/VINE) |
+| 视频 / 图像水印（含训练代码） | [facebookresearch/videoseal](https://github.com/facebookresearch/videoseal) |
 | 音频水印 | [AudioSeal](https://github.com/facebookresearch/audioseal)、[AudioMarkBench](https://github.com/mileskuo42/AudioMarkBench) |
+| 3D 高斯 / NeRF 水印 | [GuardSplat](https://github.com/NarcissusEx/GuardSplat)、[3D-GSW](https://github.com/kuai-lab/cvpr25_3D-GSW)、[CopyRNeRF](https://github.com/luo-ziyuan/CopyRNeRF-code) |
 | 模型水印去除攻击 | [Watermark-Robustness-Toolbox](https://github.com/dnn-security/Watermark-Robustness-Toolbox) |
 
 环境配置与常见坑见 [docs/REPRODUCTION.md](docs/REPRODUCTION.md)。
+
+## 📈 领域一览
+
+<p align="center"><img src="docs/assets/trend.svg" width="92%" alt="papers per year"></p>
+
+```mermaid
+mindmap
+  root((水印))
+    大模型文本
+      解码时 KGW / Unigram
+      无失真 EXP / SynthID
+      多比特
+      语义 / 句子级
+      放射性与蒸馏
+    图像
+      编解码器 HiDDeN / StegaStamp
+      局部水印 WAM
+      主动取证
+    生成模型
+      初始噪声 Tree-Ring / Gaussian Shading / PRC
+      微调 Stable Signature / AquaLoRA
+      自回归 token
+    音频与视频
+      AudioSeal / WavMark
+      Video Seal / VideoShield
+    3D
+      NeRF CopyRNeRF / StegaNeRF
+      3D 高斯 GuardSplat / 3D-GSW
+      网格与点云
+    模型与数据集
+      白盒权重
+      后门 / 触发集
+      指纹
+      数据集版权
+```
 
 ## 🆕 最新带代码论文（自动追踪）
 
 > 由脚本从 arXiv / Hugging Face Papers 自动发现，**尚未人工审核**（类别由关键词推断）。
 > 下表为最新部分，全部 157 篇见 [TRACKED.md](TRACKED.md)。欢迎通过 PR 帮忙整理归类！
+
+<details open><summary><b>最新</b></summary>
 
 | 日期 | 论文 | 代码 | 类别 |
 |:---:|---|---|:---:|
@@ -76,6 +144,50 @@
 | 2026-09-29 | [AutoMark: Enabling Autoresearch to Discover Better LLM Watermarks](https://arxiv.org/abs/2609.37310)<br><sub>Thibaud Gloaguen, Robin Staab, Martin Vechev</sub> | [eth-sri/automark](https://github.com/eth-sri/automark) | 📝 大语言模型 / 文本水印 |
 | 2026-09-27 | [CertMark: Distortion-Free Multi-Bit Watermarking with Certified Decoding](https://arxiv.org/abs/2609.33332)<br><sub>Paweł Batorski, Przemysław Spurek, Paul Swoboda</sub> | [Batorskq/CertMark](https://github.com/Batorskq/CertMark) | 📝 大语言模型 / 文本水印 |
 
+</details>
+
+## 🎬 视频：讲座、科普与短视频
+
+> 适合新同学入门，也适合向大众推广水印技术。做过相关视频？欢迎加入 [`data/videos.yaml`](data/videos.yaml)！
+
+<table>
+<tr><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1q8nf6JEo9"><img src="docs/assets/videos/BV1q8nf6JEo9.svg" width="100%" alt="AI水印到底藏哪了？"></a><br><sub><b>AI水印到底藏哪了？</b><br>隔壁的程序员老王</sub></td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV159ygBAENq"><img src="docs/assets/videos/BV159ygBAENq.svg" width="100%" alt="[FAI] 港科广 何海韵 | 分布信息嵌入：面向大语言模型水印的理论框架"></a><br><sub><b>[FAI] 港科广 何海韵 | 分布信息嵌入：面向大语言模型水印的理论框架</b><br>FAI-Seminar</sub></td><td width="33%" valign="top"><a href="https://www.bilibili.com/video/BV1We1UzVEYZ"><img src="docs/assets/videos/BV1We1UzVEYZ.svg" width="100%" alt="AI图片水印 到底藏哪了"></a><br><sub><b>AI图片水印 到底藏哪了</b><br>隔壁的程序员老王</sub></td></tr>
+<tr><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=9btDaOcfIMY"><img src="https://i.ytimg.com/vi/9btDaOcfIMY/mqdefault.jpg" width="100%" alt="SynthID: A tool for watermarking and identifying AI-generated content"></a><br><sub><b>SynthID: A tool for watermarking and identifying AI-generate</b><br>Google DeepMind</sub></td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=kVXp6UNVPTo"><img src="https://i.ytimg.com/vi/kVXp6UNVPTo/mqdefault.jpg" width="100%" alt="How Watermarks Track AI Generated Content - Computerphile"></a><br><sub><b>How Watermarks Track AI Generated Content - Computerphile</b><br>Computerphile</sub></td><td width="33%" valign="top"><a href="https://www.youtube.com/watch?v=h6j_ixGnpiY"><img src="https://i.ytimg.com/vi/h6j_ixGnpiY/mqdefault.jpg" width="100%" alt="How Image Watermarking Works - Computerphile"></a><br><sub><b>How Image Watermarking Works - Computerphile</b><br>Computerphile</sub></td></tr>
+</table>
+
+<details><summary>全部视频 (26)</summary>
+
+| | 视频 | 作者/频道 | 类型 | 说明 |
+|:-:|---|---|:-:|---|
+| 📺🇨🇳 | [AI水印到底藏哪了？](https://www.bilibili.com/video/BV1q8nf6JEo9) | 隔壁的程序员老王 | 科普 | 17 万+ 播放的 AI 水印科普，适合入门与转发。 |
+| 📺🇨🇳 | [[FAI] 港科广 何海韵 \| 分布信息嵌入：面向大语言模型水印的理论框架](https://www.bilibili.com/video/BV159ygBAENq) | FAI-Seminar | 学术报告 | 1 小时学术报告：大模型水印的统一理论框架。 |
+| 📺🇨🇳 | [AI图片水印 到底藏哪了](https://www.bilibili.com/video/BV1We1UzVEYZ) | 隔壁的程序员老王 | 科普 | 13 分钟讲清 AI 生成图片中的隐形水印藏在哪里。 |
+| ▶️🇬🇧 | [SynthID: A tool for watermarking and identifying AI-generated content](https://www.youtube.com/watch?v=9btDaOcfIMY) | Google DeepMind | 短视频 | 官方短片：SynthID 如何为图像/音频/视频/文本加不可见水印。 |
+| ▶️🇬🇧 | [How Watermarks Track AI Generated Content - Computerphile](https://www.youtube.com/watch?v=kVXp6UNVPTo) | Computerphile | 科普 | Computerphile 讲解生成式 AI 水印（如 SynthID）的嵌入与检测。 |
+| ▶️🇬🇧 | [How Image Watermarking Works - Computerphile](https://www.youtube.com/watch?v=h6j_ixGnpiY) | Computerphile | 科普 | 从 LSB 到带噪声层的深度编解码水印，并演示 TrustMark。 |
+| ▶️🇬🇧 | [Watermarking of Large Language Models](https://www.youtube.com/watch?v=2Kx9jbSMZqA) | Simons Institute for the Theory of Computing | 学术报告 | Scott Aaronson 讲解其在 OpenAI 设计的 Gumbel-max 文本水印方案。 |
+| 📺🇨🇳 | [大语言模型时代的数字水印技术](https://www.bilibili.com/video/BV1Qh1xY2E4y) | AI论文小小编 | 论文解读 | 大模型文本水印综述式讲解（14 分钟）。 |
+| 📺🇨🇳 | [Claude 如何给生成的文本加水印？](https://www.bilibili.com/video/BV1gcgP6sEb1) | 左顾右盼的豆腐 | 科普 | 以 Claude 为例讲解文本水印的嵌入方式。 |
+| 📺🇨🇳 | [Claude的隐形水印，换个模型重写就能洗掉吗？](https://www.bilibili.com/video/BV1p5uz6zEka) | 老高AI观察 | 短视频 | 改写攻击能否洗掉文本水印？5 分钟讨论。 |
+| 📺🇨🇳 | [AI前沿：数字水印、知识追踪和检索链增强生成](https://www.bilibili.com/video/BV1Z8FpeDEyN) | 爱可可-爱生活 | 论文解读 | 论文速递，介绍 GaussMark 结构化权重水印。 |
+| 📺🇨🇳 | [数字水印技术新进展](https://www.bilibili.com/video/BV1LxJzzqEFi) | 我变秃了但还没有变强 | 论文解读 | 深度学习数字水印的新进展梳理（16 分钟）。 |
+| 📺🇨🇳 | [“隐形水印”来了！AI代写一查便知](https://www.bilibili.com/video/BV1WKbS6WEy9) | 杜雨说AI | 短视频 | 6 分钟了解 AI 文本隐形水印与检测。 |
+| 📺🇨🇳 | [AI生成的内容能被识别吗？16分钟了解SynthID水印与局限](https://www.bilibili.com/video/BV1McUazkEtb) | AI龙小弟 | 科普 | SynthID 原理与局限。 |
+| 📺🇨🇳 | [Deepmind 隐形水印技术 SynthID](https://www.bilibili.com/video/BV16MhzzuEoS) | 零重力瓦力 | 短视频 | 2 分钟速览 SynthID。 |
+| 📺🇨🇳 | [【柴知道×阿里】这帧截图里隐藏了多少信息？视频数字水印如何改变你的生活？](https://www.bilibili.com/video/BV1mv411J77v) | 柴知道 | 短视频 | 动画科普视频数字水印的应用。 |
+| 📺🇨🇳 | [【图片、文字盲水印】一种肉眼无法看到的水印技术!!!](https://www.bilibili.com/video/BV1Cz4y1u7XN) | 云影同学yunyuv | 短视频 | 盲水印（频域）科普与演示。 |
+| ▶️🇬🇧 | [Ch(e)at GPT? - Computerphile](https://www.youtube.com/watch?v=XZJc1p6RE78) | Computerphile | 科普 | 通俗讲解大模型文本的统计水印思想。 |
+| ▶️🇬🇧 | [2023 Machine Learning Lab Public Lecture -- Scott Aaronson](https://www.youtube.com/watch?v=D4yiZcPthDI) | IFML | 学术报告 | AI 安全公开课，包含 LLM 输出水印的讨论。 |
+| ▶️🇬🇧 | [Watermarking LLMs to Fight Plagiarism with Tom Goldstein - 621](https://www.youtube.com/watch?v=QC6wXsusHjk) | The TWIML AI Podcast with Sam Charrington | 播客 | Tom Goldstein 访谈：KGW 红绿表水印及其鲁棒性。 |
+| ▶️🇬🇧 | [A Watermark for Large Language Models](https://www.youtube.com/watch?v=aVYD9AP3YSk) | Arize AI | 论文解读 | KGW（ICML 2023）论文精读。 |
+| ▶️🇬🇧 | [Watermarking AI Generated Text: Google DeepMind’s SynthID Explained](https://www.youtube.com/watch?v=xuwHKpouIyE) | BuzzRobot | 学术报告 | SynthID-Text 与锦标赛采样的技术讲解。 |
+| ▶️🇬🇧 | [Google SynthID Explained: How Invisible AI Watermarks Actually Work](https://www.youtube.com/watch?v=ZmjVmisUXNs) | Dan Murphy - TalkTechToMe | 科普 |  |
+| ▶️🇬🇧 | [Google's Invisible AI Watermark: SynthID Explained](https://www.youtube.com/watch?v=x17fVisopLk) | Askzacgpt | 短视频 | 竖屏短视频。 |
+| ▶️🇬🇧 | [AudioSeal explained: Meta's watermark for AI speech, and how it gets erased (29 min)](https://www.youtube.com/watch?v=dwKjc2KAvtQ) | speech world | 论文解读 | AudioSeal 原理与去除攻击讲解。 |
+| ▶️🇬🇧 | [How does Meta add INVISIBLE WATERMARKS to content??](https://www.youtube.com/watch?v=VEx8u85Onvc) | Arindam Keswani | 科普 | Meta Video Seal / AudioSeal 水印概览。 |
+
+</details>
+
 ## 📚 目录
 
 - [大语言模型 / 文本水印](#-大语言模型--文本水印) (37)
@@ -84,7 +196,8 @@
 - [音频 / 语音水印](#-音频--语音水印) (5)
 - [视频水印](#-视频水印) (3)
 - [模型 / 数据集水印与指纹](#-模型--数据集水印与指纹) (14)
-- [3D、传统数字水印及其他](#-3d传统数字水印及其他) (3)
+- [3D 水印（NeRF / 3D 高斯 / 网格）](#-3d-水印nerf--3d-高斯--网格) (21)
+- [传统数字水印及其他](#-传统数字水印及其他) (2)
 
 ---
 
@@ -363,13 +476,55 @@
 |:---:|:---:|---|---|:---:|:---:|---|
 | 2022 | IEEE S&P | [SoK: How Robust is Image Classification Deep Neural Network Watermarking?](https://arxiv.org/abs/2108.04974)<br><sub>Lukas et al.</sub> | [dnn-security/Watermark-Robustness-Toolbox](https://github.com/dnn-security/Watermark-Robustness-Toolbox) | ![stars](https://img.shields.io/github/stars/dnn-security/Watermark-Robustness-Toolbox?style=social&label=) | PyTorch | toolbox, removal attacks |
 
-## 🧩 3D、传统数字水印及其他
+## 🧊 3D 水印（NeRF / 3D 高斯 / 网格）
 
-### 3D / NeRF
+### NeRF watermark / steganography
 
 | 年份 | 会议/期刊 | 论文 | 代码 | Stars | 框架 | 备注 |
 |:---:|:---:|---|---|:---:|:---:|---|
-| 2023 | ICCV | [CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields](https://arxiv.org/abs/2307.11526)<br><sub>Luo et al.</sub> | [luo-ziyuan/CopyRNeRF](https://github.com/luo-ziyuan/CopyRNeRF) | ![stars](https://img.shields.io/github/stars/luo-ziyuan/CopyRNeRF?style=social&label=) | PyTorch | NeRF |
+| 2026 | arXiv | [StegoNGP: 3D Cryptographic Steganography using Instant-NGP](https://arxiv.org/abs/2603.00949)<br><sub>Jiang et al.</sub> | [jiang-wenxiang/StegoNGP](https://github.com/jiang-wenxiang/StegoNGP) | ![stars](https://img.shields.io/github/stars/jiang-wenxiang/StegoNGP?style=social&label=) | PyTorch | Instant-NGP, hash grid, cryptographic |
+| 2025 | ICCV Workshop | [MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields](https://arxiv.org/abs/2504.02517)<br><sub>Kulthe et al.</sub> | [yash-research/MultiNeRF-code](https://github.com/yash-research/MultiNeRF-code) | ![stars](https://img.shields.io/github/stars/yash-research/MultiNeRF-code?style=social&label=) | PyTorch | NeRF, multiple watermarks |
+| 2025 | arXiv | [The NeRF Signature: Codebook-Aided Watermarking for Neural Radiance Fields](https://arxiv.org/abs/2502.19125)<br><sub>Luo et al.</sub> | [luo-ziyuan/NeRF_Signature](https://github.com/luo-ziyuan/NeRF_Signature) | ![stars](https://img.shields.io/github/stars/luo-ziyuan/NeRF_Signature?style=social&label=) | PyTorch | NeRF, codebook, multi-bit |
+| 2024 | ECCV | [GeometrySticker: Enabling Ownership Claim of Recolorized Neural Radiance Fields](https://arxiv.org/abs/2407.13390)<br><sub>Huang et al.</sub> | [kevinhuangxf/GeometrySticker](https://github.com/kevinhuangxf/GeometrySticker) | ![stars](https://img.shields.io/github/stars/kevinhuangxf/GeometrySticker?style=social&label=) | PyTorch | NeRF, geometry watermark, recolorization |
+| 2023 | ICCV | [CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields](https://arxiv.org/abs/2307.11526)<br><sub>Luo et al.</sub> | [luo-ziyuan/CopyRNeRF-code](https://github.com/luo-ziyuan/CopyRNeRF-code) | ![stars](https://img.shields.io/github/stars/luo-ziyuan/CopyRNeRF-code?style=social&label=) | PyTorch | NeRF, color representation, copyright |
+| 2023 | ICCV | [StegaNeRF: Embedding Invisible Information within Neural Radiance Fields](https://arxiv.org/abs/2212.01602)<br><sub>Li et al.</sub> | [chenxinli001/StegaNeRF](https://github.com/chenxinli001/StegaNeRF) | ![stars](https://img.shields.io/github/stars/chenxinli001/StegaNeRF?style=social&label=) | PyTorch | NeRF, steganography, rendered-view extraction |
+
+### 3D Gaussian Splatting watermark
+
+| 年份 | 会议/期刊 | 论文 | 代码 | Stars | 框架 | 备注 |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2026 | ICLR | [CompMarkGS: Robust Watermarking for Compressed 3D Gaussian Splatting](https://arxiv.org/abs/2503.12836)<br><sub>In et al.</sub> | [kuai-lab/iclr26_CompMarkGS](https://github.com/kuai-lab/iclr26_CompMarkGS) | ![stars](https://img.shields.io/github/stars/kuai-lab/iclr26_CompMarkGS?style=social&label=) | PyTorch | 3DGS, compression robustness |
+| 2026 | arXiv | [SemGuard: Semantics-Decoupled Watermarking for Gaussian Splatting](https://arxiv.org/abs/2611.28636)<br><sub>Shi et al.</sub> | [shisyy/SemGuard](https://github.com/shisyy/SemGuard) | ![stars](https://img.shields.io/github/stars/shisyy/SemGuard?style=social&label=) | PyTorch | 3DGS, semantic |
+| 2025 | CVPR | [3D-GSW: 3D Gaussian Splatting for Robust Watermarking](https://arxiv.org/abs/2409.13222)<br><sub>Jang et al.</sub> | [kuai-lab/cvpr25_3D-GSW](https://github.com/kuai-lab/cvpr25_3D-GSW) | ![stars](https://img.shields.io/github/stars/kuai-lab/cvpr25_3D-GSW?style=social&label=) | PyTorch | 3DGS, frequency-guided densification |
+| 2025 | CVPR | [GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting](https://arxiv.org/abs/2411.19895)<br><sub>Chen et al.</sub> | [NarcissusEx/GuardSplat](https://github.com/NarcissusEx/GuardSplat) | ![stars](https://img.shields.io/github/stars/NarcissusEx/GuardSplat?style=social&label=) | PyTorch | 3DGS, CLIP-guided, efficient |
+| 2025 | arXiv | [MarkSplatter: Generalizable Watermarking for 3D Gaussian Splatting Model via Splatter Image Structure](https://arxiv.org/abs/2509.00757)<br><sub>Huang et al.</sub> | [kevinhuangxf/marksplatter](https://github.com/kevinhuangxf/marksplatter) | ![stars](https://img.shields.io/github/stars/kevinhuangxf/marksplatter?style=social&label=) | PyTorch | 3DGS, generalizable, feed-forward |
+| 2024 | NeurIPS | [GaussianMarker: Uncertainty-Aware Copyright Protection of 3D Gaussian Splatting](https://arxiv.org/abs/2410.23718)<br><sub>Huang et al.</sub> | [kevinhuangxf/GaussianMarker](https://github.com/kevinhuangxf/GaussianMarker) | ![stars](https://img.shields.io/github/stars/kevinhuangxf/GaussianMarker?style=social&label=) | PyTorch | 3DGS, uncertainty, 2D & 3D extraction |
+
+### 3D Gaussian Splatting steganography
+
+| 年份 | 会议/期刊 | 论文 | 代码 | Stars | 框架 | 备注 |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2026 | IEEE TMM | [IBRSteG: Learning a Generalizable Steganography Framework for 3D Gaussian Splatting](https://arxiv.org/abs/2606.30024)<br><sub>Kong et al.</sub> | [LingXiang2023/IBRSteG](https://github.com/LingXiang2023/IBRSteG) | ![stars](https://img.shields.io/github/stars/LingXiang2023/IBRSteG?style=social&label=) | PyTorch | 3DGS, generalizable, image-based rendering |
+| 2025 | ICASSP | [ConcealGS: Concealing Invisible Copyright Information in 3D Gaussian Splatting](https://arxiv.org/abs/2501.03605)<br><sub>Yang et al.</sub> | [zxk1212/ConcealGS](https://github.com/zxk1212/ConcealGS) | ![stars](https://img.shields.io/github/stars/zxk1212/ConcealGS?style=social&label=) | PyTorch | 3DGS, implicit information |
+| 2024 | NeurIPS | [GS-Hider: Hiding Messages into 3D Gaussian Splatting](https://arxiv.org/abs/2405.15118)<br><sub>Zhang et al.</sub> | [xuanyuzhang21/GS-Hider](https://github.com/xuanyuzhang21/GS-Hider) | ![stars](https://img.shields.io/github/stars/xuanyuzhang21/GS-Hider?style=social&label=) | PyTorch | 3DGS, steganography, scene hiding |
+
+### Mesh / point cloud
+
+| 年份 | 会议/期刊 | 论文 | 代码 | Stars | 框架 | 备注 |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2024 | arXiv | [PointNCBW: Towards Dataset Ownership Verification for Point Clouds via Negative Clean-label Backdoor Watermark](https://arxiv.org/abs/2408.05500)<br><sub>Wei et al.</sub> | [weic0810/PointNCBW](https://github.com/weic0810/PointNCBW) | ![stars](https://img.shields.io/github/stars/weic0810/PointNCBW?style=social&label=) | PyTorch | point cloud, dataset ownership |
+| 2024 | AAAI | [Rethinking Mesh Watermark: Towards Highly Robust and Adaptable Deep 3D Mesh Watermarking](https://arxiv.org/abs/2307.11628)<br><sub>Zhu et al.</sub> | [BigBang019/Deep3DMark](https://github.com/BigBang019/Deep3DMark) | ![stars](https://img.shields.io/github/stars/BigBang019/Deep3DMark?style=social&label=) | PyTorch | mesh, deep watermarking |
+| 2024 | arXiv | [Towards Secure and Usable 3D Assets: A Novel Framework for Automatic Visible Watermarking](https://arxiv.org/abs/2409.00314)<br><sub>Singh et al.</sub> | [vbdi/3dviswatermark](https://github.com/vbdi/3dviswatermark) | ![stars](https://img.shields.io/github/stars/vbdi/3dviswatermark?style=social&label=) | PyTorch | visible watermark, 3D assets |
+| 2022 | arXiv | [Adaptive 3D Mesh Steganography Based on Feature-Preserving Distortion](https://arxiv.org/abs/2209.08884)<br><sub>Zhang et al.</sub> | [zjhJOJO/3D-steganography-based-on-FPD](https://github.com/zjhJOJO/3D-steganography-based-on-FPD) | ![stars](https://img.shields.io/github/stars/zjhJOJO/3D-steganography-based-on-FPD?style=social&label=) | MATLAB / Python | mesh, steganography |
+
+### Attack
+
+| 年份 | 会议/期刊 | 论文 | 代码 | Stars | 框架 | 备注 |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2025 | arXiv | [Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?](https://arxiv.org/abs/2511.22262)<br><sub>Huang et al.</sub> | [insightlab-CG-3DV/GSPure](https://github.com/insightlab-CG-3DV/GSPure) | ![stars](https://img.shields.io/github/stars/insightlab-CG-3DV/GSPure?style=social&label=) | PyTorch | 3DGS, watermark removal, GSPure |
+| 2025 | arXiv | [Fading the Digital Ink: A Universal Black-Box Attack Framework for 3DGS Watermarking Systems](https://arxiv.org/abs/2508.07263)<br><sub>Zeng et al.</sub> | [ZengQYuan/GMEA](https://github.com/ZengQYuan/GMEA) | ![stars](https://img.shields.io/github/stars/ZengQYuan/GMEA?style=social&label=) | PyTorch | 3DGS, black-box attack |
+
+## 🧩 传统数字水印及其他
 
 ### Traditional (frequency domain)
 
@@ -381,9 +536,20 @@
 
 ## 🤝 参与贡献
 
-有新论文、失效链接或更好的复现代码？欢迎提交 [Issue](https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code/issues/new/choose)，
-或直接修改 `data/papers/` 下的 YAML 并提交 PR，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
-**请勿直接修改 README**，它由 `scripts/build.py` 自动生成。
+有新论文、视频、失效链接或更好的复现代码？欢迎提交 [Issue](https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code/issues/new/choose)，
+或直接修改 `data/` 下的 YAML 并提交 PR，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。**请勿直接修改 README**，它由 `scripts/build.py` 自动生成。
+
+## 📌 引用
+
+如果本仓库对你的研究有帮助，欢迎点个 ⭐ 并引用：
+
+```bibtex
+@misc{awesome_watermarking_code,
+  title        = {Awesome Watermarking with Code: A Reproducibility-Oriented Collection of Watermarking Papers},
+  howpublished = {\url{https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code}},
+  year         = {2026}
+}
+```
 
 ## 📄 许可证
 

@@ -83,7 +83,7 @@
 "category": "generative",
 "primary": "cs.CV",
 "repo": "Hannah1102/ROBIN",
-"stars": 46
+"stars": 47
 },
 {
 "arxiv": "2611.23208",
@@ -932,7 +932,7 @@
 "date": "2025-11-27",
 "code": "https://github.com/insightlab-CG-3DV/GSPure",
 "code_source": "abstract",
-"category": "model_data",
+"category": "3d",
 "primary": "cs.CV",
 "repo": "insightlab-CG-3DV/GSPure",
 "stars": 3
@@ -1856,7 +1856,7 @@
 "date": "2025-02-26",
 "code": "https://github.com/luo-ziyuan/NeRF_Signature",
 "code_source": "abstract",
-"category": "image",
+"category": "3d",
 "primary": "cs.CV",
 "repo": "luo-ziyuan/NeRF_Signature",
 "stars": 19

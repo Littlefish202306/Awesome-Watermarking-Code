@@ -188,6 +188,18 @@
    "published": "2022-08-04",
    "title": "Black-box Dataset Ownership Verification via Backdoor Watermarking"
   },
+  "2209.08884": {
+   "authors": [
+    "Yushu Zhang",
+    "Jiahao Zhu",
+    "Mignfu Xue",
+    "Xinpeng Zhang",
+    "Xiaochun Cao"
+   ],
+   "n_authors": 5,
+   "published": "2022-09-19",
+   "title": "Adaptive 3D Mesh Steganography Based on Feature-Preserving Distortion"
+  },
   "2210.00875": {
    "authors": [
     "Yiming Li",
@@ -200,6 +212,18 @@
    "n_authors": 6,
    "published": "2022-09-27",
    "title": "Untargeted Backdoor Watermark: Towards Harmless and Stealthy Dataset Copyright Protection"
+  },
+  "2212.01602": {
+   "authors": [
+    "Chenxin Li",
+    "Brandon Y. Feng",
+    "Zhiwen Fan",
+    "Panwang Pan",
+    "Zhangyang Wang"
+   ],
+   "n_authors": 5,
+   "published": "2022-12-03",
+   "title": "StegaNeRF: Embedding Invisible Information within Neural Radiance Fields"
   },
   "2212.12678": {
    "authors": [
@@ -393,6 +417,17 @@
    "n_authors": 5,
    "published": "2023-07-21",
    "title": "CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields"
+  },
+  "2307.11628": {
+   "authors": [
+    "Xingyu Zhu",
+    "Guanhui Ye",
+    "Xiapu Luo",
+    "Xuetao Wei"
+   ],
+   "n_authors": 4,
+   "published": "2023-07-21",
+   "title": "Rethinking Mesh Watermark: Towards Highly Robust and Adaptable Deep 3D Mesh Watermarking"
   },
   "2307.15593": {
    "authors": [
@@ -881,6 +916,19 @@
    "published": "2024-05-18",
    "title": "AquaLoRA: Toward White-box Protection for Customized Stable Diffusion Models via Watermark LoRA"
   },
+  "2405.15118": {
+   "authors": [
+    "Xuanyu Zhang",
+    "Jiarui Meng",
+    "Runyi Li",
+    "Zhipei Xu",
+    "Yongbing Zhang",
+    "Jian Zhang"
+   ],
+   "n_authors": 6,
+   "published": "2024-05-24",
+   "title": "GS-Hider: Hiding Messages into 3D Gaussian Splatting"
+  },
   "2405.20777": {
    "authors": [
     "Thibaud Gloaguen",
@@ -940,6 +988,42 @@
    "published": "2024-07-05",
    "title": "Waterfall: Framework for Robust and Scalable Text Watermarking and Provenance for LLMs"
   },
+  "2407.13390": {
+   "authors": [
+    "Xiufeng Huang",
+    "Ka Chun Cheung",
+    "Simon See",
+    "Renjie Wan"
+   ],
+   "n_authors": 4,
+   "published": "2024-07-18",
+   "title": "GeometrySticker: Enabling Ownership Claim of Recolorized Neural Radiance Fields"
+  },
+  "2408.05500": {
+   "authors": [
+    "Cheng Wei",
+    "Yang Wang",
+    "Kuofeng Gao",
+    "Shuo Shao",
+    "Yiming Li",
+    "Zhibo Wang"
+   ],
+   "n_authors": 7,
+   "published": "2024-08-10",
+   "title": "PointNCBW: Towards Dataset Ownership Verification for Point Clouds via Negative Clean-label Backdoor Watermark"
+  },
+  "2409.00314": {
+   "authors": [
+    "Gursimran Singh",
+    "Tianxi Hu",
+    "Mohammad Akbari",
+    "Qiang Tang",
+    "Yong Zhang"
+   ],
+   "n_authors": 5,
+   "published": "2024-08-31",
+   "title": "Towards Secure and Usable 3D Assets: A Novel Framework for Automatic Visible Watermarking"
+  },
   "2409.05112": {
    "authors": [
     "Leyi Pan",
@@ -952,6 +1036,19 @@
    "n_authors": 9,
    "published": "2024-09-08",
    "title": "WaterSeeker: Pioneering Efficient Detection of Watermarked Segments in Large Documents"
+  },
+  "2409.13222": {
+   "authors": [
+    "Youngdong Jang",
+    "Hyunje Park",
+    "Feng Yang",
+    "Heeju Ko",
+    "Euijin Choo",
+    "Sangpil Kim"
+   ],
+   "n_authors": 6,
+   "published": "2024-09-20",
+   "title": "3D-GSW: 3D Gaussian Splatting for Robust Watermarking"
   },
   "2410.03537": {
    "authors": [
@@ -999,6 +1096,19 @@
    "published": "2024-10-24",
    "title": "Robust Watermarking Using Generative Priors Against Image Editing: From Benchmarking to Advances"
   },
+  "2410.23718": {
+   "authors": [
+    "Xiufeng Huang",
+    "Ruiqi Li",
+    "Yiu-ming Cheung",
+    "Ka Chun Cheung",
+    "Simon See",
+    "Renjie Wan"
+   ],
+   "n_authors": 6,
+   "published": "2024-10-31",
+   "title": "GaussianMarker: Uncertainty-Aware Copyright Protection of 3D Gaussian Splatting"
+  },
   "2411.03862": {
    "authors": [
     "Huayang Huang",
@@ -1034,6 +1144,18 @@
    "published": "2024-11-10",
    "title": "InvisMark: Invisible and Robust Watermarking for AI-generated Image Provenance"
   },
+  "2411.19895": {
+   "authors": [
+    "Zixuan Chen",
+    "Guangcong Wang",
+    "Jiahao Zhu",
+    "Jianhuang Lai",
+    "Xiaohua Xie"
+   ],
+   "n_authors": 5,
+   "published": "2024-11-29",
+   "title": "GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting"
+  },
   "2412.03283": {
    "authors": [
     "Andreas Müller",
@@ -1056,6 +1178,19 @@
    "n_authors": 4,
    "published": "2024-12-12",
    "title": "Video Seal: Open and Efficient Video Watermarking"
+  },
+  "2501.03605": {
+   "authors": [
+    "Yifeng Yang",
+    "Hengyu Liu",
+    "Chenxin Li",
+    "Yining Sun",
+    "Wuyang Li",
+    "Yifan Liu"
+   ],
+   "n_authors": 9,
+   "published": "2025-01-07",
+   "title": "ConcealGS: Concealing Invisible Copyright Information in 3D Gaussian Splatting"
   },
   "2501.14195": {
    "authors": [
@@ -1083,6 +1218,42 @@
    "published": "2025-02-17",
    "title": "Can LLM Watermarks Robustly Prevent Unauthorized Knowledge Distillation?"
   },
+  "2502.19125": {
+   "authors": [
+    "Ziyuan Luo",
+    "Anderson Rocha",
+    "Boxin Shi",
+    "Qing Guo",
+    "Haoliang Li",
+    "Renjie Wan"
+   ],
+   "n_authors": 6,
+   "published": "2025-02-26",
+   "title": "The NeRF Signature: Codebook-Aided Watermarking for Neural Radiance Fields"
+  },
+  "2503.12836": {
+   "authors": [
+    "Sumin In",
+    "Youngdong Jang",
+    "Utae Jeong",
+    "MinHyuk Jang",
+    "Hyeongcheol Park",
+    "Eunbyung Park"
+   ],
+   "n_authors": 7,
+   "published": "2025-03-17",
+   "title": "CompMarkGS: Robust Watermarking for Compressed 3D Gaussian Splatting"
+  },
+  "2504.02517": {
+   "authors": [
+    "Yash Kulthe",
+    "Andrew Gilbert",
+    "John Collomosse"
+   ],
+   "n_authors": 3,
+   "published": "2025-04-03",
+   "title": "MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields"
+  },
   "2506.16349": {
    "authors": [
     "Nikola Jovanović",
@@ -1094,6 +1265,31 @@
    "n_authors": 5,
    "published": "2025-06-19",
    "title": "Watermarking Autoregressive Image Generation"
+  },
+  "2508.07263": {
+   "authors": [
+    "Qingyuan Zeng",
+    "Shu Jiang",
+    "Jiajing Lin",
+    "Zhenzhong Wang",
+    "Kay Chen Tan",
+    "Min Jiang"
+   ],
+   "n_authors": 6,
+   "published": "2025-08-10",
+   "title": "Fading the Digital Ink: A Universal Black-Box Attack Framework for 3DGS Watermarking Systems"
+  },
+  "2509.00757": {
+   "authors": [
+    "Xiufeng Huang",
+    "Ziyuan Luo",
+    "Qi Song",
+    "Ruofei Wang",
+    "Renjie Wan"
+   ],
+   "n_authors": 5,
+   "published": "2025-08-31",
+   "title": "MarkSplatter: Generalizable Watermarking for 3D Gaussian Splatting Model via Splatter Image Structure"
   },
   "2509.10569": {
    "authors": [
@@ -1107,6 +1303,55 @@
    "n_authors": 12,
    "published": "2025-09-11",
    "title": "MarkDiffusion: An Open-Source Toolkit for Generative Watermarking of Latent Diffusion Models"
+  },
+  "2511.22262": {
+   "authors": [
+    "Wenkai Huang",
+    "Yijia Guo",
+    "Gaolei Li",
+    "Lei Ma",
+    "Hang Zhang",
+    "Liwen Hu"
+   ],
+   "n_authors": 9,
+   "published": "2025-11-27",
+   "title": "Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?"
+  },
+  "2603.00949": {
+   "authors": [
+    "Wenxiang Jiang",
+    "Yujun Lan",
+    "Shuo Zhao",
+    "Yuanshan Liu",
+    "Mingzhu Zhou",
+    "Jinxin Wang"
+   ],
+   "n_authors": 6,
+   "published": "2026-03-01",
+   "title": "StegoNGP: 3D Cryptographic Steganography using Instant-NGP"
+  },
+  "2606.30024": {
+   "authors": [
+    "Fanye Kong",
+    "Hongyu Xia",
+    "Yu Zheng",
+    "Boyang Gong",
+    "Jie Zhou",
+    "Jiwen Lu"
+   ],
+   "n_authors": 6,
+   "published": "2026-06-29",
+   "title": "IBRSteG: Learning a Generalizable Steganography Framework for 3D Gaussian Splatting"
+  },
+  "2611.28636": {
+   "authors": [
+    "Yingying Shi",
+    "Zhong Zhou",
+    "Bin Zhou"
+   ],
+   "n_authors": 3,
+   "published": "2026-11-21",
+   "title": "SemGuard: Semantics-Decoupled Watermarking for Gaussian Splatting"
   }
  },
  "repos": {
@@ -1199,6 +1444,16 @@
    "ok": true,
    "pushed_at": "2026-10-13",
    "stars": 0
+  },
+  "BigBang019/Deep3DMark": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "BigBang019/Deep3DMark",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2026-09-08",
+   "stars": 18
   },
   "Carol-Long/CC_Watermark": {
    "archived": false,
@@ -1328,7 +1583,7 @@
    "license": null,
    "ok": true,
    "pushed_at": "2026-08-10",
-   "stars": 46
+   "stars": 47
   },
   "JagadeeshAI/BackFlush": {
    "checked": "2026-12-29",
@@ -1485,6 +1740,16 @@
    "pushed_at": "2026-06-19",
    "stars": 1
   },
+  "LingXiang2023/IBRSteG": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "LingXiang2023/IBRSteG",
+   "language": "Python",
+   "license": "NOASSERTION",
+   "ok": true,
+   "pushed_at": "2026-07-09",
+   "stars": 4
+  },
   "Loche2/GREW": {
    "archived": false,
    "checked": "2026-12-29",
@@ -1514,6 +1779,16 @@
    "ok": true,
    "pushed_at": "2026-06-23",
    "stars": 20
+  },
+  "NarcissusEx/GuardSplat": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "NarcissusEx/GuardSplat",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2025-08-01",
+   "stars": 56
   },
   "NcepuQiaoTing/CertDW": {
    "archived": false,
@@ -2151,6 +2426,16 @@
    "pushed_at": "2026-11-30",
    "stars": 1
   },
+  "ZengQYuan/GMEA": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "ZengQYuan/GMEA",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2025-11-15",
+   "stars": 1
+  },
   "ZhongliangGuo/solo-watermark": {
    "archived": false,
    "checked": "2026-12-29",
@@ -2350,6 +2635,16 @@
    "ok": true,
    "pushed_at": "2026-06-08",
    "stars": 0
+  },
+  "chenxinli001/StegaNeRF": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "chenxinli001/StegaNeRF",
+   "language": "Python",
+   "license": "BSD-2-Clause",
+   "ok": true,
+   "pushed_at": "2024-11-23",
+   "stars": 47
   },
   "cleverhans-lab/dataset-inference": {
    "archived": false,
@@ -2664,7 +2959,7 @@
    "license": "MIT",
    "ok": true,
    "pushed_at": "2026-03-25",
-   "stars": 14945
+   "stars": 14943
   },
   "hardenyu21/Video-Signature": {
    "archived": false,
@@ -2846,6 +3141,16 @@
    "pushed_at": "2026-10-14",
    "stars": 0
   },
+  "jiang-wenxiang/StegoNGP": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "jiang-wenxiang/StegoNGP",
+   "language": null,
+   "license": null,
+   "ok": true,
+   "pushed_at": "2026-03-01",
+   "stars": 1
+  },
   "jthickstun/watermark": {
    "archived": false,
    "checked": "2026-12-29",
@@ -2896,6 +3201,36 @@
    "pushed_at": "2023-08-29",
    "stars": 82
   },
+  "kevinhuangxf/GaussianMarker": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "kevinhuangxf/GaussianMarker",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2025-03-11",
+   "stars": 30
+  },
+  "kevinhuangxf/GeometrySticker": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "kevinhuangxf/GeometrySticker",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2024-12-16",
+   "stars": 10
+  },
+  "kevinhuangxf/marksplatter": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "kevinhuangxf/marksplatter",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2025-12-30",
+   "stars": 20
+  },
   "kirudang/LDP_Stealing_Attack": {
    "archived": false,
    "checked": "2026-12-29",
@@ -2905,6 +3240,26 @@
    "ok": true,
    "pushed_at": "2025-10-02",
    "stars": 2
+  },
+  "kuai-lab/cvpr25_3D-GSW": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "kuai-lab/cvpr25_3D-GSW",
+   "language": "Python",
+   "license": "NOASSERTION",
+   "ok": true,
+   "pushed_at": "2026-12-08",
+   "stars": 29
+  },
+  "kuai-lab/iclr26_CompMarkGS": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "kuai-lab/iclr26_CompMarkGS",
+   "language": "C++",
+   "license": "NOASSERTION",
+   "ok": true,
+   "pushed_at": "2026-10-05",
+   "stars": 8
   },
   "kylemin/WOUAF": {
    "archived": false,
@@ -2955,6 +3310,16 @@
    "ok": true,
    "pushed_at": "2024-07-11",
    "stars": 4
+  },
+  "luo-ziyuan/CopyRNeRF-code": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "luo-ziyuan/CopyRNeRF-code",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2023-11-04",
+   "stars": 34
   },
   "luo-ziyuan/ImageSentinel": {
    "archived": false,
@@ -3202,6 +3567,16 @@
    "pushed_at": "2024-03-08",
    "stars": 70
   },
+  "shisyy/SemGuard": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "shisyy/SemGuard",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2026-11-24",
+   "stars": 2
+  },
   "showlab/RingID": {
    "archived": false,
    "checked": "2026-12-29",
@@ -3322,6 +3697,16 @@
    "pushed_at": "2024-09-15",
    "stars": 114
   },
+  "vbdi/3dviswatermark": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "vbdi/3dviswatermark",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2025-03-06",
+   "stars": 11
+  },
   "vcbsl/WaveVerify": {
    "archived": false,
    "checked": "2026-12-29",
@@ -3402,6 +3787,16 @@
    "pushed_at": "2024-01-07",
    "stars": 324
   },
+  "weic0810/PointNCBW": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "weic0810/PointNCBW",
+   "language": "Python",
+   "license": "MIT",
+   "ok": true,
+   "pushed_at": "2024-11-17",
+   "stars": 10
+  },
   "xhOwenMa/trace-rewriting": {
    "archived": false,
    "checked": "2026-12-29",
@@ -3452,6 +3847,16 @@
    "pushed_at": "2025-03-01",
    "stars": 268
   },
+  "xuanyuzhang21/GS-Hider": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "xuanyuzhang21/GS-Hider",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2025-03-01",
+   "stars": 53
+  },
   "xuyangc03/hero-watermark": {
    "archived": false,
    "checked": "2026-12-29",
@@ -3460,6 +3865,16 @@
    "license": null,
    "ok": true,
    "pushed_at": "2026-06-02",
+   "stars": 1
+  },
+  "yash-research/MultiNeRF-code": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "yash-research/MultiNeRF-code",
+   "language": "Python",
+   "license": "MIT",
+   "ok": true,
+   "pushed_at": "2025-12-08",
    "stars": 1
   },
   "yepengliu/CtrlRegen": {
@@ -3582,6 +3997,16 @@
    "pushed_at": "2026-05-27",
    "stars": 0
   },
+  "zjhJOJO/3D-steganography-based-on-FPD": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "zjhJOJO/3D-steganography-based-on-FPD",
+   "language": "MATLAB",
+   "license": "MIT",
+   "ok": true,
+   "pushed_at": "2023-05-12",
+   "stars": 2
+  },
   "zwhe99/X-SIR": {
    "archived": false,
    "checked": "2026-12-29",
@@ -3591,6 +4016,16 @@
    "ok": true,
    "pushed_at": "2024-06-04",
    "stars": 51
+  },
+  "zxk1212/ConcealGS": {
+   "archived": false,
+   "checked": "2026-12-29",
+   "full_name": "zxk1212/ConcealGS",
+   "language": "Python",
+   "license": "NOASSERTION",
+   "ok": true,
+   "pushed_at": "2025-01-22",
+   "stars": 20
   },
   "zzzjunlin/QuantileMark": {
    "archived": false,

@@ -1,0 +1,17 @@
+name: "🎬 Recommend a video / 推荐视频"
+description: Suggest a talk, explainer or short video about watermarking (YouTube / bilibili)
+title: "[Video] "
+labels: ["video"]
+body:
+  - type: input
+    id: url
+    attributes: { label: Video URL / 视频链接 }
+    validations: { required: true }
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type / 类型
+      options: [Talk / 学术报告, Explainer / 科普讲解, Short video / 短视频, Paper reading / 论文解读, Podcast / 播客]
+  - type: textarea
+    id: why
+    attributes: { label: What does it cover? / 视频内容简介 }

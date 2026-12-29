@@ -640,7 +640,7 @@ entries:
   date: '2025-11-27'
   code: https://github.com/insightlab-CG-3DV/GSPure
   code_source: abstract
-  category: model_data
+  category: 3d
   primary: cs.CV
 - arxiv: '2511.21216'
   title: 'AuthenLoRA: Entangling Stylization with Imperceptible Watermarks for Copyright-Secure LoRA Adapters'
@@ -1272,7 +1272,7 @@ entries:
   date: '2025-02-26'
   code: https://github.com/luo-ziyuan/NeRF_Signature
   code_source: abstract
-  category: image
+  category: 3d
   primary: cs.CV
 - arxiv: '2502.18851'
   title: 'Marking Code Without Breaking It: Code Watermarking for Detecting LLM-Generated Code'

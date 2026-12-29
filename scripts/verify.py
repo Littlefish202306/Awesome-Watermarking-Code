@@ -117,7 +117,9 @@ def main() -> int:
             try:
                 res = check_repo(s, token)
             except requests.RequestException as e:
-                res = {"ok": False, "status": str(e)[:80]}
+                # transient network error: keep the previous record instead of marking the repo dead
+                print(f"  network error for {s}: {str(e)[:60]}")
+                continue
             res["checked"] = datetime.now(timezone.utc).strftime("%Y-%m-%d")
             prev = repos.get(s, {})
             if not token:  # keep previously cached stars when checking without token

@@ -1,0 +1,170 @@
+category: 3d
+entries:
+- title: 'StegaNeRF: Embedding Invisible Information within Neural Radiance Fields'
+  arxiv: '2212.01602'
+  venue: ICCV
+  year: 2023
+  code: https://github.com/chenxinli001/StegaNeRF
+  framework: PyTorch
+  type: NeRF watermark / steganography
+  tags: [NeRF, steganography, rendered-view extraction]
+- title: 'CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields'
+  arxiv: '2307.11526'
+  venue: ICCV
+  year: 2023
+  code: https://github.com/luo-ziyuan/CopyRNeRF-code
+  framework: PyTorch
+  type: NeRF watermark / steganography
+  tags: [NeRF, color representation, copyright]
+- title: 'GeometrySticker: Enabling Ownership Claim of Recolorized Neural Radiance Fields'
+  arxiv: '2407.13390'
+  venue: ECCV
+  year: 2024
+  code: https://github.com/kevinhuangxf/GeometrySticker
+  framework: PyTorch
+  type: NeRF watermark / steganography
+  tags: [NeRF, geometry watermark, recolorization]
+- title: 'The NeRF Signature: Codebook-Aided Watermarking for Neural Radiance Fields'
+  arxiv: '2502.19125'
+  venue: arXiv
+  year: 2025
+  code: https://github.com/luo-ziyuan/NeRF_Signature
+  framework: PyTorch
+  type: NeRF watermark / steganography
+  tags: [NeRF, codebook, multi-bit]
+- title: 'MultiNeRF: Multiple Watermark Embedding for Neural Radiance Fields'
+  arxiv: '2504.02517'
+  venue: ICCV Workshop
+  year: 2025
+  code: https://github.com/yash-research/MultiNeRF-code
+  framework: PyTorch
+  type: NeRF watermark / steganography
+  tags: [NeRF, multiple watermarks]
+- title: 'StegoNGP: 3D Cryptographic Steganography using Instant-NGP'
+  arxiv: '2603.00949'
+  venue: arXiv
+  year: 2026
+  code: https://github.com/jiang-wenxiang/StegoNGP
+  framework: PyTorch
+  type: NeRF watermark / steganography
+  tags: [Instant-NGP, hash grid, cryptographic]
+- title: 'GaussianMarker: Uncertainty-Aware Copyright Protection of 3D Gaussian Splatting'
+  arxiv: '2410.23718'
+  venue: NeurIPS
+  year: 2024
+  code: https://github.com/kevinhuangxf/GaussianMarker
+  framework: PyTorch
+  type: 3D Gaussian Splatting watermark
+  tags: [3DGS, uncertainty, 2D & 3D extraction]
+- title: '3D-GSW: 3D Gaussian Splatting for Robust Watermarking'
+  arxiv: '2409.13222'
+  venue: CVPR
+  year: 2025
+  code: https://github.com/kuai-lab/cvpr25_3D-GSW
+  framework: PyTorch
+  type: 3D Gaussian Splatting watermark
+  tags: [3DGS, frequency-guided densification]
+- title: 'GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting'
+  arxiv: '2411.19895'
+  venue: CVPR
+  year: 2025
+  code: https://github.com/NarcissusEx/GuardSplat
+  framework: PyTorch
+  type: 3D Gaussian Splatting watermark
+  tags: [3DGS, CLIP-guided, efficient]
+- title: 'CompMarkGS: Robust Watermarking for Compressed 3D Gaussian Splatting'
+  arxiv: '2503.12836'
+  venue: ICLR
+  year: 2026
+  code: https://github.com/kuai-lab/iclr26_CompMarkGS
+  framework: PyTorch
+  type: 3D Gaussian Splatting watermark
+  tags: [3DGS, compression robustness]
+- title: 'MarkSplatter: Generalizable Watermarking for 3D Gaussian Splatting Model via Splatter Image Structure'
+  arxiv: '2509.00757'
+  venue: arXiv
+  year: 2025
+  code: https://github.com/kevinhuangxf/marksplatter
+  framework: PyTorch
+  type: 3D Gaussian Splatting watermark
+  tags: [3DGS, generalizable, feed-forward]
+- title: 'SemGuard: Semantics-Decoupled Watermarking for Gaussian Splatting'
+  arxiv: '2611.28636'
+  venue: arXiv
+  year: 2026
+  code: https://github.com/shisyy/SemGuard
+  framework: PyTorch
+  type: 3D Gaussian Splatting watermark
+  tags: [3DGS, semantic]
+- title: 'GS-Hider: Hiding Messages into 3D Gaussian Splatting'
+  arxiv: '2405.15118'
+  venue: NeurIPS
+  year: 2024
+  code: https://github.com/xuanyuzhang21/GS-Hider
+  framework: PyTorch
+  type: 3D Gaussian Splatting steganography
+  tags: [3DGS, steganography, scene hiding]
+- title: 'ConcealGS: Concealing Invisible Copyright Information in 3D Gaussian Splatting'
+  arxiv: '2501.03605'
+  venue: ICASSP
+  year: 2025
+  code: https://github.com/zxk1212/ConcealGS
+  framework: PyTorch
+  type: 3D Gaussian Splatting steganography
+  tags: [3DGS, implicit information]
+- title: 'IBRSteG: Learning a Generalizable Steganography Framework for 3D Gaussian Splatting'
+  arxiv: '2606.30024'
+  venue: IEEE TMM
+  year: 2026
+  code: https://github.com/LingXiang2023/IBRSteG
+  framework: PyTorch
+  type: 3D Gaussian Splatting steganography
+  tags: [3DGS, generalizable, image-based rendering]
+- title: 'Rethinking Mesh Watermark: Towards Highly Robust and Adaptable Deep 3D Mesh Watermarking'
+  arxiv: '2307.11628'
+  venue: AAAI
+  year: 2024
+  code: https://github.com/BigBang019/Deep3DMark
+  framework: PyTorch
+  type: Mesh / point cloud
+  tags: [mesh, deep watermarking]
+- title: Adaptive 3D Mesh Steganography Based on Feature-Preserving Distortion
+  arxiv: '2209.08884'
+  venue: arXiv
+  year: 2022
+  code: https://github.com/zjhJOJO/3D-steganography-based-on-FPD
+  framework: MATLAB / Python
+  type: Mesh / point cloud
+  tags: [mesh, steganography]
+- title: 'Towards Secure and Usable 3D Assets: A Novel Framework for Automatic Visible Watermarking'
+  arxiv: '2409.00314'
+  venue: arXiv
+  year: 2024
+  code: https://github.com/vbdi/3dviswatermark
+  framework: PyTorch
+  type: Mesh / point cloud
+  tags: [visible watermark, 3D assets]
+- title: 'PointNCBW: Towards Dataset Ownership Verification for Point Clouds via Negative Clean-label Backdoor Watermark'
+  arxiv: '2408.05500'
+  venue: arXiv
+  year: 2024
+  code: https://github.com/weic0810/PointNCBW
+  framework: PyTorch
+  type: Mesh / point cloud
+  tags: [point cloud, dataset ownership]
+- title: Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?
+  arxiv: '2511.22262'
+  venue: arXiv
+  year: 2025
+  code: https://github.com/insightlab-CG-3DV/GSPure
+  framework: PyTorch
+  type: Attack
+  tags: [3DGS, watermark removal, GSPure]
+- title: 'Fading the Digital Ink: A Universal Black-Box Attack Framework for 3DGS Watermarking Systems'
+  arxiv: '2508.07263'
+  venue: arXiv
+  year: 2025
+  code: https://github.com/ZengQYuan/GMEA
+  framework: PyTorch
+  type: Attack
+  tags: [3DGS, black-box attack]

@@ -29,7 +29,8 @@ body:
         - Audio & Speech
         - Video
         - Model / Dataset watermark & fingerprint
-        - 3D / Traditional / Other
+        - 3D (NeRF / 3DGS / mesh / point cloud)
+        - Traditional / Other
   - type: checkboxes
     id: official
     attributes:

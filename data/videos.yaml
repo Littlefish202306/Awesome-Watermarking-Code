@@ -1,0 +1,244 @@
+# Watermarking videos: talks, explainers and short videos.
+# Fields: title, platform (youtube|bilibili), id, channel, lang (en|zh), kind (talk|explainer|short|podcast|paper),
+#         topic (one of the paper categories or "general"), minutes (optional), note_zh / note_en (optional), featured (optional)
+# Verified with YouTube oEmbed / Bilibili pages. To add a video, append an entry and open a PR.
+entries:
+- title: 'SynthID: A tool for watermarking and identifying AI-generated content'
+  platform: youtube
+  id: 9btDaOcfIMY
+  channel: Google DeepMind
+  lang: en
+  kind: short
+  topic: general
+  featured: true
+  note_en: Official 2-minute overview of SynthID across images, audio, video and text.
+  note_zh: 官方短片：SynthID 如何为图像/音频/视频/文本加不可见水印。
+- title: How Watermarks Track AI Generated Content - Computerphile
+  platform: youtube
+  id: kVXp6UNVPTo
+  channel: Computerphile
+  lang: en
+  kind: explainer
+  topic: general
+  featured: true
+  note_en: Mike Pound explains how generative-AI watermarks (e.g. SynthID) are embedded and detected.
+  note_zh: Computerphile 讲解生成式 AI 水印（如 SynthID）的嵌入与检测。
+- title: How Image Watermarking Works - Computerphile
+  platform: youtube
+  id: h6j_ixGnpiY
+  channel: Computerphile
+  lang: en
+  kind: explainer
+  topic: image
+  featured: true
+  note_en: From LSB to deep encoder–decoder watermarks with noise layers, with a TrustMark demo.
+  note_zh: 从 LSB 到带噪声层的深度编解码水印，并演示 TrustMark。
+- title: Ch(e)at GPT? - Computerphile
+  platform: youtube
+  id: XZJc1p6RE78
+  channel: Computerphile
+  lang: en
+  kind: explainer
+  topic: llm_text
+  note_en: Early accessible explanation of statistical watermarks for LLM text.
+  note_zh: 通俗讲解大模型文本的统计水印思想。
+- title: Watermarking of Large Language Models
+  platform: youtube
+  id: 2Kx9jbSMZqA
+  channel: Simons Institute for the Theory of Computing
+  lang: en
+  kind: talk
+  topic: llm_text
+  featured: true
+  note_en: Scott Aaronson's talk on the Gumbel-max style LLM watermark he designed at OpenAI.
+  note_zh: Scott Aaronson 讲解其在 OpenAI 设计的 Gumbel-max 文本水印方案。
+- title: 2023 Machine Learning Lab Public Lecture -- Scott Aaronson
+  platform: youtube
+  id: D4yiZcPthDI
+  channel: IFML
+  lang: en
+  kind: talk
+  topic: llm_text
+  note_en: Public lecture on AI safety including watermarking of LLM outputs.
+  note_zh: AI 安全公开课，包含 LLM 输出水印的讨论。
+- title: Watermarking LLMs to Fight Plagiarism with Tom Goldstein - 621
+  platform: youtube
+  id: QC6wXsusHjk
+  channel: The TWIML AI Podcast with Sam Charrington
+  lang: en
+  kind: podcast
+  topic: llm_text
+  note_en: Tom Goldstein on the green/red-list (KGW) watermark and its robustness.
+  note_zh: Tom Goldstein 访谈：KGW 红绿表水印及其鲁棒性。
+- title: A Watermark for Large Language Models
+  platform: youtube
+  id: aVYD9AP3YSk
+  channel: Arize AI
+  lang: en
+  kind: paper
+  topic: llm_text
+  note_en: Paper-reading session on the KGW watermark (ICML 2023).
+  note_zh: KGW（ICML 2023）论文精读。
+- title: 'Watermarking AI Generated Text: Google DeepMind’s SynthID Explained'
+  platform: youtube
+  id: xuwHKpouIyE
+  channel: BuzzRobot
+  lang: en
+  kind: talk
+  topic: llm_text
+  note_en: Technical talk on SynthID-Text and tournament sampling.
+  note_zh: SynthID-Text 与锦标赛采样的技术讲解。
+- title: 'Google SynthID Explained: How Invisible AI Watermarks Actually Work'
+  platform: youtube
+  id: ZmjVmisUXNs
+  channel: Dan Murphy - TalkTechToMe
+  lang: en
+  kind: explainer
+  topic: general
+- title: "Google's Invisible AI Watermark: SynthID Explained"
+  platform: youtube
+  id: x17fVisopLk
+  channel: Askzacgpt
+  lang: en
+  kind: short
+  topic: general
+  note_en: YouTube Short.
+  note_zh: 竖屏短视频。
+- title: "AudioSeal explained: Meta's watermark for AI speech, and how it gets erased (29 min)"
+  platform: youtube
+  id: dwKjc2KAvtQ
+  channel: speech world
+  lang: en
+  kind: paper
+  topic: audio
+  note_en: Walkthrough of AudioSeal and attacks that remove it.
+  note_zh: AudioSeal 原理与去除攻击讲解。
+- title: How does Meta add INVISIBLE WATERMARKS to content??
+  platform: youtube
+  id: VEx8u85Onvc
+  channel: Arindam Keswani
+  lang: en
+  kind: explainer
+  topic: video
+  note_en: Overview of Meta's Video Seal / AudioSeal watermarking.
+  note_zh: Meta Video Seal / AudioSeal 水印概览。
+- title: AI水印到底藏哪了？
+  platform: bilibili
+  id: BV1q8nf6JEo9
+  channel: 隔壁的程序员老王
+  lang: zh
+  kind: explainer
+  topic: general
+  featured: true
+  note_zh: 17 万+ 播放的 AI 水印科普，适合入门与转发。
+  note_en: Popular Chinese explainer on where AI watermarks hide (170k+ views).
+- title: '[FAI] 港科广 何海韵 | 分布信息嵌入：面向大语言模型水印的理论框架'
+  platform: bilibili
+  id: BV159ygBAENq
+  channel: FAI-Seminar
+  lang: zh
+  kind: talk
+  topic: llm_text
+  featured: true
+  note_zh: 1 小时学术报告：大模型水印的统一理论框架。
+  note_en: 1-hour seminar on a theoretical framework for LLM watermarking (Chinese).
+- title: 大语言模型时代的数字水印技术
+  platform: bilibili
+  id: BV1Qh1xY2E4y
+  channel: AI论文小小编
+  lang: zh
+  kind: paper
+  topic: llm_text
+  note_zh: 大模型文本水印综述式讲解（14 分钟）。
+  note_en: Survey-style overview of LLM watermarking (Chinese, 14 min).
+- title: Claude 如何给生成的文本加水印？
+  platform: bilibili
+  id: BV1gcgP6sEb1
+  channel: 左顾右盼的豆腐
+  lang: zh
+  kind: explainer
+  topic: llm_text
+  note_zh: 以 Claude 为例讲解文本水印的嵌入方式。
+  note_en: How text watermarks are added to LLM outputs, using Claude as the example (Chinese).
+- title: Claude的隐形水印，换个模型重写就能洗掉吗？
+  platform: bilibili
+  id: BV1p5uz6zEka
+  channel: 老高AI观察
+  lang: zh
+  kind: short
+  topic: llm_text
+  note_zh: 改写攻击能否洗掉文本水印？5 分钟讨论。
+  note_en: Can paraphrasing with another model wash out a text watermark? (Chinese, 5 min)
+- title: AI前沿：数字水印、知识追踪和检索链增强生成
+  platform: bilibili
+  id: BV1Z8FpeDEyN
+  channel: 爱可可-爱生活
+  lang: zh
+  kind: paper
+  topic: llm_text
+  note_zh: 论文速递，介绍 GaussMark 结构化权重水印。
+  note_en: Paper digest covering GaussMark (structural LLM watermarking) (Chinese).
+- title: 数字水印技术新进展
+  platform: bilibili
+  id: BV1LxJzzqEFi
+  channel: 我变秃了但还没有变强
+  lang: zh
+  kind: paper
+  topic: image
+  note_zh: 深度学习数字水印的新进展梳理（16 分钟）。
+  note_en: Recent advances in deep-learning watermarking (Chinese, 16 min).
+- title: “隐形水印”来了！AI代写一查便知
+  platform: bilibili
+  id: BV1WKbS6WEy9
+  channel: 杜雨说AI
+  lang: zh
+  kind: short
+  topic: llm_text
+  note_zh: 6 分钟了解 AI 文本隐形水印与检测。
+  note_en: 6-minute intro to invisible watermarks for AI-written text (Chinese).
+- title: AI图片水印 到底藏哪了
+  platform: bilibili
+  id: BV1We1UzVEYZ
+  channel: 隔壁的程序员老王
+  lang: zh
+  kind: explainer
+  topic: image
+  featured: true
+  note_zh: 13 分钟讲清 AI 生成图片中的隐形水印藏在哪里。
+  note_en: Where invisible watermarks hide in AI-generated images (Chinese).
+- title: AI生成的内容能被识别吗？16分钟了解SynthID水印与局限
+  platform: bilibili
+  id: BV1McUazkEtb
+  channel: AI龙小弟
+  lang: zh
+  kind: explainer
+  topic: general
+  note_zh: SynthID 原理与局限。
+  note_en: SynthID and its limitations (Chinese).
+- title: Deepmind 隐形水印技术 SynthID
+  platform: bilibili
+  id: BV16MhzzuEoS
+  channel: 零重力瓦力
+  lang: zh
+  kind: short
+  topic: general
+  note_zh: 2 分钟速览 SynthID。
+  note_en: 2-minute SynthID overview (Chinese).
+- title: 【柴知道×阿里】这帧截图里隐藏了多少信息？视频数字水印如何改变你的生活？
+  platform: bilibili
+  id: BV1mv411J77v
+  channel: 柴知道
+  lang: zh
+  kind: short
+  topic: video
+  note_zh: 动画科普视频数字水印的应用。
+  note_en: Animated explainer on video watermarking in daily life (Chinese).
+- title: 【图片、文字盲水印】一种肉眼无法看到的水印技术!!!
+  platform: bilibili
+  id: BV1Cz4y1u7XN
+  channel: 云影同学yunyuv
+  lang: zh
+  kind: short
+  topic: other
+  note_zh: 盲水印（频域）科普与演示。
+  note_en: Blind (frequency-domain) watermark demo (Chinese).

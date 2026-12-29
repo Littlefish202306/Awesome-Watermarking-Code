@@ -22,7 +22,8 @@ CATEGORIES = {
     "audio": {"en": "Audio & Speech Watermarking", "zh": "音频 / 语音水印", "icon": "🔊"},
     "video": {"en": "Video Watermarking", "zh": "视频水印", "icon": "🎬"},
     "model_data": {"en": "Model / Dataset Watermarking & Fingerprinting", "zh": "模型 / 数据集水印与指纹", "icon": "🧠"},
-    "other": {"en": "3D, Traditional & Other", "zh": "3D、传统数字水印及其他", "icon": "🧩"},
+    "3d": {"en": "3D Watermarking (NeRF / 3DGS / Mesh)", "zh": "3D 水印（NeRF / 3D 高斯 / 网格）", "icon": "🧊"},
+    "other": {"en": "Traditional & Other", "zh": "传统数字水印及其他", "icon": "🧩"},
 }
 
 REQUIRED = ["title", "year", "code", "type"]

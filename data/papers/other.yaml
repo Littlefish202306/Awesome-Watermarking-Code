@@ -1,13 +1,5 @@
 category: other
 entries:
-- title: 'CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields'
-  arxiv: '2307.11526'
-  venue: ICCV
-  year: 2023
-  code: https://github.com/luo-ziyuan/CopyRNeRF
-  framework: PyTorch
-  type: 3D / NeRF
-  tags: [NeRF]
 - title: invisible-watermark (DWT-DCT / DWT-DCT-SVD / RivaGAN)
   venue: Tool
   year: 2020

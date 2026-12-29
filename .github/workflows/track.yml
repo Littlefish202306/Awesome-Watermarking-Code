@@ -34,7 +34,7 @@ jobs:
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data README.md README_zh.md TRACKED.md docs/data
+          git add data README.md README_zh.md TRACKED.md docs/data docs/assets
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "feat(track): ${{ steps.track.outputs.new_papers }} new paper(s) with code [auto]"
           git push

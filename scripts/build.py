@@ -131,6 +131,134 @@ def fill(template: str, mapping: dict) -> str:
     return template
 
 
+PALETTE = {"llm_text": "#22d3ee", "image": "#818cf8", "generative": "#e879f9", "audio": "#34d399",
+           "video": "#fbbf24", "3d": "#fb7185", "model_data": "#60a5fa", "other": "#94a3b8"}
+ASSETS = ROOT / "docs" / "assets"
+
+
+def xml(s: str) -> str:
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;").replace('"', "&quot;")
+
+
+def trend_svg(papers: list[dict], tracked: list[dict]) -> str:
+    """Stacked bar chart: papers with code per year and modality (curated + tracked)."""
+    rows = [(int(p["year"]), p["category"]) for p in papers] + [(int(t["date"][:4]), t.get("category", "other")) for t in tracked]
+    years = list(range(2017, max(y for y, _ in rows) + 1))
+    cats = list(CATEGORIES)
+    tab = {y: Counter(c for yy, c in rows if yy == y) for y in years}
+    vmax = max(sum(tab[y].values()) for y in years) or 1
+    W, H, L, B, T = 1000, 330, 50, 270, 40
+    bw = (W - L - 20) / len(years) * 0.68
+    out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H + 40}" width="{W}" height="{H + 40}">',
+           '<rect width="100%" height="100%" rx="16" fill="#0b1120"/>',
+           '<style>text{font-family:Inter,-apple-system,Segoe UI,Arial,sans-serif}</style>',
+           f'<text x="{L}" y="28" fill="#e8edf7" font-size="17" font-weight="700">Watermarking papers with code per year</text>',
+           f'<text x="{W - 20}" y="28" fill="#8b96ad" font-size="12" text-anchor="end">curated + auto-tracked · {today()}</text>']
+    for g in range(5):
+        y = B - (B - T - 10) * g / 4
+        out.append(f'<line x1="{L}" x2="{W - 20}" y1="{y:.1f}" y2="{y:.1f}" stroke="#ffffff12"/>'
+                   f'<text x="{L - 8}" y="{y + 4:.1f}" fill="#5d6880" font-size="11" text-anchor="end">{round(vmax * g / 4)}</text>')
+    for i, y in enumerate(years):
+        x = L + (W - L - 20) / len(years) * (i + 0.16)
+        acc = 0.0
+        for c in cats:
+            v = tab[y][c]
+            if not v:
+                continue
+            h = (B - T - 10) * v / vmax
+            out.append(f'<rect x="{x:.1f}" y="{B - acc - h:.1f}" width="{bw:.1f}" height="{h + 0.6:.1f}" fill="{PALETTE[c]}"/>')
+            acc += h
+        total = sum(tab[y].values())
+        if total:
+            out.append(f'<text x="{x + bw / 2:.1f}" y="{B - acc - 6:.1f}" fill="#cbd5e1" font-size="11" text-anchor="middle">{total}</text>')
+        out.append(f'<text x="{x + bw / 2:.1f}" y="{B + 18}" fill="#8b96ad" font-size="12" text-anchor="middle">{y}</text>')
+    lx, ly = L, H + 2
+    for c in cats:
+        name = CATEGORIES[c]["en"].split(" (")[0].replace(" Watermarking", "")
+        wdt = 16 + len(name) * 7.2 + 18
+        if lx + wdt > W - 10:
+            lx, ly = L, ly + 18
+        out.append(f'<rect x="{lx}" y="{ly}" width="11" height="11" rx="3" fill="{PALETTE[c]}"/>'
+                   f'<text x="{lx + 16}" y="{ly + 10}" fill="#a5b0c7" font-size="12">{xml(name)}</text>')
+        lx += wdt
+    out.append("</svg>")
+    return "\n".join(out)
+
+
+def video_card_svg(v: dict) -> str:
+    """Thumbnail card for videos without an embeddable thumbnail (e.g. bilibili)."""
+    title = v["title"]
+    lines, cur = [], ""
+    for ch in title:
+        cur += ch
+        width = sum(2 if ord(c) > 0x2e80 else 1 for c in cur)
+        if width >= 26:
+            lines.append(cur)
+            cur = ""
+    if cur:
+        lines.append(cur)
+    lines = lines[:3]
+    tx = "".join(f'<text x="28" y="{92 + i * 34}" fill="#f1f5f9" font-size="25" font-weight="700">{xml(l)}</text>'
+                 for i, l in enumerate(lines))
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" width="480" height="270">'
+            '<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e1b4b"/>'
+            '<stop offset="1" stop-color="#0e7490"/></linearGradient></defs>'
+            '<style>text{font-family:"PingFang SC","Microsoft YaHei",Inter,Arial,sans-serif}</style>'
+            '<rect width="480" height="270" rx="14" fill="url(#g)"/>'
+            '<rect x="20" y="20" width="74" height="26" rx="6" fill="#fb7299"/>'
+            '<text x="57" y="38" fill="#fff" font-size="14" font-weight="700" text-anchor="middle">bilibili</text>'
+            f'{tx}<text x="28" y="242" fill="#c7d2fe" font-size="16">{xml(v.get("channel", ""))}</text>'
+            '<circle cx="420" cy="222" r="26" fill="#00000066" stroke="#ffffff66"/>'
+            '<path d="M412 208 L436 222 L412 236 Z" fill="#fff"/></svg>')
+
+
+def video_url(v: dict) -> str:
+    return (f"https://www.youtube.com/watch?v={v['id']}" if v["platform"] == "youtube"
+            else f"https://www.bilibili.com/video/{v['id']}")
+
+
+def video_thumb(v: dict) -> str:
+    return (f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg" if v["platform"] == "youtube"
+            else f"docs/assets/videos/{v['id']}.svg")
+
+
+def render_videos(videos: list[dict], lang: str) -> str:
+    vs = sorted(videos, key=lambda v: (not v.get("featured"), v["lang"] != lang))
+    feat = [v for v in vs if v.get("featured")][:6]
+    cells = [f'<td width="33%" valign="top"><a href="{video_url(v)}"><img src="{video_thumb(v)}" width="100%" alt="{xml(v["title"])}"></a>'
+             f'<br><sub><b>{xml(v["title"][:60])}</b><br>{xml(v["channel"])}</sub></td>' for v in feat]
+    grid = "<table>\n" + "".join("<tr>" + "".join(cells[i:i + 3]) + "</tr>\n" for i in range(0, len(cells), 3)) + "</table>\n"
+    kind = {"en": {"talk": "Talk", "explainer": "Explainer", "short": "Short", "podcast": "Podcast", "paper": "Paper reading"},
+            "zh": {"talk": "学术报告", "explainer": "科普", "short": "短视频", "podcast": "播客", "paper": "论文解读"}}[lang]
+    head = ("| | Video | Channel | Type | Notes |" if lang == "en" else "| | 视频 | 作者/频道 | 类型 | 说明 |") + "\n|:-:|---|---|:-:|---|"
+    rows = [head]
+    for v in vs:
+        icon = "📺" if v["platform"] == "bilibili" else "▶️"
+        lg = "🇨🇳" if v["lang"] == "zh" else "🇬🇧"
+        rows.append(f"| {icon}{lg} | [{esc(v['title'])}]({video_url(v)}) | {esc(v['channel'])} | {kind.get(v['kind'], v['kind'])} | "
+                    f"{esc(v.get('note_' + lang, ''))} |")
+    return grid + "\n<details><summary>" + ("All videos" if lang == "en" else "全部视频") + f" ({len(vs)})</summary>\n\n" + "\n".join(rows) + "\n\n</details>"
+
+
+def load_videos() -> list[dict]:
+    f = ROOT / "data" / "videos.yaml"
+    if not f.exists():
+        return []
+    import yaml
+    vs = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("entries") or []
+    seen, out = set(), []
+    for v in vs:
+        k = (v["platform"], v["id"])
+        if k in seen:
+            raise SystemExit(f"duplicate video: {k}")
+        seen.add(k)
+        for r in ("title", "platform", "id", "channel", "lang", "kind", "topic"):
+            if not v.get(r):
+                raise SystemExit(f"video {v.get('title')} missing '{r}'")
+        out.append(v)
+    return out
+
+
 def main() -> None:
     cfg = load_config()
     papers = load_papers()
@@ -142,13 +270,25 @@ def main() -> None:
     repo = cfg.get("repo", "YOUR_GITHUB_ID/Awesome-Watermarking-Code")
     site = cfg.get("site_url") or f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/"
     latest_n = int(cfg.get("readme_latest", 30))
+    videos = load_videos()
+
+    # ---- generated images for README ----
+    (ASSETS / "videos").mkdir(parents=True, exist_ok=True)
+    (ASSETS / "trend.svg").write_text(trend_svg(papers, tracked), encoding="utf-8")
+    for v in videos:
+        if v["platform"] != "youtube":
+            (ASSETS / "videos" / f"{v['id']}.svg").write_text(video_card_svg(v), encoding="utf-8")
+    n_repos = len({github_slug(p["code"]) for p in papers})
+    n_stars = sum((meta.get("repos", {}).get(s, {}).get("stars") or 0) for s in {github_slug(p["code"]) for p in papers})
 
     for lang, tpl, out in [("en", "README.en.md", "README.md"), ("zh", "README.zh.md", "README_zh.md")]:
         toc, tables = render_tables(papers, meta, lang)
         text = fill((TEMPLATES / tpl).read_text(encoding="utf-8"), {
             "REPO": repo, "SITE": site, "STATS": stats_line(papers, tracked, lang),
             "TOC": toc, "TABLES": tables, "LATEST": render_tracked(tracked, lang, latest_n),
-            "N_TRACKED": str(len(tracked)),
+            "N_TRACKED": str(len(tracked)), "VIDEOS": render_videos(videos, lang), "N_VIDEOS": str(len(videos)),
+            "N_PAPERS": str(len(papers)), "N_REPOS": str(n_repos), "N_STARS": f"{n_stars / 1000:.0f}k",
+            "N_3D": str(sum(p["category"] == "3d" for p in papers)),
         })
         (ROOT / out).write_text(text, encoding="utf-8")
 
@@ -184,6 +324,8 @@ def main() -> None:
         encoding="utf-8")
     (DOCS_DATA / "tracked.json").write_text(json.dumps({
         "updated": today(), "papers": tracked_web}, ensure_ascii=False, indent=0), encoding="utf-8")
+    (DOCS_DATA / "videos.json").write_text(json.dumps({
+        "updated": today(), "videos": videos}, ensure_ascii=False, indent=0), encoding="utf-8")
 
     by_cat = Counter(p["category"] for p in papers)
     print(f"built: {len(papers)} curated papers, {len(tracked)} tracked | " +

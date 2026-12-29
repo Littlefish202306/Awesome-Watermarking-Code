@@ -22,7 +22,8 @@ Edit the YAML file of the matching category in [`data/papers/`](data/papers) —
 | `audio.yaml` | Audio & speech |
 | `video.yaml` | Video |
 | `model_data.yaml` | DNN / LLM model watermarking & fingerprinting, dataset watermarking |
-| `other.yaml` | 3D/NeRF/Gaussian splatting, traditional (DWT/DCT/SVD) tools, other modalities |
+| `3d.yaml` | NeRF / 3D Gaussian Splatting / mesh / point cloud watermarking & steganography |
+| `other.yaml` | Traditional (DWT/DCT/SVD) tools, other modalities |
 
 ```yaml
 - title: 'Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust'  # exact title (quote if it contains ':')
@@ -45,6 +46,13 @@ pip install -r requirements.txt
 python scripts/build.py           # validates schema, regenerates README + website data
 python scripts/verify.py          # optional: checks arXiv titles and repo links (network needed)
 ```
+
+## Add a video / 推荐视频
+
+Append an entry to [`data/videos.yaml`](data/videos.yaml) (YouTube or bilibili): `title`, `platform`, `id`
+(YouTube video id or bilibili `BV…`), `channel`, `lang` (`en`/`zh`), `kind` (`talk`/`explainer`/`short`/`paper`/`podcast`),
+`topic` (a paper category or `general`) and optional `note_zh` / `note_en` / `featured`.
+在 `data/videos.yaml` 中追加条目即可，网站与 README 会自动展示。
 
 ## Curate auto-tracked papers / 整理自动追踪的论文
 
