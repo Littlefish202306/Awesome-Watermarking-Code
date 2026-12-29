@@ -24,6 +24,7 @@ jobs:
           { echo '## Verification report'; echo '```'; tail -n 80 verify.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
       - name: Rebuild & commit
         run: |
+          python scripts/fetch_covers.py || true
           python scripts/build.py
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

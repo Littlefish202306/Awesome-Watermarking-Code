@@ -34,8 +34,16 @@
   <rect width="1280" height="380" fill="url(#bits2)" opacity=".35"/>
   <!-- hidden watermark revealed by the scanning beam -->
   <g mask="url(#scanmask)"><rect width="1280" height="380" fill="url(#gr)" mask="url(#wm)" opacity=".55"/></g>
-  <circle class="ring" cx="1110" cy="95" r="40"/><circle class="ring r2" cx="1110" cy="95" r="40"/><circle class="ring r3" cx="1110" cy="95" r="40"/>
-  <path class="drop" d="M1110 52 C1094 78 1086 92 1086 106 a24 24 0 0 0 48 0 C1134 92 1126 78 1110 52z" fill="url(#gr)"/>
+  <circle class="ring" cx="1110" cy="95" r="52"/><circle class="ring r2" cx="1110" cy="95" r="52"/><circle class="ring r3" cx="1110" cy="95" r="52"/>
+  <g class="drop"><g transform="translate(1062,47) scale(1.5)">
+    <rect x="1.5" y="1.5" width="61" height="61" rx="16" fill="#0a0f1d" stroke="url(#gr)" stroke-width="1.2"/>
+    <path d="M11 47.5c3.5 4.6 10.8 8 21 8s17.5-3.4 21-8" fill="none" stroke="url(#gr)" stroke-width="1.6" stroke-linecap="round" opacity=".45"/>
+    <path d="M32 8.5C25.2 18.6 18 27.4 18 37.2a14 14 0 0 0 28 0C46 27.4 38.8 18.6 32 8.5z" fill="url(#gr)"/>
+    <path d="M23.6 33.4l3.9 9.2 4.5-7.4 4.5 7.4 3.9-9.2" fill="none" stroke="#0a0f1d" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M26.4 22.6c-1.7 2.6-3 5-3.6 7.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+    <circle cx="47.5" cy="15.5" r="1.6" fill="#22d3ee"/><circle cx="52.5" cy="15.5" r="1.6" fill="#22d3ee" opacity=".35"/>
+    <circle cx="47.5" cy="20.5" r="1.6" fill="#818cf8" opacity=".35"/><circle cx="52.5" cy="20.5" r="1.6" fill="#e879f9"/>
+  </g></g>
   <text x="70" y="150" class="t1">Awesome Watermarking</text>
   <text x="70" y="214" class="t1"><tspan fill="url(#gr)">with Code</tspan></text>
   <text x="72" y="258" class="t2">Every watermarking paper that ships code · 只收录开源代码的水印论文 · auto-tracked weekly</text>

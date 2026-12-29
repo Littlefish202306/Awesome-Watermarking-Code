@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="wmg" x1="14" y1="8" x2="50" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/>
+    </linearGradient>
+    <linearGradient id="wmb" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity=".9"/><stop offset="1" stop-color="#e879f9" stop-opacity=".6"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="16" fill="#0a0f1d" stroke="url(#wmb)" stroke-width="1.5"/>
+  <!-- ripple arcs: the watermark spreading -->
+  <path d="M11 47.5c3.5 4.6 10.8 8 21 8s17.5-3.4 21-8" fill="none" stroke="url(#wmg)" stroke-width="1.6" stroke-linecap="round" opacity=".45"/>
+  <!-- droplet -->
+  <path d="M32 8.5C25.2 18.6 18 27.4 18 37.2a14 14 0 0 0 28 0C46 27.4 38.8 18.6 32 8.5z" fill="url(#wmg)"/>
+  <!-- hidden W carved into the drop -->
+  <path d="M23.6 33.4l3.9 9.2 4.5-7.4 4.5 7.4 3.9-9.2" fill="none" stroke="#0a0f1d" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- highlight -->
+  <path d="M26.4 22.6c-1.7 2.6-3 5-3.6 7.3" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" opacity=".55"/>
+  <!-- bits -->
+  <circle cx="47.5" cy="15.5" r="1.6" fill="#22d3ee"/><circle cx="52.5" cy="15.5" r="1.6" fill="#22d3ee" opacity=".35"/>
+  <circle cx="47.5" cy="20.5" r="1.6" fill="#818cf8" opacity=".35"/><circle cx="52.5" cy="20.5" r="1.6" fill="#e879f9"/>
+</svg>

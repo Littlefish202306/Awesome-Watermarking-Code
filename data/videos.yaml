@@ -1,6 +1,7 @@
 # Watermarking videos: talks, explainers and short videos.
 # Fields: title, platform (youtube|bilibili), id, channel, lang (en|zh), kind (talk|explainer|short|podcast|paper),
-#         topic (one of the paper categories or "general"), minutes (optional), note_zh / note_en (optional), featured (optional)
+#         topic (one of the paper categories or "general"), cover (bilibili cover URL; downloaded by scripts/fetch_covers.py),
+#         note_zh / note_en (optional), featured (optional)
 # Verified with YouTube oEmbed / Bilibili pages. To add a video, append an entry and open a PR.
 entries:
 - title: 'SynthID: A tool for watermarking and identifying AI-generated content'
@@ -125,6 +126,7 @@ entries:
 - title: AI水印到底藏哪了？
   platform: bilibili
   id: BV1q8nf6JEo9
+  cover: https://i1.hdslb.com/bfs/archive/636d49dfac3482fe9f933449a0d99da9f3131671.jpg
   channel: 隔壁的程序员老王
   lang: zh
   kind: explainer
@@ -135,6 +137,7 @@ entries:
 - title: '[FAI] 港科广 何海韵 | 分布信息嵌入：面向大语言模型水印的理论框架'
   platform: bilibili
   id: BV159ygBAENq
+  cover: https://i1.hdslb.com/bfs/archive/a7de14fa96f7959cae39758e9bb329e269ec5c91.jpg
   channel: FAI-Seminar
   lang: zh
   kind: talk
@@ -145,6 +148,7 @@ entries:
 - title: 大语言模型时代的数字水印技术
   platform: bilibili
   id: BV1Qh1xY2E4y
+  cover: https://i1.hdslb.com/bfs/archive/1834363bdc83626c95d215b9ff1eae11455c7357.jpg
   channel: AI论文小小编
   lang: zh
   kind: paper
@@ -154,6 +158,7 @@ entries:
 - title: Claude 如何给生成的文本加水印？
   platform: bilibili
   id: BV1gcgP6sEb1
+  cover: https://i1.hdslb.com/bfs/archive/a6c637a3e58e856f9b6040f46dd8710f264c038c.jpg
   channel: 左顾右盼的豆腐
   lang: zh
   kind: explainer
@@ -163,6 +168,7 @@ entries:
 - title: Claude的隐形水印，换个模型重写就能洗掉吗？
   platform: bilibili
   id: BV1p5uz6zEka
+  cover: https://i0.hdslb.com/bfs/archive/999b9b0baf6591ffead2e044d7ee45aacdcc1fff.jpg
   channel: 老高AI观察
   lang: zh
   kind: short
@@ -172,6 +178,7 @@ entries:
 - title: AI前沿：数字水印、知识追踪和检索链增强生成
   platform: bilibili
   id: BV1Z8FpeDEyN
+  cover: https://i1.hdslb.com/bfs/archive/46b6582c09e1c08f2cfed0f952e915ab236addcd.jpg
   channel: 爱可可-爱生活
   lang: zh
   kind: paper
@@ -181,6 +188,7 @@ entries:
 - title: 数字水印技术新进展
   platform: bilibili
   id: BV1LxJzzqEFi
+  cover: https://i2.hdslb.com/bfs/archive/d87a2a7be98cc3659f4817feb4bf2878ef8bbd6a.jpg
   channel: 我变秃了但还没有变强
   lang: zh
   kind: paper
@@ -190,6 +198,7 @@ entries:
 - title: “隐形水印”来了！AI代写一查便知
   platform: bilibili
   id: BV1WKbS6WEy9
+  cover: https://i2.hdslb.com/bfs/archive/591afe8a4ec6e29d3b4cfaeb4a5970a51cf05b61.jpg
   channel: 杜雨说AI
   lang: zh
   kind: short
@@ -199,6 +208,7 @@ entries:
 - title: AI图片水印 到底藏哪了
   platform: bilibili
   id: BV1We1UzVEYZ
+  cover: https://i2.hdslb.com/bfs/archive/5515f6ff26d32529798d5d1421d1d4d29a2594ad.jpg
   channel: 隔壁的程序员老王
   lang: zh
   kind: explainer
@@ -209,6 +219,7 @@ entries:
 - title: AI生成的内容能被识别吗？16分钟了解SynthID水印与局限
   platform: bilibili
   id: BV1McUazkEtb
+  cover: https://i1.hdslb.com/bfs/archive/c159bf4611dc9328cdfedfe7ba5fece78360e994.jpg
   channel: AI龙小弟
   lang: zh
   kind: explainer
@@ -218,6 +229,7 @@ entries:
 - title: Deepmind 隐形水印技术 SynthID
   platform: bilibili
   id: BV16MhzzuEoS
+  cover: https://i2.hdslb.com/bfs/archive/e823a8af120ff44e4c6d99953b1b3e80007b2b6b.jpg
   channel: 零重力瓦力
   lang: zh
   kind: short
@@ -227,6 +239,7 @@ entries:
 - title: 【柴知道×阿里】这帧截图里隐藏了多少信息？视频数字水印如何改变你的生活？
   platform: bilibili
   id: BV1mv411J77v
+  cover: https://i1.hdslb.com/bfs/archive/d9bcd079427df664fd857bd206fdefbb310a1003.jpg
   channel: 柴知道
   lang: zh
   kind: short
@@ -236,6 +249,7 @@ entries:
 - title: 【图片、文字盲水印】一种肉眼无法看到的水印技术!!!
   platform: bilibili
   id: BV1Cz4y1u7XN
+  cover: https://i1.hdslb.com/bfs/archive/6f013e3e479caef94de1903f02c50e08046a9c10.jpg
   channel: 云影同学yunyuv
   lang: zh
   kind: short

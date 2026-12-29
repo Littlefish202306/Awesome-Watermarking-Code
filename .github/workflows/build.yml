@@ -23,6 +23,8 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -r requirements.txt
+      - name: Fetch video covers
+        run: python scripts/fetch_covers.py || true
       - name: Generate README / website data
         run: python scripts/build.py
       - name: Commit generated files

@@ -218,8 +218,11 @@ def video_url(v: dict) -> str:
 
 
 def video_thumb(v: dict) -> str:
-    return (f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg" if v["platform"] == "youtube"
-            else f"docs/assets/videos/{v['id']}.svg")
+    if v["platform"] == "youtube":
+        return f"https://i.ytimg.com/vi/{v['id']}/mqdefault.jpg"
+    if (ASSETS / "videos" / f"{v['id']}.jpg").exists():
+        return f"docs/assets/videos/{v['id']}.jpg"
+    return f"docs/assets/videos/{v['id']}.svg"
 
 
 def render_videos(videos: list[dict], lang: str) -> str:
@@ -278,6 +281,7 @@ def main() -> None:
     for v in videos:
         if v["platform"] != "youtube":
             (ASSETS / "videos" / f"{v['id']}.svg").write_text(video_card_svg(v), encoding="utf-8")
+        v["thumb"] = video_thumb(v).replace("docs/", "", 1)  # path relative to the website root
     n_repos = len({github_slug(p["code"]) for p in papers})
     n_stars = sum((meta.get("repos", {}).get(s, {}).get("stars") or 0) for s in {github_slug(p["code"]) for p in papers})
 

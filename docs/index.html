@@ -3,17 +3,44 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Awesome Watermarking with Code · 水印论文代码库</title>
+<title>WMCode · Awesome Watermarking with Code · 水印论文代码库</title>
 <meta name="description" content="Watermarking papers with open-source code: LLM text, image, diffusion, audio, video, 3D (NeRF / Gaussian Splatting), model & dataset watermarking. Interactive demos, videos and weekly auto-tracking.">
-<meta property="og:title" content="Awesome Watermarking with Code">
+<meta property="og:title" content="WMCode · Awesome Watermarking with Code">
 <meta property="og:description" content="Every watermarking paper that ships code — searchable, auto-tracked weekly, with interactive demos.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💧</text></svg>">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="ig" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#22d3ee"/><stop offset=".55" stop-color="#818cf8"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+  </defs>
+  <symbol id="i-llm_text" viewBox="0 0 24 24"><path d="M4 6h11M4 10.5h16M4 15h9M4 19.5h6"/><path d="M18.5 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9.5" r="1.8"/><path d="M3.5 17.5l5-5 4 4 2.5-2.5 5.5 5.5"/></symbol>
+  <symbol id="i-generative" viewBox="0 0 24 24"><path d="M12 3l1.8 4.9L18.7 9.7l-4.9 1.8L12 16.4l-1.8-4.9L5.3 9.7l4.9-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8zM5.5 15l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5L3.4 17.1l1.5-.6z"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 12h1.5M6.5 8.5v7M10 5v14M13.5 8v8M17 10v4M20.5 11.5v1"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.2 9.3v5.4l4.6-2.7z"/><path d="M3 9h2M3 15h2M19 9h2M19 15h2"/></symbol>
+  <symbol id="i-3d" viewBox="0 0 24 24"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></symbol>
+  <symbol id="i-model_data" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.7 7.1l3.6 3.8M6.7 16.9l3.6-3.8M13.7 10.9l3.6-3.8M13.7 13.1l3.6 3.8"/></symbol>
+  <symbol id="i-other" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><path d="M17 13.5v7M13.5 17h7"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+  <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+  <symbol id="i-weights" viewBox="0 0 24 24"><path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5M4 16.5L12 21l8-4.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+  <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.5L4.6 18.3A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.7L14 9.5V3"/><path d="M7.5 15h9"/></symbol>
+  <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></symbol>
+</svg>
+
 <nav class="topnav">
   <div class="wrap nav-in">
-    <a class="brand" href="#top">💧 <b>WM</b>Code</a>
+    <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30"><span><b>WM</b>Code</span></a>
     <div class="nav-links">
       <a href="#start" data-i18n="navStart">Start</a>
       <a href="#landscape" data-i18n="navLandscape">Landscape</a>
@@ -23,7 +50,7 @@
     </div>
     <div class="nav-actions">
       <button id="lang" class="btn ghost sm">中文</button>
-      <a id="gh" class="btn sm" href="#" target="_blank" rel="noopener">★ Star</a>
+      <a id="gh" class="btn sm" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg><span>Star</span></a>
     </div>
   </div>
 </nav>
@@ -34,174 +61,199 @@
     <div class="pill"><span class="dot"></span><span data-i18n="heroPill">Auto-tracked weekly from arXiv & Hugging Face</span></div>
     <h1><span data-i18n="heroT1">Every watermarking paper</span><br><span class="grad" data-i18n="heroT2">that ships code.</span></h1>
     <p class="lead" data-i18n="heroLead">LLM text · Image · Diffusion · Audio · Video · 3D / NeRF / 3DGS · Model & Dataset — curated for reproducibility, with live demos and videos.</p>
-    <div class="counters" id="counters"></div>
     <div class="cta">
-      <a class="btn lg" href="#papers" data-i18n="ctaBrowse">Browse papers →</a>
-      <a class="btn lg ghost" href="#lab" data-i18n="ctaLab">Try the Watermark Lab</a>
-      <a class="btn lg ghost" href="#videos" data-i18n="ctaVideos">▶ Watch videos</a>
+      <a class="btn lg" href="#papers"><span data-i18n="ctaBrowse">Browse papers</span><svg class="i"><use href="#i-arrow"/></svg></a>
+      <a class="btn lg ghost" href="#lab"><svg class="i"><use href="#i-lab"/></svg><span data-i18n="ctaLab">Try the Watermark Lab</span></a>
+      <a class="btn lg ghost" href="#videos"><svg class="i"><use href="#i-play"/></svg><span data-i18n="ctaVideos">Watch videos</span></a>
     </div>
-    <p class="hint" data-i18n="heroHint">Move your mouse over the background — the hidden watermark appears.</p>
+    <div class="counters" id="counters"></div>
+    <p class="hint"><span class="kbd">↖</span><span data-i18n="heroHint">Move your cursor — the hidden watermark appears. Click to send a ripple.</span></p>
   </div>
+  <div class="hero-fade"></div>
 </header>
 
 <main>
-  <section class="section wrap" id="start">
-    <div class="sec-head">
-      <h2 data-i18n="startT">🚀 Start here: reproduce faster</h2>
-      <p data-i18n="startD">Don't re-implement baselines. These unified codebases cover most published methods.</p>
-    </div>
-    <div class="grid toolkits" id="toolkits"></div>
-  </section>
-
-  <section class="section wrap" id="landscape">
-    <div class="sec-head">
-      <h2 data-i18n="landT">🗺️ The watermarking landscape</h2>
-      <p data-i18n="landD">Click a modality to explore its papers.</p>
-    </div>
-    <div class="grid cats" id="cats"></div>
-    <div class="grid two charts">
-      <div class="panel">
-        <h3 data-i18n="trendT">Papers with code per year</h3>
-        <div id="trend"></div>
+  <section class="section" id="start" data-wm="REPRODUCE">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>01</i><span data-i18n="startE">Start here</span></span>
+        <h2 data-i18n="startT">Reproduce faster with unified codebases</h2>
+        <p data-i18n="startD">Don't re-implement baselines. These toolkits already cover most published methods.</p>
       </div>
-      <div class="panel">
-        <h3 data-i18n="topT">Most-starred repositories</h3>
-        <div id="toprepos"></div>
-      </div>
+      <div class="grid toolkits" id="toolkits"></div>
     </div>
   </section>
 
-  <section class="section wrap" id="lab">
-    <div class="sec-head">
-      <h2 data-i18n="labT">🧪 Watermark Lab — feel how it works</h2>
-      <p data-i18n="labD">Two classic ideas, running entirely in your browser. Nothing is uploaded.</p>
-    </div>
-    <div class="lab-tabs">
-      <button class="active" data-lab="text" data-i18n="labText">📝 LLM text: green / red list</button>
-      <button data-lab="image" data-i18n="labImage">🖼️ Image: spread-spectrum watermark</button>
-    </div>
-
-    <div class="panel lab" id="lab-text">
-      <div class="lab-grid">
-        <div>
-          <label class="lbl" data-i18n="txtInput">Text (edit me)</label>
-          <textarea id="t-in" rows="7"></textarea>
-          <div class="row">
-            <label class="lbl inline">key <input id="t-key" type="number" value="42" min="1"></label>
-            <label class="lbl inline">γ <input id="t-gamma" type="range" min="0.1" max="0.9" step="0.05" value="0.5"><span id="t-gamma-v">0.50</span></label>
-            <label class="lbl inline">δ <input id="t-delta" type="range" min="0" max="1" step="0.05" value="1"><span id="t-delta-v">1.00</span></label>
-          </div>
-          <div class="row">
-            <button class="btn sm" id="t-wm" data-i18n="txtEmbed">✨ Embed watermark</button>
-            <button class="btn sm ghost" id="t-attack" data-i18n="txtAttack">🗡️ Paraphrase attack (30%)</button>
-            <button class="btn sm ghost" id="t-reset" data-i18n="txtReset">↺ Reset</button>
-          </div>
-          <p class="small" data-i18n="txtHow">How it works: the previous word + a secret key seed a hash that splits the vocabulary into a green list (fraction γ) and a red list. Watermarking prefers green words (here a synonym swap with strength δ stands in for the logit bias of KGW). The detector recomputes the lists and runs a one-proportion z-test — no model needed.</p>
-        </div>
-        <div>
-          <label class="lbl" data-i18n="txtDetect">Detector view</label>
-          <div id="t-out" class="tokens"></div>
-          <div class="meter">
-            <div class="meter-bar"><div id="t-bar"></div><span class="thr" title="z = 4"></span></div>
-            <div class="meter-lbl"><span id="t-z">z = 0.00</span><span id="t-verdict"></span></div>
-          </div>
-          <p class="small" id="t-stats"></p>
-        </div>
+  <section class="section" id="landscape" data-wm="LANDSCAPE">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>02</i><span data-i18n="landE">Landscape</span></span>
+        <h2 data-i18n="landT">Eight modalities, one map</h2>
+        <p data-i18n="landD">Hover to reveal, click to explore a modality's papers.</p>
       </div>
-    </div>
-
-    <div class="panel lab hidden" id="lab-image">
-      <div class="lab-grid img">
-        <div class="img-col">
-          <div class="imgs">
-            <figure><canvas id="i-orig"></canvas><figcaption data-i18n="imgOrig">Original</figcaption></figure>
-            <figure><canvas id="i-wm"></canvas><figcaption data-i18n="imgWm">Watermarked</figcaption></figure>
-            <figure><canvas id="i-diff"></canvas><figcaption data-i18n="imgDiff">Difference × 25</figcaption></figure>
-            <figure><canvas id="i-att"></canvas><figcaption data-i18n="imgAtt">After attack</figcaption></figure>
-          </div>
-          <div class="row">
-            <label class="btn sm ghost file"><input type="file" id="i-file" accept="image/*"><span data-i18n="imgUpload">📁 Use my image</span></label>
-            <label class="lbl inline">msg <input id="i-msg" maxlength="4" value="WM26"></label>
-            <label class="lbl inline">α <input id="i-alpha" type="range" min="1" max="12" step="0.5" value="4"><span id="i-alpha-v">4</span></label>
-          </div>
+      <div class="grid cats" id="cats"></div>
+      <div class="grid two charts">
+        <div class="panel spot">
+          <div class="panel-h"><h3 data-i18n="trendT">Papers with code per year</h3><span class="muted small" data-i18n="trendS">curated + auto-tracked</span></div>
+          <div id="trend"></div>
         </div>
-        <div>
-          <label class="lbl" data-i18n="imgAttacks">Attacks</label>
-          <div class="att">
-            <label>JPEG q <input id="a-jpeg" type="range" min="10" max="100" value="100"><span id="a-jpeg-v">100</span></label>
-            <label>noise σ <input id="a-noise" type="range" min="0" max="30" value="0"><span id="a-noise-v">0</span></label>
-            <label>bright <input id="a-bright" type="range" min="-60" max="60" value="0"><span id="a-bright-v">0</span></label>
-            <label>crop % <input id="a-crop" type="range" min="0" max="40" value="0"><span id="a-crop-v">0</span></label>
-          </div>
-          <div class="bits" id="i-bits"></div>
-          <div class="kv">
-            <div><span>PSNR</span><b id="i-psnr">–</b></div>
-            <div><span data-i18n="imgAcc">Bit accuracy</span><b id="i-acc">–</b></div>
-            <div><span data-i18n="imgDecoded">Decoded</span><b id="i-dec">–</b></div>
-          </div>
-          <p class="small" data-i18n="imgHow">Each of the 32 message bits modulates a secret ±1 pseudo-random pattern (spread spectrum) added to the luminance with strength α. Decoding correlates the image with each pattern — no original needed (blind). Deep watermarks (HiDDeN, StegaStamp, WAM, Video Seal) learn this embedding end-to-end with differentiable attack layers.</p>
+        <div class="panel spot">
+          <div class="panel-h"><h3 data-i18n="topT">Most-starred repositories</h3><span class="muted small">GitHub ★</span></div>
+          <div id="toprepos"></div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section wrap" id="papers">
-    <div class="sec-head">
-      <h2 data-i18n="papersT">📚 Papers with code</h2>
-      <p data-i18n="papersD">Curated entries are verified (arXiv ID + repository). "Latest" is discovered automatically every week.</p>
+  <section class="section" id="lab" data-wm="LAB">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>03</i><span data-i18n="labE">Watermark Lab</span></span>
+        <h2 data-i18n="labT">Feel how a watermark works</h2>
+        <p data-i18n="labD">Two classic ideas, running entirely in your browser. Nothing is uploaded.</p>
+      </div>
+      <div class="seg lab-tabs">
+        <button class="active" data-lab="text"><svg class="i"><use href="#i-llm_text"/></svg><span data-i18n="labText">LLM text · green/red list</span></button>
+        <button data-lab="image"><svg class="i"><use href="#i-image"/></svg><span data-i18n="labImage">Image · spread spectrum</span></button>
+      </div>
+
+      <div class="panel lab" id="lab-text">
+        <div class="lab-grid">
+          <div>
+            <label class="lbl" data-i18n="txtInput">Text (edit me)</label>
+            <textarea id="t-in" rows="8"></textarea>
+            <div class="row">
+              <label class="lbl inline">key <input id="t-key" type="number" value="42" min="1"></label>
+              <label class="lbl inline">γ <input id="t-gamma" type="range" min="0.1" max="0.9" step="0.05" value="0.5"><span id="t-gamma-v">0.50</span></label>
+              <label class="lbl inline">δ <input id="t-delta" type="range" min="0" max="1" step="0.05" value="1"><span id="t-delta-v">1.00</span></label>
+            </div>
+            <div class="row">
+              <button class="btn sm" id="t-wm" data-i18n="txtEmbed">Embed watermark</button>
+              <button class="btn sm ghost" id="t-attack" data-i18n="txtAttack">Paraphrase attack (30%)</button>
+              <button class="btn sm ghost" id="t-reset" data-i18n="txtReset">Reset</button>
+            </div>
+            <p class="small" data-i18n="txtHow">How it works…</p>
+          </div>
+          <div>
+            <label class="lbl" data-i18n="txtDetect">Detector view</label>
+            <div id="t-out" class="tokens"></div>
+            <div class="meter">
+              <div class="meter-bar"><div id="t-bar"></div><span class="thr" title="z = 4"></span></div>
+              <div class="meter-lbl"><span id="t-z">z = 0.00</span><span id="t-verdict"></span></div>
+            </div>
+            <p class="small" id="t-stats"></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel lab hidden" id="lab-image">
+        <div class="lab-grid img">
+          <div class="img-col">
+            <div class="imgs">
+              <figure><canvas id="i-orig"></canvas><figcaption data-i18n="imgOrig">Original</figcaption></figure>
+              <figure><canvas id="i-wm"></canvas><figcaption data-i18n="imgWm">Watermarked</figcaption></figure>
+              <figure><canvas id="i-diff"></canvas><figcaption data-i18n="imgDiff">Difference × 25</figcaption></figure>
+              <figure><canvas id="i-att"></canvas><figcaption data-i18n="imgAtt">After attack</figcaption></figure>
+            </div>
+            <div class="row">
+              <label class="btn sm ghost file"><input type="file" id="i-file" accept="image/*"><svg class="i"><use href="#i-image"/></svg><span data-i18n="imgUpload">Use my image</span></label>
+              <label class="lbl inline">msg <input id="i-msg" maxlength="4" value="WM26"></label>
+              <label class="lbl inline">α <input id="i-alpha" type="range" min="1" max="12" step="0.5" value="4"><span id="i-alpha-v">4</span></label>
+            </div>
+          </div>
+          <div>
+            <label class="lbl" data-i18n="imgAttacks">Attacks</label>
+            <div class="att">
+              <label>JPEG q <input id="a-jpeg" type="range" min="10" max="100" value="100"><span id="a-jpeg-v">100</span></label>
+              <label>noise σ <input id="a-noise" type="range" min="0" max="30" value="0"><span id="a-noise-v">0</span></label>
+              <label>bright <input id="a-bright" type="range" min="-60" max="60" value="0"><span id="a-bright-v">0</span></label>
+              <label>crop % <input id="a-crop" type="range" min="0" max="40" value="0"><span id="a-crop-v">0</span></label>
+            </div>
+            <div class="bits" id="i-bits"></div>
+            <div class="kv">
+              <div><span>PSNR</span><b id="i-psnr">–</b></div>
+              <div><span data-i18n="imgAcc">Bit accuracy</span><b id="i-acc">–</b></div>
+              <div><span data-i18n="imgDecoded">Decoded</span><b id="i-dec">–</b></div>
+            </div>
+            <p class="small" data-i18n="imgHow">How it works…</p>
+          </div>
+        </div>
+      </div>
     </div>
-    <nav class="tabs" id="tabs">
-      <button data-tab="curated" class="active" data-i18n="tabCurated">Curated</button>
-      <button data-tab="tracked" data-i18n="tabTracked">Latest (auto-tracked)</button>
-    </nav>
-    <section class="controls">
-      <input id="q" type="search" placeholder="Search…" autocomplete="off">
-      <select id="fcat"></select>
-      <select id="ftype"></select>
-      <select id="fyear"></select>
-      <select id="sort">
-        <option value="year" data-i18n="sortYear">Newest first</option>
-        <option value="stars" data-i18n="sortStars">Most stars</option>
-        <option value="title" data-i18n="sortTitle">Title A–Z</option>
-      </select>
-      <label class="chk"><input type="checkbox" id="official"> <span data-i18n="officialOnly">Official code only</span></label>
-    </section>
-    <div class="chips" id="chips"></div>
-    <p class="count" id="count"></p>
-    <section id="list" class="list"></section>
-    <div class="more-wrap"><button id="more" class="btn ghost" data-i18n="more">Show more</button></div>
   </section>
 
-  <section class="section wrap" id="videos">
-    <div class="sec-head">
-      <h2 data-i18n="videosT">🎬 Videos: talks, explainers & shorts</h2>
-      <p data-i18n="videosD">Learn the field in minutes — and share them to spread the word about watermarking.</p>
+  <section class="section" id="papers" data-wm="PAPERS">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>04</i><span data-i18n="papersE">Papers</span></span>
+        <h2 data-i18n="papersT">Papers with code</h2>
+        <p data-i18n="papersD">Curated entries are verified (arXiv ID + repository). "Latest" is discovered automatically every week.</p>
+      </div>
+      <div class="toolbar">
+        <div class="seg" id="tabs">
+          <button data-tab="curated" class="active" data-i18n="tabCurated">Curated</button>
+          <button data-tab="tracked" data-i18n="tabTracked">Latest (auto-tracked)</button>
+        </div>
+        <div class="searchbox"><svg class="i"><use href="#i-search"/></svg><input id="q" type="search" placeholder="Search…" autocomplete="off"><span class="kbd">/</span></div>
+      </div>
+      <div class="filters" id="catchips"></div>
+      <section class="controls">
+        <select id="ftype"></select>
+        <select id="fyear"></select>
+        <select id="sort">
+          <option value="year" data-i18n="sortYear">Newest first</option>
+          <option value="stars" data-i18n="sortStars">Most stars</option>
+          <option value="title" data-i18n="sortTitle">Title A–Z</option>
+        </select>
+        <label class="chk"><input type="checkbox" id="official"> <span data-i18n="officialOnly">Official code only</span></label>
+        <span class="count" id="count"></span>
+      </section>
+      <div class="chips" id="chips"></div>
+      <section id="list" class="list"></section>
+      <div class="more-wrap"><button id="more" class="btn ghost" data-i18n="more">Show more</button></div>
     </div>
-    <nav class="tabs" id="vtabs">
-      <button data-v="all" class="active" data-i18n="vAll">All</button>
-      <button data-v="zh" data-i18n="vZh">中文</button>
-      <button data-v="en" data-i18n="vEn">English</button>
-      <button data-v="short" data-i18n="vShort">Shorts</button>
-      <button data-v="talk" data-i18n="vTalk">Talks & papers</button>
-    </nav>
-    <div class="grid videos" id="vlist"></div>
-    <p class="small center" data-i18n-html="vSubmit">Made a video about watermarking? Add it to <code>data/videos.yaml</code> and open a PR — we'd love to feature it.</p>
+  </section>
+
+  <section class="section" id="videos" data-wm="WATCH">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>05</i><span data-i18n="videosE">Videos</span></span>
+        <h2 data-i18n="videosT">Talks, explainers & shorts</h2>
+        <p data-i18n="videosD">Learn the field in minutes — and share them to spread the word about watermarking.</p>
+      </div>
+      <div class="seg" id="vtabs">
+        <button data-v="all" class="active" data-i18n="vAll">All</button>
+        <button data-v="zh" data-i18n="vZh">中文</button>
+        <button data-v="en" data-i18n="vEn">English</button>
+        <button data-v="short" data-i18n="vShort">Shorts</button>
+        <button data-v="talk" data-i18n="vTalk">Talks & papers</button>
+      </div>
+      <div class="grid videos" id="vlist"></div>
+      <p class="small center" data-i18n-html="vSubmit">Made a video about watermarking? Add it to <code>data/videos.yaml</code> and open a PR.</p>
+    </div>
   </section>
 </main>
 
-<div class="modal hidden" id="modal"><div class="modal-in"><button class="close" id="modal-close">✕</button><div id="modal-body"></div></div></div>
+<div class="modal hidden" id="modal"><div class="modal-in"><button class="close" id="modal-close" aria-label="close">✕</button><div id="modal-body"></div></div></div>
 <div class="toast hidden" id="toast"></div>
 
-<footer class="wrap">
-  <div class="foot">
-    <div>
-      <b>💧 Awesome Watermarking with Code</b>
-      <p data-i18n-html="footer">Data lives in <code>data/*.yaml</code> — README and this site are generated from it. Missing a paper or video? Open an issue or PR.</p>
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <div><b>WMCode</b><span class="muted"> · Awesome Watermarking with Code</span>
+        <p class="muted small" data-i18n-html="footer">Data lives in <code>data/*.yaml</code>.</p></div>
     </div>
-    <div class="muted" id="updated"></div>
+    <div class="foot-links">
+      <a id="gh2" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+      <a href="#papers" data-i18n="navPapers">Papers</a>
+      <a href="#lab" data-i18n="navLab">Live Lab</a>
+      <span class="muted small" id="updated"></span>
+    </div>
   </div>
 </footer>
 <script src="hero.js"></script>
+<script src="fx.js"></script>
 <script src="lab.js"></script>
 <script src="app.js"></script>
 </body>
