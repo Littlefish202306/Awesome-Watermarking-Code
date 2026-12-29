@@ -1,18 +1,18 @@
 <div align="center">
 
-<a href="https://your_github_id.github.io/Awesome-Watermarking-Code/"><img src="docs/assets/banner.svg" width="100%" alt="Awesome Watermarking with Code"></a>
+<a href="https://littlefish202306.github.io/Awesome-Watermarking-Code/"><img src="docs/assets/banner.svg" width="100%" alt="Awesome Watermarking with Code"></a>
 
 <h3>只收录「开源了代码」的水印论文 —— 面向复现，每周自动追踪最新工作。</h3>
 
-[![Website](https://img.shields.io/badge/🌐_网站-检索_·_筛选_·_演示-6366f1?style=for-the-badge)](https://your_github_id.github.io/Awesome-Watermarking-Code/)
-[![Watermark Lab](https://img.shields.io/badge/🧪_在线实验室-浏览器即玩-22d3ee?style=for-the-badge)](https://your_github_id.github.io/Awesome-Watermarking-Code/#lab)
+[![Website](https://img.shields.io/badge/🌐_网站-检索_·_筛选_·_演示-6366f1?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/)
+[![Watermark Lab](https://img.shields.io/badge/🧪_在线实验室-浏览器即玩-22d3ee?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/#lab)
 [![Videos](https://img.shields.io/badge/🎬_视频-26-e879f9?style=for-the-badge)](#-视频讲座科普与短视频)
 
 ![papers](https://img.shields.io/badge/精选论文-116-22d3ee)
 ![repos](https://img.shields.io/badge/代码仓库-114-818cf8)
 ![stars](https://img.shields.io/badge/累计Star-32k-fbbf24)
 ![tracked](https://img.shields.io/badge/自动追踪-157-e879f9)
-[![Track arXiv](https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code/actions/workflows/track.yml/badge.svg)](https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code/actions/workflows/track.yml)
+[![Track arXiv](https://github.com/Littlefish202306/Awesome-Watermarking-Code/actions/workflows/track.yml/badge.svg)](https://github.com/Littlefish202306/Awesome-Watermarking-Code/actions/workflows/track.yml)
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -29,13 +29,13 @@
 <td width="50%" valign="top">
 
 ### 🔎 几秒找到代码
-**只收录有公开代码的论文**，标注会议、框架、是否官方实现、Star 数与复现备注，可在 **[网站](https://your_github_id.github.io/Awesome-Watermarking-Code/)** 上检索筛选。
+**只收录有公开代码的论文**，标注会议、框架、是否官方实现、Star 数与复现备注，可在 **[网站](https://littlefish202306.github.io/Awesome-Watermarking-Code/)** 上检索筛选。
 
 </td>
 <td width="50%" valign="top">
 
 ### 🧪 亲手感受水印原理
-**[水印实验室](https://your_github_id.github.io/Awesome-Watermarking-Code/#lab)** 在浏览器里运行 KGW 红绿表文本水印与盲扩频图像水印 —— 嵌入、攻击、检测一气呵成。
+**[水印实验室](https://littlefish202306.github.io/Awesome-Watermarking-Code/#lab)** 在浏览器里运行 KGW 红绿表文本水印与盲扩频图像水印 —— 嵌入、攻击、检测一气呵成。
 
 </td>
 </tr>
@@ -536,7 +536,7 @@ mindmap
 
 ## 🤝 参与贡献
 
-有新论文、视频、失效链接或更好的复现代码？欢迎提交 [Issue](https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code/issues/new/choose)，
+有新论文、视频、失效链接或更好的复现代码？欢迎提交 [Issue](https://github.com/Littlefish202306/Awesome-Watermarking-Code/issues/new/choose)，
 或直接修改 `data/` 下的 YAML 并提交 PR，详见 [CONTRIBUTING.md](CONTRIBUTING.md)。**请勿直接修改 README**，它由 `scripts/build.py` 自动生成。
 
 ## 📌 引用
@@ -546,7 +546,7 @@ mindmap
 ```bibtex
 @misc{awesome_watermarking_code,
   title        = {Awesome Watermarking with Code: A Reproducibility-Oriented Collection of Watermarking Papers},
-  howpublished = {\url{https://github.com/YOUR_GITHUB_ID/Awesome-Watermarking-Code}},
+  howpublished = {\url{https://github.com/Littlefish202306/Awesome-Watermarking-Code}},
   year         = {2026}
 }
 ```
