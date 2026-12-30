@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/🌐_网站-检索_·_筛选_·_演示-6366f1?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/)
 [![Watermark Lab](https://img.shields.io/badge/🧪_在线实验室-浏览器即玩-22d3ee?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/#lab)
+[![Deadlines](https://img.shields.io/badge/⏰_会议倒计时-实时更新-f59e0b?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar)
 [![Videos](https://img.shields.io/badge/🎬_视频-26-e879f9?style=for-the-badge)](#-视频讲座科普与短视频)
 
 ![papers](https://img.shields.io/badge/精选论文-116-22d3ee)
@@ -18,7 +19,7 @@
 
 [English](README.md) | **简体中文**
 
-**116** 篇精选论文（均附代码，**114** 个代码仓库）· **157** 篇自动追踪的最新论文 · 更新于 2026-12-29
+**116** 篇精选论文（均附代码，**114** 个代码仓库）· **157** 篇自动追踪的最新论文 · 更新于 2026-12-30
 
 </div>
 
@@ -68,6 +69,123 @@ GitHub Action 每周扫描 **arXiv + Hugging Face Papers**，自动把带代码�
 | 模型水印去除攻击 | [Watermark-Robustness-Toolbox](https://github.com/dnn-security/Watermark-Robustness-Toolbox) |
 
 环境配置与常见坑见 [docs/REPRODUCTION.md](docs/REPRODUCTION.md)。
+
+## ⏰ 近期截稿会议
+
+> 水印论文常投的会议（依据本站收录论文的会议整理，并补充国内重要会议）。
+> 每周自动同步自 [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · 最近同步 2026-12-29 · 剩余天数按构建时计算。
+> **实时倒计时、CCF 筛选与日历导出见 [网站](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar)。** 投稿前请以官方征稿页为准。
+
+| 会议 | CCF | 领域 | 截止 (AoE) | 北京时间 | 剩余天数 | 会议时间 / 地点 | 本站收录 |
+|---|:-:|:-:|:-:|:-:|:-:|---|:-:|
+| [**ACL 2027**](https://2027.aclweb.org/) | A | 自然语言处理 | 2027-01-04 23:59 (全文) | 2027-01-05 19:59 | **6** | August 20-22, 2027 · Kyoto, Japan | 9 |
+| [**IJCAI 2027**](https://2027.ijcai.org/) | B | 机器学习 / AI | 2027-01-04 23:59 (摘要) | 2027-01-05 19:59 | **6** | August 7-13, 2027 · Kyoto, Japan | – |
+| [**ICME 2027**](https://2027.ieeeicme.org/) | B | 多媒体 / 信号 | 2027-01-10 23:59 (全文) | 2027-01-11 19:59 | **12** | July 13-17, 2027 · Xiamen, China | – |
+| [**CCS 2027**](https://www.sigsac.org/ccs/CCS2027/) | A | 安全 | 2027-01-11 23:59 (摘要) | 2027-01-12 19:59 | **13** | October 11-15, 2027 · Atlanta, USA | – |
+| [**ICML 2027**](https://icml.cc/Conferences/2027) | A | 机器学习 / AI | 2027-01-14 23:59 (摘要) | 2027-01-15 19:59 | **16** | August 2-4, 2027 · Riocentro, Rio de Janeiro, Brazil | 9 |
+| [**USENIX Security 2027**](https://www.usenix.org/conference/usenixsecurity27) | A | 安全 | 2027-01-19 23:59 (摘要) | 2027-01-20 19:59 | **21** | August 11-13, 2027 · Denver, CO, USA | 3 |
+| [**ICMR 2027**](https://www.icmr2027.org/) | B | 多媒体 / 信号 | 2027-01-31 23:59 (全文) | 2027-02-01 19:59 | **33** | June 7-10, 2027 · Singapore | 1 |
+| [**InterSpeech 2027**](https://interspeech2027.org/) | B | 多媒体 / 信号 | 2027-02-09 23:59 (全文) | 2027-02-10 19:59 | **42** | August 29 - September 2, 2027 · São Paulo, Brazil | 1 |
+| [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027) | A | 计算机视觉 | 2027-03-04 23:59 (摘要) | 2027-03-05 19:59 | **65** | October 5-7, 2027 · Hong Kong, China | 5 |
+| [**ICIP 2027**](https://2027.ieeeicip.org/) | C | 多媒体 / 信号 | 2027-03-31 23:59 (全文) | 2027-04-01 19:59 | **92** | November 29-December 3, 2027 · Singapore | – |
+| [**EMNLP 2027**](https://2027.emnlp.org/) | B | 自然语言处理 | 2027-04-05 23:59 (全文) | 2027-04-06 19:59 | **97** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 4 |
+| [**PRCV 2027**](https://www.prcv.cn/) 🇨🇳 | C | 计算机视觉 | 2027-06-10 03:59 (全文) | 2027-06-10 23:59 | **162** | October 15-17, 2027 · Dunhuang, China | – |
+
+## 🧭 入门路线图
+
+> 刚进入某个方向？按顺序读下面的论文 —— 每一步都附论文与代码链接和一句「为什么读」。交互版见 [网站](https://littlefish202306.github.io/Awesome-Watermarking-Code/#roadmap)。
+
+<details><summary><b>大模型文本水印</b> — 9 篇</summary>
+
+> 前置知识：假设检验与 z 分数 · 自回归解码与采样 · 哈希与伪随机数
+
+1. `基础` **[A Watermark for Large Language Models](https://arxiv.org/abs/2301.10226)** · ICML 2023 · [code](https://github.com/jwkirchenbauer/lm-watermarking) — 开山之作：红绿表 + logit 偏置 + z 检验，几乎所有后续工作的基线。
+2. `核心` **[Robust Distortion-free Watermarks for Language Models](https://arxiv.org/abs/2307.15593)** · TMLR 2024 · [code](https://github.com/jthickstun/watermark) — 无失真路线：用密钥驱动采样（EXP / ITS），不改变输出分布。
+3. `核心` **[Provable Robust Watermarking for AI-Generated Text](https://arxiv.org/abs/2306.17439)** · ICLR 2024 · [code](https://github.com/XuandongZhao/Unigram-Watermark) — 固定红绿表带来可证明的编辑鲁棒性，理解鲁棒性与安全性的权衡。
+4. `核心` **[Who Wrote this Code? Watermarking for Code Generation](https://arxiv.org/abs/2305.15060)** · ACL 2024 · [code](https://github.com/hongcheki/sweet-watermark) — 低熵场景（代码）怎么办？只在高熵位置加水印。
+5. `进阶` **[A Semantic Invariant Robust Watermark for Large Language Models](https://arxiv.org/abs/2310.06356)** · ICLR 2024 · [code](https://github.com/THU-BPM/Robust_Watermark) — 语义级水印，对抗改写攻击。
+6. `进阶` **[Advancing Beyond Identification: Multi-bit Watermark for Large Language Models](https://arxiv.org/abs/2308.00221)** · NAACL 2024 · [code](https://github.com/bangawayoo/mb-lm-watermarking) — 从「是否 AI 生成」到「谁生成的」：多比特水印。
+7. `进阶` **[Scalable watermarking for identifying large language model outputs](https://www.nature.com/articles/s41586-024-08025-4)** · Nature 2024 · [code](https://github.com/google-deepmind/synthid-text) — 工业落地：SynthID-Text 在 Gemini 中的部署与锦标赛采样。
+8. `攻击` **[Watermark Stealing in Large Language Models](https://arxiv.org/abs/2402.19361)** · ICML 2024 · [code](https://github.com/eth-sri/watermark-stealing) — 攻击视角：窃取水印规则后进行伪造与擦除。
+9. `工具` **[MarkLLM: An Open-Source Toolkit for LLM Watermarking](https://arxiv.org/abs/2405.10051)** · EMNLP Demo 2024 · [code](https://github.com/THU-BPM/MarkLLM) — 动手：用 MarkLLM 一键跑上述算法与评测管线。
+
+</details>
+
+<details><summary><b>图像水印</b> — 8 篇</summary>
+
+> 前置知识：CNN 编解码器 · 可微数据增强 · PSNR / SSIM 指标
+
+1. `基础` **[HiDDeN: Hiding Data With Deep Networks](https://arxiv.org/abs/1807.09937)** · ECCV 2018 · [code](https://github.com/ando-khachatryan/HiDDeN) — 深度水印范式：编码器 + 噪声层 + 解码器，端到端训练。
+2. `核心` **[StegaStamp: Invisible Hyperlinks in Physical Photographs](https://arxiv.org/abs/1904.05343)** · CVPR 2020 · [code](https://github.com/tancik/StegaStamp) — 走向物理世界：打印—拍摄鲁棒的隐写。
+3. `核心` **[MBRS: Enhancing Robustness of DNN-based Watermarking by Mini-Batch of Real and Simulated JPEG Compression](https://arxiv.org/abs/2108.08211)** · ACM MM 2021 · [code](https://github.com/jzyustc/MBRS) — JPEG 鲁棒性的关键训练技巧（真实 + 模拟压缩混合）。
+4. `核心` **[Watermarking Images in Self-Supervised Latent Spaces](https://arxiv.org/abs/2112.09581)** · ICASSP 2022 · [code](https://github.com/facebookresearch/ssl_watermarking) — 无需训练编码器：在自监督特征空间里优化嵌入。
+5. `进阶` **[EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection](https://arxiv.org/abs/2312.08883)** · CVPR 2024 · [code](https://github.com/xuanyuzhang21/EditGuard) — 主动取证：同时做版权溯源与篡改定位。
+6. `进阶` **[Watermark Anything with Localized Messages](https://arxiv.org/abs/2411.07231)** · ICLR 2025 · [code](https://github.com/facebookresearch/watermark-anything) — 局部化多水印，当前 SOTA 方案之一。
+7. `攻击` **[Invisible Image Watermarks Are Provably Removable Using Generative AI](https://arxiv.org/abs/2306.01953)** · NeurIPS 2024 · [code](https://github.com/XuandongZhao/WatermarkAttacker) — 再生成攻击：用生成模型「洗掉」像素级水印。
+8. `评测` **[WAVES: Benchmarking the Robustness of Image Watermarks](https://arxiv.org/abs/2401.08573)** · ICML 2024 · [code](https://github.com/umd-huang-lab/WAVES) — 用 WAVES 系统评测鲁棒性，写论文必备。
+
+</details>
+
+<details><summary><b>扩散 / 生成模型水印</b> — 8 篇</summary>
+
+> 前置知识：潜扩散模型与 VAE · DDIM 采样与反演 · 傅里叶变换
+
+1. `基础` **[Artificial Fingerprinting for Generative Models: Rooting Deepfake Attribution in Training Data](https://arxiv.org/abs/2007.08457)** · ICCV 2021 · [code](https://github.com/ningyu1991/ArtificialGANFingerprints) — 把指纹植入训练数据，让生成模型「天生」带水印。
+2. `核心` **[The Stable Signature: Rooting Watermarks in Latent Diffusion Models](https://arxiv.org/abs/2303.15435)** · ICCV 2023 · [code](https://github.com/facebookresearch/stable_signature) — 微调 VAE 解码器，所有输出自动带水印。
+3. `核心` **[Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust](https://arxiv.org/abs/2305.20030)** · NeurIPS 2023 · [code](https://github.com/YuxinWenRick/tree-ring-watermark) — 训练无关：在初始噪声的频域嵌入环形图案，靠 DDIM 反演检测。
+4. `核心` **[Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models](https://arxiv.org/abs/2404.04956)** · CVPR 2024 · [code](https://github.com/bsmhmmlf/Gaussian-Shading) — 性能无损：保持高斯分布不变的初始噪声水印。
+5. `进阶` **[An Undetectable Watermark for Generative Image Models](https://arxiv.org/abs/2410.07369)** · ICLR 2025 · [code](https://github.com/XuandongZhao/PRC-Watermark) — 密码学视角：不可检测的伪随机码水印。
+6. `进阶` **[AquaLoRA: Toward White-box Protection for Customized Stable Diffusion Models via Watermark LoRA](https://arxiv.org/abs/2405.11135)** · ICML 2024 · [code](https://github.com/Georgefwt/AquaLoRA) — 白盒场景：保护定制化 LoRA 模型。
+7. `攻击` **[Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models](https://arxiv.org/abs/2412.03283)** · CVPR 2025 · [code](https://github.com/and-mill/semantic-forgery) — 语义水印也能被黑盒伪造。
+8. `工具` **[MarkDiffusion: An Open-Source Toolkit for Generative Watermarking of Latent Diffusion Models](https://arxiv.org/abs/2509.10569)** · arXiv 2025 · [code](https://github.com/THU-BPM/MarkDiffusion) — 动手：MarkDiffusion 统一实现与评测。
+
+</details>
+
+<details><summary><b>音频与视频水印</b> — 7 篇</summary>
+
+> 前置知识：短时傅里叶变换与频谱图 · 心理声学基础 · 视频编码基础
+
+1. `基础` **[WavMark: Watermarking for Audio Generation](https://arxiv.org/abs/2308.12770)** · arXiv 2023 · [code](https://github.com/wavmark/wavmark) — 可逆网络的音频水印，pip 即可用。
+2. `核心` **[Proactive Detection of Voice Cloning with Localized Watermarking](https://arxiv.org/abs/2401.17264)** · ICML 2024 · [code](https://github.com/facebookresearch/audioseal) — AudioSeal：样本级定位检测，抵御语音克隆。
+3. `核心` **[Detecting Voice Cloning Attacks via Timbre Watermarking](https://arxiv.org/abs/2312.03410)** · NDSS 2024 · [code](https://github.com/TimbreWatermarking/TimbreWatermarking) — 音色水印：让克隆出来的声音也带水印。
+4. `评测` **[AudioMarkBench: Benchmarking Robustness of Audio Watermarking](https://arxiv.org/abs/2406.06979)** · NeurIPS D&B 2024 · [code](https://github.com/mileskuo42/AudioMarkBench) — AudioMarkBench：统一评测音频水印鲁棒性。
+5. `基础` **[Robust Invisible Video Watermarking with Attention](https://arxiv.org/abs/1909.01285)** · arXiv 2019 · [code](https://github.com/DAI-Lab/RivaGAN) — 视频水印的经典深度方法（注意力机制）。
+6. `核心` **[Video Seal: Open and Efficient Video Watermarking](https://arxiv.org/abs/2412.09492)** · arXiv 2024 · [code](https://github.com/facebookresearch/videoseal) — Video Seal：开源训练代码的视频水印，含多种基线。
+7. `进阶` **[VideoShield: Regulating Diffusion-based Video Generation Models via Watermarking](https://arxiv.org/abs/2501.14195)** · ICLR 2025 · [code](https://github.com/hurunyi/VideoShield) — 视频扩散模型的训练无关水印与篡改定位。
+
+</details>
+
+<details><summary><b>3D 水印（NeRF / 3D 高斯 / 网格）</b> — 8 篇</summary>
+
+> 前置知识：NeRF 体渲染 · 3D 高斯泼溅 · 网格与点云基础
+
+1. `基础` **[StegaNeRF: Embedding Invisible Information within Neural Radiance Fields](https://arxiv.org/abs/2212.01602)** · ICCV 2023 · [code](https://github.com/chenxinli001/StegaNeRF) — 在 NeRF 渲染结果中隐藏信息的早期工作。
+2. `核心` **[CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields](https://arxiv.org/abs/2307.11526)** · ICCV 2023 · [code](https://github.com/luo-ziyuan/CopyRNeRF-code) — 把版权信息嵌入 NeRF 的颜色表示，从任意视角提取。
+3. `核心` **[GaussianMarker: Uncertainty-Aware Copyright Protection of 3D Gaussian Splatting](https://arxiv.org/abs/2410.23718)** · NeurIPS 2024 · [code](https://github.com/kevinhuangxf/GaussianMarker) — 3DGS 版权保护：基于不确定性的高斯选择。
+4. `核心` **[3D-GSW: 3D Gaussian Splatting for Robust Watermarking](https://arxiv.org/abs/2409.13222)** · CVPR 2025 · [code](https://github.com/kuai-lab/cvpr25_3D-GSW) — 频率引导的 3DGS 鲁棒水印。
+5. `进阶` **[GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting](https://arxiv.org/abs/2411.19895)** · CVPR 2025 · [code](https://github.com/NarcissusEx/GuardSplat) — 高效鲁棒的 3DGS 水印，适合作为基线。
+6. `进阶` **[GS-Hider: Hiding Messages into 3D Gaussian Splatting](https://arxiv.org/abs/2405.15118)** · NeurIPS 2024 · [code](https://github.com/xuanyuzhang21/GS-Hider) — 在 3DGS 中隐藏整个场景或图像（隐写）。
+7. `进阶` **[Rethinking Mesh Watermark: Towards Highly Robust and Adaptable Deep 3D Mesh Watermarking](https://arxiv.org/abs/2307.11628)** · AAAI 2024 · [code](https://github.com/BigBang019/Deep3DMark) — 深度网格水印：鲁棒且可适配不同网格。
+8. `攻击` **[Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?](https://arxiv.org/abs/2511.22262)** · arXiv 2025 · [code](https://github.com/insightlab-CG-3DV/GSPure) — 现有 3DGS 保护水印真的安全吗？去除攻击。
+
+</details>
+
+<details><summary><b>模型与数据集水印</b> — 9 篇</summary>
+
+> 前置知识：后门攻击 · 模型窃取 / 提取 · 成员推断
+
+1. `基础` **[Embedding Watermarks into Deep Neural Networks](https://arxiv.org/abs/1701.04082)** · ICMR 2017 · [code](https://github.com/yu4u/dnn-watermark) — 白盒模型水印鼻祖：用正则项把信息写进权重。
+2. `基础` **[Turning Your Weakness Into a Strength: Watermarking Deep Neural Networks by Backdooring](https://arxiv.org/abs/1802.04633)** · USENIX Security 2018 · [code](https://github.com/adiyoss/WatermarkNN) — 黑盒模型水印：把后门触发集当作水印。
+3. `核心` **[Rethinking Deep Neural Network Ownership Verification: Embedding Passports to Defeat Ambiguity Attacks](https://arxiv.org/abs/1909.07830)** · NeurIPS 2019 · [code](https://github.com/kamwoh/DeepIPR) — Passport 机制，抵御歧义（伪造所有权）攻击。
+4. `核心` **[Entangled Watermarks as a Defense against Model Extraction](https://arxiv.org/abs/2002.12200)** · USENIX Security 2021 · [code](https://github.com/cleverhans-lab/entangled-watermark) — 纠缠水印：抵御模型提取攻击。
+5. `评测` **[SoK: How Robust is Image Classification Deep Neural Network Watermarking?](https://arxiv.org/abs/2108.04974)** · IEEE S&P 2022 · [code](https://github.com/dnn-security/Watermark-Robustness-Toolbox) — 系统梳理去除攻击，附开源工具箱。
+6. `核心` **[Radioactive data: tracing through training](https://arxiv.org/abs/2002.00937)** · ICML 2020 · [code](https://github.com/facebookresearch/radioactive_data) — 放射性数据：证明模型用过你的数据集。
+7. `进阶` **[Untargeted Backdoor Watermark: Towards Harmless and Stealthy Dataset Copyright Protection](https://arxiv.org/abs/2210.00875)** · NeurIPS 2022 · [code](https://github.com/THUYimingLi/Untargeted_Backdoor_Watermark) — 无害且隐蔽的数据集版权保护。
+8. `进阶` **[Are You Copying My Model? Protecting the Copyright of Large Language Models for EaaS via Backdoor Watermark](https://arxiv.org/abs/2305.10036)** · ACL 2023 · [code](https://github.com/yjw1029/EmbMarker) — 大模型时代：保护嵌入服务（EaaS）不被窃取。
+9. `进阶` **[Instructional Fingerprinting of Large Language Models](https://arxiv.org/abs/2401.12255)** · NAACL 2024 · [code](https://github.com/cnut1648/Model-Fingerprint) — 大模型指纹：用指令微调植入可验证指纹。
+
+</details>
+
 
 ## 📈 领域一览
 

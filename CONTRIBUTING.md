@@ -54,6 +54,14 @@ Append an entry to [`data/videos.yaml`](data/videos.yaml) (YouTube or bilibili):
 `topic` (a paper category or `general`) and optional `note_zh` / `note_en` / `featured`.
 在 `data/videos.yaml` 中追加条目即可，网站与 README 会自动展示。
 
+## Conferences & roadmaps / 会议与入门路线
+
+- **Deadlines**: most venues sync automatically every day from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines). To track another venue,
+  add it to `watch` in [`data/conferences.yaml`](data/conferences.yaml); for venues ccf-deadlines doesn't cover (e.g. ChinaMM, CIHW, WIFS),
+  fill the `confs` list under `local` once the official CFP is out. 会议截止日期每日自动同步；ccf-deadlines 未收录的会议请在 `local` 中手动补充。
+- **Roadmaps**: [`data/roadmap.yaml`](data/roadmap.yaml) — each step references a curated paper (`arxiv` id) plus a one-line "why read it" in zh/en.
+  入门路线的每一步需引用已收录论文，并写一句中英文推荐理由。
+
 ## Curate auto-tracked papers / 整理自动追踪的论文
 
 The weekly bot writes candidates into [`data/tracked.yaml`](data/tracked.yaml). To curate one, add it to the right

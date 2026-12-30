@@ -1,0 +1,1578 @@
+{
+ "source": "https://github.com/ccfddl/ccf-deadlines",
+ "synced": "2026-12-29",
+ "venues": {
+  "AI/aaai.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "February 27-March 2, 2025",
+     "id": "aaai25",
+     "link": "https://aaai.org/conference/aaai/aaai-25/",
+     "place": "PHILADELPHIA, PENNSYLVANIA, USA",
+     "timeline": [
+      {
+       "abstract_deadline": "2024-08-07 23:59:59",
+       "deadline": "2024-08-15 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "January 22-25, 2026",
+     "id": "aaai26",
+     "link": "https://aaai.org/conference/aaai/aaai-26/",
+     "place": "Singapore EXPO",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-07-25 23:59:59",
+       "deadline": "2025-08-01 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "February 16-23, 2027",
+     "id": "aaai27",
+     "link": "https://aaai.org/conference/aaai/aaai-27/",
+     "place": "Montréal, Québec, Canada",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-07-21 23:59:59",
+       "deadline": "2026-07-28 23:59:59",
+       "decision_deadline": "2026-11-30 23:59:59",
+       "rebuttal_deadline": "2026-10-31 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "aaai",
+   "description": "AAAI Conference on Artificial Intelligence",
+   "sub": "AI",
+   "title": "AAAI"
+  },
+  "AI/acl.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "July 28-30, 2025",
+     "id": "acl25",
+     "link": "https://2025.aclweb.org/",
+     "place": "Vienna, Austria (Hybrid)",
+     "timeline": [
+      {
+       "comment": "ARR submission",
+       "deadline": "2025-02-15 23:59:59"
+      },
+      {
+       "comment": "ARR commitment; reviewed papers only",
+       "deadline": "2025-04-20 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "July 5-7, 2026",
+     "id": "acl26",
+     "link": "https://2026.aclweb.org/",
+     "place": "San Diego, California, United States (Hybrid)",
+     "timeline": [
+      {
+       "comment": "ARR October cycle",
+       "deadline": "2025-10-06 23:59:59"
+      },
+      {
+       "comment": "ARR January cycle",
+       "deadline": "2026-01-05 23:59:59"
+      },
+      {
+       "comment": "ARR commitment; reviewed papers only",
+       "deadline": "2026-03-14 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "August 20-22, 2027",
+     "id": "acl27",
+     "link": "https://2027.aclweb.org/",
+     "place": "Kyoto, Japan",
+     "timeline": [
+      {
+       "comment": "ARR Submission",
+       "deadline": "2027-01-04 23:59:59",
+       "decision_deadline": "2027-05-07 23:59:59",
+       "rebuttal_deadline": "2027-02-18 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "acl",
+   "description": "Annual Meeting of the Association for Computational Linguistics",
+   "sub": "AI",
+   "title": "ACL"
+  },
+  "AI/cicai.yml": {
+   "ccf": "N",
+   "confs": [
+    {
+     "date": "TBD",
+     "id": "cicai22",
+     "link": "https://cicai2022.caai.cn/",
+     "place": "Beijing, China and Online",
+     "timeline": [
+      {
+       "deadline": "2022-06-21 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2022
+    },
+    {
+     "date": "July 22-23, 2023",
+     "id": "cicai23",
+     "link": "https://cicai.caai.cn/",
+     "place": "Fuzhou, China",
+     "timeline": [
+      {
+       "deadline": "2023-06-30 23:59:59"
+      }
+     ],
+     "timezone": "UTC+8",
+     "year": 2023
+    },
+    {
+     "date": "October 17-19, 2026",
+     "id": "cicai26",
+     "link": "https://cicai.caai.cn/index.html",
+     "place": "Haining, Zhejiang, China",
+     "timeline": [
+      {
+       "deadline": "2026-06-08 23:59:59"
+      }
+     ],
+     "timezone": "UTC+8",
+     "year": 2026
+    }
+   ],
+   "dblp": "cicai",
+   "description": "CAAI International Conference on Artificial Intelligence",
+   "sub": "AI",
+   "title": "CICAI"
+  },
+  "AI/cvpr.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "June 13-15, 2025",
+     "id": "cvpr25",
+     "link": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+     "place": "Nashville, Tennessee, USA (Hybrid)",
+     "timeline": [
+      {
+       "abstract_deadline": "2024-11-07 23:59:59",
+       "deadline": "2024-11-14 23:59:59"
+      }
+     ],
+     "timezone": "UTC-8",
+     "year": 2025
+    },
+    {
+     "date": "June 5-7, 2026",
+     "id": "cvpr26",
+     "link": "https://cvpr.thecvf.com/Conferences/2026",
+     "place": "Denver, Colorado, United States (Hybrid)",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-11-07 23:59:59",
+       "deadline": "2025-11-13 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "June 22-24, 2027",
+     "id": "cvpr27",
+     "link": "https://cvpr.thecvf.com/Conferences/2027",
+     "place": "Seattle, WA, United States",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-11-10 23:59:59",
+       "deadline": "2026-11-16 23:59:59",
+       "decision_deadline": "2027-02-25 23:59:59",
+       "rebuttal_deadline": "2027-02-01 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "cvpr",
+   "description": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+   "sub": "AI",
+   "title": "CVPR"
+  },
+  "AI/eccv.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "October 25-27, 2022",
+     "id": "eccv22",
+     "link": "https://eccv2022.ecva.net/",
+     "place": "Tel-Aviv, Israel (Hybrid)",
+     "timeline": [
+      {
+       "deadline": "2022-03-07 11:59:00"
+      }
+     ],
+     "timezone": "UTC-8",
+     "year": 2022
+    },
+    {
+     "date": "October 1-4, 2024",
+     "id": "eccv24",
+     "link": "https://eccv.ecva.net/Conferences/2024",
+     "place": "MiCo Milano, Italy",
+     "timeline": [
+      {
+       "abstract_deadline": "2024-02-29 13:00:00",
+       "deadline": "2024-03-07 13:00:00"
+      }
+     ],
+     "timezone": "UTC-8",
+     "year": 2024
+    },
+    {
+     "date": "September 10-12, 2026",
+     "id": "eccv26",
+     "link": "https://eccv.ecva.net/",
+     "place": "Malmö, Sweden",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-02-26 14:00:00",
+       "deadline": "2026-03-05 14:00:00"
+      }
+     ],
+     "timezone": "UTC-8",
+     "year": 2026
+    }
+   ],
+   "dblp": "eccv",
+   "description": "European Conference on Computer Vision",
+   "sub": "AI",
+   "title": "ECCV"
+  },
+  "AI/emnlp.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "November 5-7, 2025",
+     "id": "emnlp25",
+     "link": "https://2025.emnlp.org/",
+     "place": "Suzhou, China (Hybrid)",
+     "timeline": [
+      {
+       "comment": "ARR Submission",
+       "deadline": "2025-05-19 23:59:59"
+      },
+      {
+       "comment": "Commitment deadline for papers reviewed by ARR",
+       "deadline": "2025-08-01 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "October 25-27, 2026",
+     "id": "emnlp26",
+     "link": "https://2026.emnlp.org/",
+     "place": "Budapest, Hungary (Hybrid)",
+     "timeline": [
+      {
+       "comment": "ARR Submission",
+       "deadline": "2026-05-25 23:59:59"
+      },
+      {
+       "comment": "Commitment deadline for papers with ARR reviews and meta-reviews",
+       "deadline": "2026-08-02 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "November 2-7, 2027",
+     "id": "emnlp27",
+     "link": "https://2027.emnlp.org/",
+     "place": "Barceló Maya Riviera, Mexico",
+     "timeline": [
+      {
+       "comment": "ARR Submission",
+       "deadline": "2027-04-05 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "emnlp",
+   "description": "The annual Conference on Empirical Methods in Natural Language Processing",
+   "sub": "AI",
+   "title": "EMNLP"
+  },
+  "AI/iccv.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "October 4-6, 2023",
+     "id": "iccv23",
+     "link": "https://iccv2023.thecvf.com/",
+     "place": "Paris",
+     "timeline": [
+      {
+       "deadline": "2023-03-08 23:59:59"
+      }
+     ],
+     "timezone": "UTC+0",
+     "year": 2023
+    },
+    {
+     "date": "October 21-23, 2025",
+     "id": "iccv25",
+     "link": "https://iccv.thecvf.com/Conferences/2025",
+     "place": "Honolulu, Hawaii (Hybrid)",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-03-04 09:59:59",
+       "deadline": "2025-03-08 09:59:59"
+      }
+     ],
+     "timezone": "UTC+0",
+     "year": 2025
+    },
+    {
+     "date": "October 5-7, 2027",
+     "id": "iccv27",
+     "link": "https://iccv.thecvf.com/Conferences/2027",
+     "place": "Hong Kong, China",
+     "timeline": [
+      {
+       "abstract_deadline": "2027-03-04 23:59:59",
+       "deadline": "2027-03-11 23:59:59",
+       "decision_deadline": "2027-06-09 23:59:59",
+       "rebuttal_deadline": "2027-05-12 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "iccv",
+   "description": "IEEE International Conference on Computer Vision",
+   "sub": "AI",
+   "title": "ICCV"
+  },
+  "AI/iclr.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "April 24-26, 2025",
+     "id": "iclr25",
+     "link": "https://iclr.cc/Conferences/2025",
+     "place": "Singapore",
+     "timeline": [
+      {
+       "abstract_deadline": "2024-09-27 23:59:59",
+       "deadline": "2024-10-01 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "April 23-25, 2026",
+     "id": "iclr26",
+     "link": "https://iclr.cc/Conferences/2026",
+     "place": "Rio de Janeiro, Brazil",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-09-19 23:59:59",
+       "deadline": "2025-09-24 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    },
+    {
+     "date": "April 26-28, 2027",
+     "id": "iclr27",
+     "link": "https://iclr.cc/Conferences/2027",
+     "place": "San Francisco, CA, USA",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-09-18 23:59:59",
+       "deadline": "2026-09-25 23:59:59",
+       "decision_deadline": "2026-12-16 23:59:59",
+       "rebuttal_deadline": "2026-11-18 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "iclr",
+   "description": "International Conference on Learning Representations",
+   "sub": "AI",
+   "title": "ICLR"
+  },
+  "AI/icml.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "July 13-19, 2025",
+     "id": "icml25",
+     "link": "https://icml.cc/Conferences/2025",
+     "place": "Vancouver Convention Center, Vancouver, Canada",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-01-23 23:59:59",
+       "comment": "Paper Submissions Open on OpenReview Jan 08 2025 11:59 PM UTC",
+       "deadline": "2025-01-30 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "July 6-11, 2026",
+     "id": "icml26",
+     "link": "https://icml.cc/Conferences/2026",
+     "place": "Seoul, Korea",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-01-24 11:59:59",
+       "comment": "Paper Submissions Open on OpenReview Jan 08 2026 12:00AM UTC-0",
+       "deadline": "2026-01-29 11:59:59"
+      }
+     ],
+     "timezone": "UTC+0",
+     "year": 2026
+    },
+    {
+     "date": "August 2-4, 2027",
+     "id": "icml27",
+     "link": "https://icml.cc/Conferences/2027",
+     "place": "Riocentro, Rio de Janeiro, Brazil",
+     "timeline": [
+      {
+       "abstract_deadline": "2027-01-14 23:59:59",
+       "deadline": "2027-01-22 23:59:59",
+       "decision_deadline": "2027-05-03 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "icml",
+   "description": "International Conference on Machine Learning",
+   "sub": "AI",
+   "title": "ICML"
+  },
+  "AI/ijcai.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "August 19-22, 2025",
+     "id": "ijcai25",
+     "link": "https://2025.ijcai.org/",
+     "place": "Montreal, Canada.",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-01-16 23:59:59",
+       "comment": "Separate satellite event: August 29-31, 2025, Guangzhou, China",
+       "deadline": "2025-01-23 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "August 18-21, 2026",
+     "id": "ijcai26",
+     "link": "https://2026.ijcai.org/",
+     "place": "Bremen, Germany",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-01-12 23:59:59",
+       "deadline": "2026-01-19 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "August 7-13, 2027",
+     "id": "ijcai27",
+     "link": "https://2027.ijcai.org/",
+     "place": "Kyoto, Japan",
+     "timeline": [
+      {
+       "abstract_deadline": "2027-01-04 23:59:59",
+       "comment": "Separate satellite event: August 15-17, 2027, Hengqin, China",
+       "deadline": "2027-01-11 23:59:59",
+       "decision_deadline": "2027-04-21 23:59:59",
+       "rebuttal_deadline": "2027-04-02 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "ijcai",
+   "description": "International Joint Conference on Artificial Intelligence",
+   "sub": "AI",
+   "title": "IJCAI"
+  },
+  "AI/naacl.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "June 17-19, 2024",
+     "id": "naacl24",
+     "link": "https://2024.naacl.org/",
+     "place": "Mexico City, Mexico (Hybrid)",
+     "timeline": [
+      {
+       "comment": "ARR Submission",
+       "deadline": "2023-12-15 23:59:59"
+      },
+      {
+       "comment": "Commitment deadline for papers reviewed by ARR",
+       "deadline": "2024-02-20 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2024
+    },
+    {
+     "date": "April 30-May 2, 2025",
+     "id": "naacl25",
+     "link": "https://2025.naacl.org/",
+     "place": "Albuquerque, New Mexico, USA (Hybrid)",
+     "timeline": [
+      {
+       "comment": "ARR Submission",
+       "deadline": "2024-10-15 23:59:59"
+      },
+      {
+       "comment": "Commitment deadline for papers reviewed by ARR",
+       "deadline": "2024-12-16 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "June 1-5, 2027",
+     "id": "naacl27",
+     "link": "https://2027.naacl.org/",
+     "place": "San Francisco, California, USA",
+     "timeline": [
+      {
+       "comment": "ARR Submission",
+       "deadline": "2026-10-12 23:59:59",
+       "rebuttal_deadline": "2026-11-30 23:59:59"
+      },
+      {
+       "comment": "NAACL commitment after ARR meta-reviews; reviewed papers only",
+       "deadline": "2026-12-23 23:59:59",
+       "decision_deadline": "2027-02-10 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "naacl",
+   "description": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+   "sub": "AI",
+   "title": "NAACL"
+  },
+  "AI/nips.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "December 11-13, 2024",
+     "id": "nips24",
+     "link": "https://neurips.cc/Conferences/2024",
+     "place": "Vancouver, Canada",
+     "timeline": [
+      {
+       "abstract_deadline": "2024-05-15 20:00:00",
+       "deadline": "2024-05-22 20:00:00"
+      }
+     ],
+     "timezone": "UTC+0",
+     "year": 2024
+    },
+    {
+     "date": "December 3-5 (San Diego and Mexico City), 2025",
+     "id": "nips25",
+     "link": "https://neurips.cc/Conferences/2025",
+     "place": "San Diego Convention Center, USA; Mexico City, Mexico",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-05-11 23:59:59",
+       "deadline": "2025-05-15 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2025
+    },
+    {
+     "date": "December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026",
+     "id": "nips26",
+     "link": "https://neurips.cc/Conferences/2026",
+     "place": "Sydney, Australia; Atlanta, USA; Paris, France",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-05-05 11:59:59",
+       "deadline": "2026-05-07 11:59:59",
+       "decision_deadline": "2026-09-25 11:59:59",
+       "rebuttal_deadline": "2026-08-04 11:59:59"
+      }
+     ],
+     "timezone": "UTC+0",
+     "year": 2026
+    }
+   ],
+   "dblp": "nips",
+   "description": "Conference on Neural Information Processing Systems",
+   "sub": "AI",
+   "title": "NeurIPS"
+  },
+  "AI/nlpcc.yml": {
+   "ccf": "C",
+   "confs": [
+    {
+     "date": "November 2-3, 2024",
+     "id": "nlpcc2024",
+     "link": "http://tcci.ccf.org.cn/conference/2024/index.php",
+     "place": "Hangzhou, China",
+     "timeline": [
+      {
+       "deadline": "2024-06-11 23:59:59"
+      }
+     ],
+     "timezone": "UTC+8",
+     "year": 2024
+    },
+    {
+     "date": "August 8-9, 2025",
+     "id": "nlpcc2025",
+     "link": "http://tcci.ccf.org.cn/conference/2025/index.php",
+     "place": "Urumqi, China",
+     "timeline": [
+      {
+       "deadline": "2025-04-20 23:59:59"
+      }
+     ],
+     "timezone": "UTC+8",
+     "year": 2025
+    },
+    {
+     "date": "November 4-5, 2026",
+     "id": "nlpcc2026",
+     "link": "http://tcci.ccf.org.cn/conference/2026/",
+     "place": "Macau, China",
+     "timeline": [
+      {
+       "comment": "Notification expected to be unchanged",
+       "deadline": "2026-06-20 23:59:59",
+       "decision_deadline": "2026-08-04 23:59:59",
+       "rebuttal_deadline": "2026-07-15 23:59:59"
+      }
+     ],
+     "timezone": "UTC+8",
+     "year": 2026
+    }
+   ],
+   "dblp": "nlpcc",
+   "description": "CCF International Conference on Natural Language Processing and Chinese Computing",
+   "sub": "AI",
+   "title": "NLPCC"
+  },
+  "AI/wacv.yml": {
+   "ccf": "N",
+   "confs": [
+    {
+     "date": "March 1-3, 2025",
+     "id": "wacv25",
+     "link": "https://wacv2025.thecvf.com/",
+     "place": "Tucson, Arizona, USA (Hybrid)",
+     "timeline": [
+      {
+       "comment": "first round",
+       "deadline": "2024-07-15 23:59:59"
+      },
+      {
+       "comment": "second round",
+       "deadline": "2024-09-09 23:59:59"
+      }
+     ],
+     "timezone": "UTC-7",
+     "year": 2025
+    },
+    {
+     "date": "March 8-10, 2026",
+     "id": "wacv26",
+     "link": "https://wacv.thecvf.com/Conferences/2026",
+     "place": "Tucson, Arizona, USA (Hybrid)",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-07-11 23:59:59",
+       "comment": "First round",
+       "deadline": "2025-07-18 23:59:59"
+      },
+      {
+       "abstract_deadline": "2025-09-12 23:59:59",
+       "comment": "Second round",
+       "deadline": "2025-09-19 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    },
+    {
+     "date": "Jan 6 - 8, 2027",
+     "id": "wacv27",
+     "link": "https://wacv.thecvf.com/",
+     "place": "Disney Springs, Buena Vista, FL, USA",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-06-19 23:59:59",
+       "comment": "First round",
+       "deadline": "2026-06-26 23:59:59",
+       "decision_deadline": "2026-10-14 23:59:59",
+       "rebuttal_deadline": "2026-08-28 23:59:59"
+      },
+      {
+       "abstract_deadline": "2026-08-21 23:59:59",
+       "comment": "Second round",
+       "deadline": "2026-08-28 23:59:59",
+       "decision_deadline": "2026-10-14 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "wacv",
+   "description": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+   "sub": "AI",
+   "title": "WACV"
+  },
+  "CG/icassp.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "May 5-8, 2026",
+     "id": "icassp26",
+     "link": "https://2026.ieeeicassp.org/",
+     "place": "Barcelona, Spain",
+     "timeline": [
+      {
+       "deadline": "2025-09-17 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "May 16-21, 2027",
+     "id": "icassp27",
+     "link": "https://2027.ieeeicassp.org/",
+     "place": "Toronto, Canada",
+     "timeline": [
+      {
+       "deadline": "2026-09-23 23:59:59",
+       "decision_deadline": "2027-01-13 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    },
+    {
+     "date": "May 28-June 2, 2028",
+     "id": "icassp28",
+     "link": "https://2028.ieeeicassp.org/",
+     "place": "Tokyo, Japan",
+     "timeline": [
+      {
+       "deadline": "TBD"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2028
+    }
+   ],
+   "dblp": "icassp",
+   "description": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+   "sub": "CG",
+   "title": "ICASSP"
+  },
+  "CG/icip.yml": {
+   "ccf": "C",
+   "confs": [
+    {
+     "date": "September 15-17, 2025",
+     "id": "icip25",
+     "link": "https://2025.ieeeicip.org/",
+     "place": "Anchorage Alaska, USA",
+     "timeline": [
+      {
+       "deadline": "2025-02-05 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2025
+    },
+    {
+     "date": "September 14-16, 2026",
+     "id": "icip26",
+     "link": "https://2026.ieeeicip.org/",
+     "place": "Tampere, Finland",
+     "timeline": [
+      {
+       "deadline": "2026-02-04 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    },
+    {
+     "date": "November 29-December 3, 2027",
+     "id": "icip27",
+     "link": "https://2027.ieeeicip.org/",
+     "place": "Singapore",
+     "timeline": [
+      {
+       "deadline": "2027-03-31 23:59:59",
+       "decision_deadline": "2027-08-06 23:59:59",
+       "rebuttal_deadline": "2027-07-07 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "icip",
+   "description": "The IEEE International Conference on Image Processing",
+   "sub": "CG",
+   "title": "ICIP"
+  },
+  "CG/icme.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "June 30 - July 4, 2025",
+     "id": "icme25",
+     "link": "https://2025.ieeeicme.org/",
+     "place": "Nantes, France",
+     "timeline": [
+      {
+       "deadline": "2024-12-23 23:59:59"
+      }
+     ],
+     "timezone": "UTC+0",
+     "year": 2025
+    },
+    {
+     "date": "July 5-9, 2026",
+     "id": "icme26",
+     "link": "https://2026.ieeeicme.org/",
+     "place": "Bangkok, Thailand",
+     "timeline": [
+      {
+       "deadline": "2025-12-31 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "July 13-17, 2027",
+     "id": "icme27",
+     "link": "https://2027.ieeeicme.org/",
+     "place": "Xiamen, China",
+     "timeline": [
+      {
+       "deadline": "2027-01-10 23:59:59",
+       "decision_deadline": "2027-03-24 23:59:59",
+       "rebuttal_deadline": "2027-03-04 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "icme",
+   "description": "The IEEE International Conference on Multimedia & Expo",
+   "sub": "CG",
+   "title": "ICME"
+  },
+  "CG/icmr.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "July 1-3, 2025",
+     "id": "icmr25",
+     "link": "https://www.icmr-2025.org/",
+     "place": "Chicago, USA",
+     "timeline": [
+      {
+       "deadline": "2025-02-23 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "June 17-19, 2026",
+     "id": "icmr26",
+     "link": "https://icmr2026.org/calls.html",
+     "place": "Amsterdam, Netherlands",
+     "timeline": [
+      {
+       "deadline": "2026-02-13 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "June 7-10, 2027",
+     "id": "icmr27",
+     "link": "https://www.icmr2027.org/",
+     "place": "Singapore",
+     "timeline": [
+      {
+       "deadline": "2027-01-31 23:59:59",
+       "decision_deadline": "2027-04-01 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "mir",
+   "description": "ACM SIGMM International Conference on Multimedia Retrieval",
+   "sub": "CG",
+   "title": "ICMR"
+  },
+  "CG/interspeech.yml": {
+   "ccf": "B",
+   "confs": [
+    {
+     "date": "August 18-21, 2025",
+     "id": "interspeech25",
+     "link": "https://www.interspeech2025.org/home",
+     "place": "Rotterdam, Netherlands",
+     "timeline": [
+      {
+       "deadline": "2025-02-12 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "September 28 - October 1, 2026",
+     "id": "interspeech26",
+     "link": "https://interspeech2026.org/",
+     "place": "Sydney, Australia",
+     "timeline": [
+      {
+       "deadline": "2026-02-25 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    },
+    {
+     "date": "August 29 - September 2, 2027",
+     "id": "interspeech27",
+     "link": "https://interspeech2027.org/",
+     "place": "São Paulo, Brazil",
+     "timeline": [
+      {
+       "comment": "Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC.",
+       "deadline": "2027-02-10 11:59:59",
+       "decision_deadline": "2027-06-03 11:59:59",
+       "rebuttal_deadline": "2027-04-21 11:59:59"
+      }
+     ],
+     "timezone": "UTC+0",
+     "year": 2027
+    }
+   ],
+   "dblp": "interspeech",
+   "description": "Conference of the International Speech Communication Association",
+   "sub": "CG",
+   "title": "InterSpeech"
+  },
+  "CG/mm.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "October 29-31, 2025",
+     "id": "mm25",
+     "link": "https://acmmm2025.org/",
+     "place": "Dublin, Ireland",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-04-04 23:59:59",
+       "deadline": "2025-04-11 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "November 11-14, 2026",
+     "id": "mm26",
+     "link": "https://2026.acmmm.org/",
+     "place": "Rio de Janeiro, Brazil",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-03-25 23:59:00",
+       "deadline": "2026-04-01 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    },
+    {
+     "date": "November 8-12, 2027",
+     "id": "mm27",
+     "link": "https://2027.acmmm.org/",
+     "place": "Hong Kong SAR, China",
+     "timeline": [
+      {
+       "abstract_deadline": "TBD",
+       "deadline": "TBD"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "mm",
+   "description": "ACM International Conference on Multimedia",
+   "sub": "CG",
+   "title": "ACM MM"
+  },
+  "CG/ncmmsc.yml": {
+   "ccf": "C",
+   "confs": [
+    {
+     "date": "August 17-18, 2024",
+     "id": "ncmmsc24",
+     "link": "https://www.ncmmsc.org.cn/2024/",
+     "place": "Urumqi, China",
+     "timeline": [
+      {
+       "abstract_deadline": "2024-04-29 23:59:59",
+       "comment": "Round 1",
+       "deadline": "2024-05-06 23:59:59"
+      },
+      {
+       "abstract_deadline": "2024-06-14 23:59:59",
+       "comment": "Round 2",
+       "deadline": "2024-06-23 08:00:00"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2024
+    },
+    {
+     "date": "October 18-19, 2025",
+     "id": "ncmmsc25",
+     "link": "https://www.ncmmsc.org.cn/2025/",
+     "place": "Zhenjiang, China",
+     "timeline": [
+      {
+       "deadline": "2025-07-15 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2025
+    },
+    {
+     "date": "Nov 5-8, 2026",
+     "id": "ncmmsc26",
+     "link": "https://www.ncmmsc.org.cn/",
+     "place": "Hengqin, China",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-07-05 23:59:59",
+       "deadline": "2026-07-12 23:59:59",
+       "decision_deadline": "2026-09-04 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    }
+   ],
+   "dblp": "ncmmsc",
+   "description": "National Conference on Man-Machine Speech Communication",
+   "sub": "CG",
+   "title": "NCMMSC"
+  },
+  "CG/prcv.yml": {
+   "ccf": "C",
+   "confs": [
+    {
+     "date": "October 15-18, 2025",
+     "id": "prcv25",
+     "link": "http://2025.prcv.cn/",
+     "place": "Shanghai, China",
+     "timeline": [
+      {
+       "deadline": "2025-06-30 23:59:59"
+      }
+     ],
+     "timezone": "UTC+8",
+     "year": 2025
+    },
+    {
+     "date": "August 23-24, 2026",
+     "id": "prcv26",
+     "link": "https://www.prcv.cn/web/#/home",
+     "place": "Harbin, China",
+     "timeline": [
+      {
+       "deadline": "2026-05-30 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    },
+    {
+     "date": "October 15-17, 2027",
+     "id": "prcv27",
+     "link": "https://www.prcv.cn/",
+     "place": "Dunhuang, China",
+     "timeline": [
+      {
+       "deadline": "2027-06-10 23:59:59",
+       "decision_deadline": "2027-08-01 23:59:59"
+      }
+     ],
+     "timezone": "UTC+8",
+     "year": 2027
+    }
+   ],
+   "dblp": "prcv",
+   "description": "Chinese Conference on Pattern Recognition and Computer Vision",
+   "sub": "CG",
+   "title": "PRCV"
+  },
+  "SC/ccs.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "October 14-16, 2025",
+     "id": "ccs25",
+     "link": "https://www.sigsac.org/ccs/CCS2025/",
+     "place": "TICC, Taipei, Taiwan",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-01-02 23:59:59",
+       "comment": "Cycle 1",
+       "deadline": "2025-01-09 23:59:59"
+      },
+      {
+       "abstract_deadline": "2025-04-07 23:59:59",
+       "comment": "Cycle 2",
+       "deadline": "2025-04-14 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "November 16-18, 2026",
+     "id": "ccs26",
+     "link": "https://www.sigsac.org/ccs/CCS2026/",
+     "place": "World Forum, Hague, Netherlands",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-01-07 23:59:59",
+       "comment": "Cycle 1",
+       "deadline": "2026-01-14 23:59:59"
+      },
+      {
+       "abstract_deadline": "2026-04-22 23:59:59",
+       "comment": "Cycle 2",
+       "deadline": "2026-04-29 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "October 11-15, 2027",
+     "id": "ccs27",
+     "link": "https://www.sigsac.org/ccs/CCS2027/",
+     "place": "Atlanta, USA",
+     "timeline": [
+      {
+       "abstract_deadline": "2027-01-11 23:59:59",
+       "comment": "Cycle 1",
+       "deadline": "2027-01-15 23:59:59",
+       "decision_deadline": "2027-04-14 23:59:59",
+       "rebuttal_deadline": "2027-03-22 23:59:59"
+      },
+      {
+       "abstract_deadline": "2027-04-12 23:59:59",
+       "comment": "Cycle 2",
+       "deadline": "2027-04-19 23:59:59",
+       "decision_deadline": "2027-07-14 23:59:59",
+       "rebuttal_deadline": "2027-06-28 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2027
+    }
+   ],
+   "dblp": "ccs",
+   "description": "ACM Conference on Computer and Communications Security",
+   "sub": "SC",
+   "title": "CCS"
+  },
+  "SC/ih&mmsec.yml": {
+   "ccf": "C",
+   "confs": [
+    {
+     "date": "June 24-26, 2024",
+     "id": "ih&mmsec24",
+     "link": "https://www.ihmmsec.org/",
+     "place": "Baiona, Spain",
+     "timeline": [
+      {
+       "comment": "Paper Submission Deadline",
+       "deadline": "2024-02-29 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2024
+    },
+    {
+     "date": "June 18-20, 2025",
+     "id": "ih&mmsec25",
+     "link": "https://www.ihmmsec.org/cms/home/index.html",
+     "place": "San Jose, CA, USA",
+     "timeline": [
+      {
+       "comment": "Submission Deadline",
+       "deadline": "2025-02-28 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2025
+    },
+    {
+     "date": "June 17-19, 2026",
+     "id": "ih&mmsec26",
+     "link": "https://www.ihmmsec.org/cms/home/home2026.html",
+     "place": "Florence, Italy",
+     "timeline": [
+      {
+       "deadline": "2026-03-02 23:59:59"
+      }
+     ],
+     "timezone": "AoE",
+     "year": 2026
+    }
+   ],
+   "dblp": "ih",
+   "description": "ACM Workshop on Information Hiding and Multimedia Security",
+   "sub": "SC",
+   "title": "IH&MMSec"
+  },
+  "SC/ndss.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "February 25-27, 2025",
+     "id": "ndss25",
+     "link": "https://www.ndss-symposium.org/ndss2025/",
+     "place": "San Diego, California",
+     "timeline": [
+      {
+       "comment": "Summer",
+       "deadline": "2024-04-17 23:59:59"
+      },
+      {
+       "comment": "Fall",
+       "deadline": "2024-07-10 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "February 24-26, 2026",
+     "id": "ndss26",
+     "link": "https://www.ndss-symposium.org/ndss2026/",
+     "place": "San Diego, California",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-04-16 23:59:59",
+       "comment": "Summer",
+       "deadline": "2025-04-23 23:59:59"
+      },
+      {
+       "abstract_deadline": "2025-07-30 23:59:59",
+       "comment": "Fall",
+       "deadline": "2025-08-06 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "March 22 - March 26, 2027",
+     "id": "ndss27",
+     "link": "https://www.ndss-symposium.org/ndss2027/",
+     "place": "Seoul, Republic of Korea",
+     "timeline": [
+      {
+       "comment": "Summer; author rebuttal date tentative; decision is final major-revision notification",
+       "deadline": "2026-05-06 23:59:59",
+       "decision_deadline": "2026-09-16 23:59:59",
+       "rebuttal_deadline": "2026-07-17 23:59:59"
+      },
+      {
+       "comment": "Fall; decision is final major-revision notification",
+       "deadline": "2026-08-19 23:59:59",
+       "decision_deadline": "2027-01-25 23:59:59",
+       "rebuttal_deadline": "2026-11-21 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "ndss",
+   "description": "Network and Distributed System Security (NDSS) Symposium",
+   "sub": "SC",
+   "title": "NDSS"
+  },
+  "SC/satml.yml": {
+   "ccf": "N",
+   "confs": [
+    {
+     "date": "April 9-11, 2025",
+     "id": "satml25",
+     "link": "https://satml.org/2025/",
+     "place": "Copenhagen, Denmark",
+     "timeline": [
+      {
+       "deadline": "2024-09-27 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "March 23-25, 2026",
+     "id": "satml26",
+     "link": "https://www.satml.org",
+     "place": "Munich, Germany",
+     "timeline": [
+      {
+       "deadline": "2025-09-24 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "May 4-6, 2027",
+     "id": "satml27",
+     "link": "https://satml.org/",
+     "place": "Reykjavik, Iceland",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-09-22 23:59:59",
+       "deadline": "2026-09-29 23:59:59",
+       "decision_deadline": "2026-12-16 23:59:59",
+       "rebuttal_deadline": "2026-12-09 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "satml",
+   "description": "IEEE Conference on Secure and Trustworthy Machine Learning",
+   "sub": "SC",
+   "title": "SATML"
+  },
+  "SC/sp.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "May 12-14, 2025",
+     "id": "sp25",
+     "link": "https://www.ieee-security.org/TC/SP2025/",
+     "place": "SAN FRANCISCO, CA",
+     "timeline": [
+      {
+       "comment": "Cycle 1",
+       "deadline": "2024-06-06 23:59:59"
+      },
+      {
+       "comment": "Cycle 2",
+       "deadline": "2024-11-14 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "May 18-20, 2026",
+     "id": "sp26",
+     "link": "https://www.ieee-security.org/TC/SP2026/",
+     "place": "SAN FRANCISCO, CA",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-05-29 23:59:59",
+       "comment": "Cycle 1",
+       "deadline": "2025-06-05 23:59:59"
+      },
+      {
+       "abstract_deadline": "2025-11-06 23:59:59",
+       "comment": "Cycle 2",
+       "deadline": "2025-11-13 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "May 17-19, 2027",
+     "id": "sp27",
+     "link": "https://sp2027.ieee-security.org/index.html",
+     "place": "MONTREAL, CANADA",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-06-04 23:59:59",
+       "comment": "First Paper submission deadline",
+       "deadline": "2026-06-11 23:59:59",
+       "decision_deadline": "2026-09-11 23:59:59",
+       "rebuttal_deadline": "2026-08-27 23:59:59"
+      },
+      {
+       "abstract_deadline": "2026-11-10 23:59:59",
+       "comment": "Second Paper submission deadline",
+       "deadline": "2026-11-17 23:59:59",
+       "decision_deadline": "2027-03-05 23:59:59",
+       "rebuttal_deadline": "2027-02-16 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "sp",
+   "description": "IEEE Symposium on Security and Privacy",
+   "sub": "SC",
+   "title": "S&P"
+  },
+  "SC/uss.yml": {
+   "ccf": "A",
+   "confs": [
+    {
+     "date": "August 13-15, 2025",
+     "id": "uss25",
+     "link": "https://www.usenix.org/conference/usenixsecurity25",
+     "place": "SEATTLE, WA, USA",
+     "timeline": [
+      {
+       "comment": "Cycle 1 Deadline",
+       "deadline": "2024-09-04 23:59:59"
+      },
+      {
+       "comment": "Cycle 2 Deadline",
+       "deadline": "2025-01-22 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2025
+    },
+    {
+     "date": "August 12-14, 2026",
+     "id": "uss26",
+     "link": "https://www.usenix.org/conference/usenixsecurity26",
+     "place": "Baltimore, MD, USA",
+     "timeline": [
+      {
+       "abstract_deadline": "2025-08-19 23:59:59",
+       "comment": "Cycle 1 Deadline",
+       "deadline": "2025-08-26 23:59:59"
+      },
+      {
+       "abstract_deadline": "2026-01-29 23:59:59",
+       "comment": "Cycle 2 Deadline",
+       "deadline": "2026-02-05 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2026
+    },
+    {
+     "date": "August 11-13, 2027",
+     "id": "uss27",
+     "link": "https://www.usenix.org/conference/usenixsecurity27",
+     "place": "Denver, CO, USA",
+     "timeline": [
+      {
+       "abstract_deadline": "2026-08-18 23:59:59",
+       "comment": "Cycle 1 Deadline",
+       "deadline": "2026-08-25 23:59:59",
+       "decision_deadline": "2026-12-03 23:59:59",
+       "rebuttal_deadline": "2026-11-12 23:59:59"
+      },
+      {
+       "abstract_deadline": "2027-01-19 23:59:59",
+       "comment": "Cycle 2 Deadline",
+       "deadline": "2027-01-26 23:59:59",
+       "decision_deadline": "2027-05-06 23:59:59",
+       "rebuttal_deadline": "2027-04-15 23:59:59"
+      }
+     ],
+     "timezone": "UTC-12",
+     "year": 2027
+    }
+   ],
+   "dblp": "uss",
+   "description": "USENIX Security Symposium",
+   "sub": "SC",
+   "title": "USENIX Security"
+  }
+ }
+}

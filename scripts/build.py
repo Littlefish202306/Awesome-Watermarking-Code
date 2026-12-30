@@ -262,6 +262,50 @@ def load_videos() -> list[dict]:
     return out
 
 
+def build_roadmap(papers: list[dict], meta: dict) -> dict:
+    import yaml
+    f = ROOT / "data" / "roadmap.yaml"
+    if not f.exists():
+        return {"tracks": []}
+    doc = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+    by_arxiv = {p["arxiv"]: p for p in papers if p.get("arxiv")}
+    by_title = {p["title"].lower(): p for p in papers}
+    tracks = []
+    for tr in doc.get("tracks", []):
+        steps = []
+        for s in tr.get("steps", []):
+            p = by_arxiv.get(str(s.get("arxiv", ""))) or by_title.get(str(s.get("title", "")).lower())
+            if not p:
+                raise SystemExit(f"roadmap: unresolved step {s} (must reference a curated paper)")
+            slug = github_slug(p["code"])
+            steps.append({"title": p["title"], "venue": p.get("venue", ""), "year": p["year"], "url": paper_url(p),
+                          "code": p["code"], "repo": slug, "category": p["category"], "stage": s.get("stage", "core"),
+                          "stars": (meta.get("repos", {}).get(slug or "", {}) or {}).get("stars"),
+                          "zh": s.get("zh", ""), "en": s.get("en", "")})
+        tracks.append({"key": tr["key"], "title": tr["title"], "prereq": tr.get("prereq", {}), "steps": steps})
+    return {"tracks": tracks}
+
+
+STAGES = {"foundation": ("Foundation", "基础"), "core": ("Core", "核心"), "advanced": ("Advanced", "进阶"),
+          "attack": ("Attack", "攻击"), "benchmark": ("Benchmark", "评测"), "toolkit": ("Toolkit", "工具")}
+
+
+def render_roadmap(rm: dict, lang: str) -> str:
+    i = 0 if lang == "en" else 1
+    out = []
+    for tr in rm["tracks"]:
+        pre = " · ".join(tr["prereq"].get(lang, []))
+        out.append(f"<details><summary><b>{tr['title'][lang]}</b> — {len(tr['steps'])} "
+                   + ("papers" if lang == "en" else "篇") + "</summary>\n")
+        if pre:
+            out.append(("> Prerequisites: " if lang == "en" else "> 前置知识：") + pre + "\n")
+        for n, s in enumerate(tr["steps"], 1):
+            out.append(f"{n}. `{STAGES[s['stage']][i]}` **[{esc(s['title'])}]({s['url']})** · {esc(s['venue'])} {s['year']} · "
+                       f"[code]({s['code']}) — {esc(s[lang])}")
+        out.append("\n</details>\n")
+    return "\n".join(out)
+
+
 def main() -> None:
     cfg = load_config()
     papers = load_papers()
@@ -283,6 +327,9 @@ def main() -> None:
             (ASSETS / "videos" / f"{v['id']}.svg").write_text(video_card_svg(v), encoding="utf-8")
         v["thumb"] = video_thumb(v).replace("docs/", "", 1)  # path relative to the website root
     n_repos = len({github_slug(p["code"]) for p in papers})
+    from conferences import build_conferences, readme_table
+    conf = build_conferences(papers, meta)
+    roadmap = build_roadmap(papers, meta)
     n_stars = sum((meta.get("repos", {}).get(s, {}).get("stars") or 0) for s in {github_slug(p["code"]) for p in papers})
 
     for lang, tpl, out in [("en", "README.en.md", "README.md"), ("zh", "README.zh.md", "README_zh.md")]:
@@ -293,6 +340,8 @@ def main() -> None:
             "N_TRACKED": str(len(tracked)), "VIDEOS": render_videos(videos, lang), "N_VIDEOS": str(len(videos)),
             "N_PAPERS": str(len(papers)), "N_REPOS": str(n_repos), "N_STARS": f"{n_stars / 1000:.0f}k",
             "N_3D": str(sum(p["category"] == "3d" for p in papers)),
+            "DEADLINES": readme_table(conf, lang), "CONF_SYNCED": conf.get("synced") or "–",
+            "ROADMAP": render_roadmap(roadmap, lang),
         })
         (ROOT / out).write_text(text, encoding="utf-8")
 
@@ -330,6 +379,8 @@ def main() -> None:
         "updated": today(), "papers": tracked_web}, ensure_ascii=False, indent=0), encoding="utf-8")
     (DOCS_DATA / "videos.json").write_text(json.dumps({
         "updated": today(), "videos": videos}, ensure_ascii=False, indent=0), encoding="utf-8")
+    (DOCS_DATA / "conferences.json").write_text(json.dumps(conf, ensure_ascii=False, indent=0), encoding="utf-8")
+    (DOCS_DATA / "roadmap.json").write_text(json.dumps(roadmap, ensure_ascii=False, indent=0), encoding="utf-8")
 
     by_cat = Counter(p["category"] for p in papers)
     print(f"built: {len(papers)} curated papers, {len(tracked)} tracked | " +

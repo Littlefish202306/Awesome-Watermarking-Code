@@ -28,6 +28,8 @@ jobs:
       - name: Refresh star counts of tracked repos
         env: { GITHUB_TOKEN: "${{ secrets.GITHUB_TOKEN }}" }
         run: python scripts/verify.py --skip-arxiv --include-tracked || true
+      - name: Sync conference deadlines
+        run: python scripts/sync_conferences.py || true
       - name: Rebuild README
         run: python scripts/build.py
       - name: Commit & push

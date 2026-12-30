@@ -267,6 +267,7 @@ function observeReveal() {
 }
 function renderAll(first) {
   renderI18n(); renderCounters(first); renderToolkits(); renderCats(); renderTrend(); renderTop(); renderVideos(); update(); observeReveal();
+  window.renderExtras && window.renderExtras();
   if (window.WMLab && document.getElementById('t-out').innerHTML) WMLab.detect();
 }
 

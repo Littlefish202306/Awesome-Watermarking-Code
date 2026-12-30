@@ -1,0 +1,76 @@
+# Conference radar configuration.
+#
+# `watch`: venues synced automatically every week from the open-source ccf-deadlines project
+#          (https://github.com/ccfddl/ccf-deadlines, MIT). `ccfddl` is the YAML path in that repo.
+#          `venues` lists the venue strings used in data/papers/*.yaml so we can count watermark papers per conference.
+# `local`: venues that ccf-deadlines does not cover (or that need overrides). Add a `confs` list in the same
+#          schema as ccf-deadlines once official dates are announced; until then `typical` is shown as an estimate.
+#
+# area: ml | cv | nlp | sec | mm      domestic: true for conferences held by Chinese societies
+watch:
+  - {ccfddl: AI/iclr.yml, area: ml, venues: [ICLR]}
+  - {ccfddl: AI/nips.yml, area: ml, venues: [NeurIPS, NeurIPS D&B]}
+  - {ccfddl: AI/icml.yml, area: ml, venues: [ICML]}
+  - {ccfddl: AI/aaai.yml, area: ml, venues: [AAAI]}
+  - {ccfddl: AI/ijcai.yml, area: ml, venues: [IJCAI]}
+  - {ccfddl: AI/cvpr.yml, area: cv, venues: [CVPR, CVPR Workshop]}
+  - {ccfddl: AI/iccv.yml, area: cv, venues: [ICCV, ICCV Workshop]}
+  - {ccfddl: AI/eccv.yml, area: cv, venues: [ECCV]}
+  - {ccfddl: AI/wacv.yml, area: cv, venues: [WACV]}
+  - {ccfddl: AI/acl.yml, area: nlp, venues: [ACL, ACL Findings]}
+  - {ccfddl: AI/emnlp.yml, area: nlp, venues: [EMNLP, EMNLP Findings, EMNLP Demo]}
+  - {ccfddl: AI/naacl.yml, area: nlp, venues: [NAACL, NAACL Findings]}
+  - {ccfddl: SC/uss.yml, area: sec, venues: [USENIX Security]}
+  - {ccfddl: SC/sp.yml, area: sec, venues: [IEEE S&P]}
+  - {ccfddl: SC/ccs.yml, area: sec, venues: [CCS, ACM CCS]}
+  - {ccfddl: SC/ndss.yml, area: sec, venues: [NDSS]}
+  - {ccfddl: SC/satml.yml, area: sec, venues: [SaTML]}
+  - {ccfddl: SC/ih&mmsec.yml, area: sec, venues: [IH&MMSec]}
+  - {ccfddl: CG/mm.yml, area: mm, venues: [ACM MM]}
+  - {ccfddl: CG/icme.yml, area: mm, venues: [ICME]}
+  - {ccfddl: CG/icassp.yml, area: mm, venues: [ICASSP]}
+  - {ccfddl: CG/interspeech.yml, area: mm, venues: [Interspeech]}
+  - {ccfddl: CG/icip.yml, area: mm, venues: [ICIP]}
+  - {ccfddl: CG/icmr.yml, area: mm, venues: [ICMR]}
+  # domestic (China)
+  - {ccfddl: CG/prcv.yml, area: cv, domestic: true, venues: [PRCV]}
+  - {ccfddl: AI/nlpcc.yml, area: nlp, domestic: true, venues: [NLPCC]}
+  - {ccfddl: AI/cicai.yml, area: ml, domestic: true, venues: [CICAI]}
+  - {ccfddl: CG/ncmmsc.yml, area: mm, domestic: true, venues: [NCMMSC]}
+
+local:
+  - title: WIFS
+    description: IEEE International Workshop on Information Forensics and Security
+    ccf: N
+    area: sec
+    venues: [WIFS]
+    link: https://signalprocessingsociety.org/
+    typical: {en: "Deadline usually in July; workshop in December", zh: "往年约 7 月截稿，12 月开会"}
+    confs: []
+  - title: ChinaMM
+    description: 中国多媒体大会 (China Multimedia Conference)
+    ccf: N
+    area: mm
+    domestic: true
+    venues: [ChinaMM]
+    link: https://www.ccf.org.cn/
+    typical: {en: "Deadline usually in April; conference in Jul–Aug", zh: "往年约 4 月截稿，7–8 月开会"}
+    confs: []
+  - title: CIHW
+    description: 全国信息隐藏暨多媒体信息安全学术大会 (China Information Hiding Workshop)
+    ccf: N
+    area: sec
+    domestic: true
+    venues: [CIHW]
+    link: https://www.cie.org.cn/
+    typical: {en: "Biennial; follow the Chinese Institute of Electronics", zh: "通常两年一届，关注中国电子学会通知"}
+    confs: []
+  - title: CCL
+    description: 中国计算语言学大会 (China National Conference on Computational Linguistics)
+    ccf: N
+    area: nlp
+    domestic: true
+    venues: [CCL]
+    link: http://www.cipsc.org.cn/
+    typical: {en: "Deadline usually in May–June; conference in Jul–Oct", zh: "往年约 5–6 月截稿，7–10 月开会"}
+    confs: []

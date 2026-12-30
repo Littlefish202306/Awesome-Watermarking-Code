@@ -1,0 +1,2177 @@
+{
+"synced": "2026-12-29",
+"source": "https://github.com/ccfddl/ccf-deadlines",
+"areas": {
+"ml": {
+"en": "ML / AI",
+"zh": "机器学习 / AI"
+},
+"cv": {
+"en": "Computer Vision",
+"zh": "计算机视觉"
+},
+"nlp": {
+"en": "NLP",
+"zh": "自然语言处理"
+},
+"sec": {
+"en": "Security",
+"zh": "安全"
+},
+"mm": {
+"en": "Multimedia & Signal",
+"zh": "多媒体 / 信号"
+}
+},
+"venues": [
+{
+"title": "ACL",
+"description": "Annual Meeting of the Association for Computational Linguistics",
+"ccf": "A",
+"area": "nlp",
+"domestic": false,
+"dblp": "acl",
+"confs": [
+{
+"year": 2025,
+"link": "https://2025.aclweb.org/",
+"date": "July 28-30, 2025",
+"place": "Vienna, Austria (Hybrid)",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2025-02-16T11:59:59Z",
+"comment": "ARR submission"
+},
+{
+"deadline": "2025-04-21T11:59:59Z",
+"comment": "ARR commitment; reviewed papers only"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://2026.aclweb.org/",
+"date": "July 5-7, 2026",
+"place": "San Diego, California, United States (Hybrid)",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2025-10-07T11:59:59Z",
+"comment": "ARR October cycle"
+},
+{
+"deadline": "2026-01-06T11:59:59Z",
+"comment": "ARR January cycle"
+},
+{
+"deadline": "2026-03-15T11:59:59Z",
+"comment": "ARR commitment; reviewed papers only"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.aclweb.org/",
+"date": "August 20-22, 2027",
+"place": "Kyoto, Japan",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2027-01-05T11:59:59Z",
+"rebuttal_deadline": "2027-02-19T11:59:59Z",
+"decision_deadline": "2027-05-08T11:59:59Z",
+"comment": "ARR Submission"
+}
+]
+}
+],
+"wm_count": 9,
+"wm_examples": [
+{
+"title": "Are You Copying My Model? Protecting the Copyright of Large Language Models for EaaS via Backdoor Watermark",
+"year": 2023,
+"url": "https://arxiv.org/abs/2305.10036",
+"code": "https://github.com/yjw1029/EmbMarker"
+},
+{
+"title": "Can Watermarks Survive Translation? On the Cross-lingual Consistency of Text Watermark for Large Language Models",
+"year": 2024,
+"url": "https://arxiv.org/abs/2402.14007",
+"code": "https://github.com/zwhe99/X-SIR"
+},
+{
+"title": "Who Wrote this Code? Watermarking for Code Generation",
+"year": 2024,
+"url": "https://arxiv.org/abs/2305.15060",
+"code": "https://github.com/hongcheki/sweet-watermark"
+}
+],
+"source": "ccf-deadlines",
+"next": {
+"kind": "deadline",
+"utc": "2027-01-05T11:59:59Z",
+"year": 2027,
+"link": "https://2027.aclweb.org/",
+"date": "August 20-22, 2027",
+"place": "Kyoto, Japan",
+"full": "2027-01-05T11:59:59Z"
+},
+"estimate": null,
+"link": "https://2027.aclweb.org/"
+},
+{
+"title": "IJCAI",
+"description": "International Joint Conference on Artificial Intelligence",
+"ccf": "B",
+"area": "ml",
+"domestic": false,
+"dblp": "ijcai",
+"confs": [
+{
+"year": 2025,
+"link": "https://2025.ijcai.org/",
+"date": "August 19-22, 2025",
+"place": "Montreal, Canada.",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-01-17T11:59:59Z",
+"deadline": "2025-01-24T11:59:59Z",
+"comment": "Separate satellite event: August 29-31, 2025, Guangzhou, China"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://2026.ijcai.org/",
+"date": "August 18-21, 2026",
+"place": "Bremen, Germany",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2026-01-13T11:59:59Z",
+"deadline": "2026-01-20T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.ijcai.org/",
+"date": "August 7-13, 2027",
+"place": "Kyoto, Japan",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2027-01-05T11:59:59Z",
+"deadline": "2027-01-12T11:59:59Z",
+"rebuttal_deadline": "2027-04-03T11:59:59Z",
+"decision_deadline": "2027-04-22T11:59:59Z",
+"comment": "Separate satellite event: August 15-17, 2027, Hengqin, China"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": {
+"kind": "abstract_deadline",
+"utc": "2027-01-05T11:59:59Z",
+"year": 2027,
+"link": "https://2027.ijcai.org/",
+"date": "August 7-13, 2027",
+"place": "Kyoto, Japan",
+"full": "2027-01-12T11:59:59Z"
+},
+"estimate": null,
+"link": "https://2027.ijcai.org/"
+},
+{
+"title": "ICME",
+"description": "The IEEE International Conference on Multimedia & Expo",
+"ccf": "B",
+"area": "mm",
+"domestic": false,
+"dblp": "icme",
+"confs": [
+{
+"year": 2025,
+"link": "https://2025.ieeeicme.org/",
+"date": "June 30 - July 4, 2025",
+"place": "Nantes, France",
+"timezone": "UTC+0",
+"timeline": [
+{
+"deadline": "2024-12-23T23:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://2026.ieeeicme.org/",
+"date": "July 5-9, 2026",
+"place": "Bangkok, Thailand",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2026-01-01T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.ieeeicme.org/",
+"date": "July 13-17, 2027",
+"place": "Xiamen, China",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2027-01-11T11:59:59Z",
+"rebuttal_deadline": "2027-03-05T11:59:59Z",
+"decision_deadline": "2027-03-25T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": {
+"kind": "deadline",
+"utc": "2027-01-11T11:59:59Z",
+"year": 2027,
+"link": "https://2027.ieeeicme.org/",
+"date": "July 13-17, 2027",
+"place": "Xiamen, China",
+"full": "2027-01-11T11:59:59Z"
+},
+"estimate": null,
+"link": "https://2027.ieeeicme.org/"
+},
+{
+"title": "CCS",
+"description": "ACM Conference on Computer and Communications Security",
+"ccf": "A",
+"area": "sec",
+"domestic": false,
+"dblp": "ccs",
+"confs": [
+{
+"year": 2025,
+"link": "https://www.sigsac.org/ccs/CCS2025/",
+"date": "October 14-16, 2025",
+"place": "TICC, Taipei, Taiwan",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-01-03T11:59:59Z",
+"deadline": "2025-01-10T11:59:59Z",
+"comment": "Cycle 1"
+},
+{
+"abstract_deadline": "2025-04-08T11:59:59Z",
+"deadline": "2025-04-15T11:59:59Z",
+"comment": "Cycle 2"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.sigsac.org/ccs/CCS2026/",
+"date": "November 16-18, 2026",
+"place": "World Forum, Hague, Netherlands",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2026-01-08T11:59:59Z",
+"deadline": "2026-01-15T11:59:59Z",
+"comment": "Cycle 1"
+},
+{
+"abstract_deadline": "2026-04-23T11:59:59Z",
+"deadline": "2026-04-30T11:59:59Z",
+"comment": "Cycle 2"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://www.sigsac.org/ccs/CCS2027/",
+"date": "October 11-15, 2027",
+"place": "Atlanta, USA",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2027-01-12T11:59:59Z",
+"deadline": "2027-01-16T11:59:59Z",
+"rebuttal_deadline": "2027-03-23T11:59:59Z",
+"decision_deadline": "2027-04-15T11:59:59Z",
+"comment": "Cycle 1"
+},
+{
+"abstract_deadline": "2027-04-13T11:59:59Z",
+"deadline": "2027-04-20T11:59:59Z",
+"rebuttal_deadline": "2027-06-29T11:59:59Z",
+"decision_deadline": "2027-07-15T11:59:59Z",
+"comment": "Cycle 2"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": {
+"kind": "abstract_deadline",
+"utc": "2027-01-12T11:59:59Z",
+"year": 2027,
+"link": "https://www.sigsac.org/ccs/CCS2027/",
+"date": "October 11-15, 2027",
+"place": "Atlanta, USA",
+"full": "2027-01-16T11:59:59Z"
+},
+"estimate": null,
+"link": "https://www.sigsac.org/ccs/CCS2027/"
+},
+{
+"title": "ICML",
+"description": "International Conference on Machine Learning",
+"ccf": "A",
+"area": "ml",
+"domestic": false,
+"dblp": "icml",
+"confs": [
+{
+"year": 2025,
+"link": "https://icml.cc/Conferences/2025",
+"date": "July 13-19, 2025",
+"place": "Vancouver Convention Center, Vancouver, Canada",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-01-24T11:59:59Z",
+"deadline": "2025-01-31T11:59:59Z",
+"comment": "Paper Submissions Open on OpenReview Jan 08 2025 11:59 PM UTC"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://icml.cc/Conferences/2026",
+"date": "July 6-11, 2026",
+"place": "Seoul, Korea",
+"timezone": "UTC+0",
+"timeline": [
+{
+"abstract_deadline": "2026-01-24T11:59:59Z",
+"deadline": "2026-01-29T11:59:59Z",
+"comment": "Paper Submissions Open on OpenReview Jan 08 2026 12:00AM UTC-0"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://icml.cc/Conferences/2027",
+"date": "August 2-4, 2027",
+"place": "Riocentro, Rio de Janeiro, Brazil",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2027-01-15T11:59:59Z",
+"deadline": "2027-01-23T11:59:59Z",
+"decision_deadline": "2027-05-04T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 9,
+"wm_examples": [
+{
+"title": "Proactive Detection of Voice Cloning with Localized Watermarking",
+"year": 2024,
+"url": "https://arxiv.org/abs/2401.17264",
+"code": "https://github.com/facebookresearch/audioseal"
+},
+{
+"title": "A Watermark for Large Language Models",
+"year": 2023,
+"url": "https://arxiv.org/abs/2301.10226",
+"code": "https://github.com/jwkirchenbauer/lm-watermarking"
+},
+{
+"title": "WAVES: Benchmarking the Robustness of Image Watermarks",
+"year": 2024,
+"url": "https://arxiv.org/abs/2401.08573",
+"code": "https://github.com/umd-huang-lab/WAVES"
+}
+],
+"source": "ccf-deadlines",
+"next": {
+"kind": "abstract_deadline",
+"utc": "2027-01-15T11:59:59Z",
+"year": 2027,
+"link": "https://icml.cc/Conferences/2027",
+"date": "August 2-4, 2027",
+"place": "Riocentro, Rio de Janeiro, Brazil",
+"full": "2027-01-23T11:59:59Z"
+},
+"estimate": null,
+"link": "https://icml.cc/Conferences/2027"
+},
+{
+"title": "USENIX Security",
+"description": "USENIX Security Symposium",
+"ccf": "A",
+"area": "sec",
+"domestic": false,
+"dblp": "uss",
+"confs": [
+{
+"year": 2025,
+"link": "https://www.usenix.org/conference/usenixsecurity25",
+"date": "August 13-15, 2025",
+"place": "SEATTLE, WA, USA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2024-09-05T11:59:59Z",
+"comment": "Cycle 1 Deadline"
+},
+{
+"deadline": "2025-01-23T11:59:59Z",
+"comment": "Cycle 2 Deadline"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.usenix.org/conference/usenixsecurity26",
+"date": "August 12-14, 2026",
+"place": "Baltimore, MD, USA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-08-20T11:59:59Z",
+"deadline": "2025-08-27T11:59:59Z",
+"comment": "Cycle 1 Deadline"
+},
+{
+"abstract_deadline": "2026-01-30T11:59:59Z",
+"deadline": "2026-02-06T11:59:59Z",
+"comment": "Cycle 2 Deadline"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://www.usenix.org/conference/usenixsecurity27",
+"date": "August 11-13, 2027",
+"place": "Denver, CO, USA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2026-08-19T11:59:59Z",
+"deadline": "2026-08-26T11:59:59Z",
+"rebuttal_deadline": "2026-11-13T11:59:59Z",
+"decision_deadline": "2026-12-04T11:59:59Z",
+"comment": "Cycle 1 Deadline"
+},
+{
+"abstract_deadline": "2027-01-20T11:59:59Z",
+"deadline": "2027-01-27T11:59:59Z",
+"rebuttal_deadline": "2027-04-16T11:59:59Z",
+"decision_deadline": "2027-05-07T11:59:59Z",
+"comment": "Cycle 2 Deadline"
+}
+]
+}
+],
+"wm_count": 3,
+"wm_examples": [
+{
+"title": "Turning Your Weakness Into a Strength: Watermarking Deep Neural Networks by Backdooring",
+"year": 2018,
+"url": "https://arxiv.org/abs/1802.04633",
+"code": "https://github.com/adiyoss/WatermarkNN"
+},
+{
+"title": "Entangled Watermarks as a Defense against Model Extraction",
+"year": 2021,
+"url": "https://arxiv.org/abs/2002.12200",
+"code": "https://github.com/cleverhans-lab/entangled-watermark"
+},
+{
+"title": "REMARK-LLM: A Robust and Efficient Watermarking Framework for Generative Large Language Models",
+"year": 2024,
+"url": "https://arxiv.org/abs/2310.12362",
+"code": "https://github.com/ruisizhang123/REMARK-LLM"
+}
+],
+"source": "ccf-deadlines",
+"next": {
+"kind": "abstract_deadline",
+"utc": "2027-01-20T11:59:59Z",
+"year": 2027,
+"link": "https://www.usenix.org/conference/usenixsecurity27",
+"date": "August 11-13, 2027",
+"place": "Denver, CO, USA",
+"full": "2027-01-27T11:59:59Z"
+},
+"estimate": null,
+"link": "https://www.usenix.org/conference/usenixsecurity27"
+},
+{
+"title": "ICMR",
+"description": "ACM SIGMM International Conference on Multimedia Retrieval",
+"ccf": "B",
+"area": "mm",
+"domestic": false,
+"dblp": "mir",
+"confs": [
+{
+"year": 2025,
+"link": "https://www.icmr-2025.org/",
+"date": "July 1-3, 2025",
+"place": "Chicago, USA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2025-02-24T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://icmr2026.org/calls.html",
+"date": "June 17-19, 2026",
+"place": "Amsterdam, Netherlands",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2026-02-14T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://www.icmr2027.org/",
+"date": "June 7-10, 2027",
+"place": "Singapore",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2027-02-01T11:59:59Z",
+"decision_deadline": "2027-04-02T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 1,
+"wm_examples": [
+{
+"title": "Embedding Watermarks into Deep Neural Networks",
+"year": 2017,
+"url": "https://arxiv.org/abs/1701.04082",
+"code": "https://github.com/yu4u/dnn-watermark"
+}
+],
+"source": "ccf-deadlines",
+"next": {
+"kind": "deadline",
+"utc": "2027-02-01T11:59:59Z",
+"year": 2027,
+"link": "https://www.icmr2027.org/",
+"date": "June 7-10, 2027",
+"place": "Singapore",
+"full": "2027-02-01T11:59:59Z"
+},
+"estimate": null,
+"link": "https://www.icmr2027.org/"
+},
+{
+"title": "InterSpeech",
+"description": "Conference of the International Speech Communication Association",
+"ccf": "B",
+"area": "mm",
+"domestic": false,
+"dblp": "interspeech",
+"confs": [
+{
+"year": 2025,
+"link": "https://www.interspeech2025.org/home",
+"date": "August 18-21, 2025",
+"place": "Rotterdam, Netherlands",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2025-02-13T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://interspeech2026.org/",
+"date": "September 28 - October 1, 2026",
+"place": "Sydney, Australia",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2026-02-26T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://interspeech2027.org/",
+"date": "August 29 - September 2, 2027",
+"place": "São Paulo, Brazil",
+"timezone": "UTC+0",
+"timeline": [
+{
+"deadline": "2027-02-10T11:59:59Z",
+"rebuttal_deadline": "2027-04-21T11:59:59Z",
+"decision_deadline": "2027-06-03T11:59:59Z",
+"comment": "Regular papers; rebuttal April 13-20. Date-only milestones use AoE end-of-day convention, converted to UTC."
+}
+]
+}
+],
+"wm_count": 1,
+"wm_examples": [
+{
+"title": "SilentCipher: Deep Audio Watermarking",
+"year": 2024,
+"url": "https://arxiv.org/abs/2406.03822",
+"code": "https://github.com/sony/silentcipher"
+}
+],
+"source": "ccf-deadlines",
+"next": {
+"kind": "deadline",
+"utc": "2027-02-10T11:59:59Z",
+"year": 2027,
+"link": "https://interspeech2027.org/",
+"date": "August 29 - September 2, 2027",
+"place": "São Paulo, Brazil",
+"full": "2027-02-10T11:59:59Z"
+},
+"estimate": null,
+"link": "https://interspeech2027.org/"
+},
+{
+"title": "ICCV",
+"description": "IEEE International Conference on Computer Vision",
+"ccf": "A",
+"area": "cv",
+"domestic": false,
+"dblp": "iccv",
+"confs": [
+{
+"year": 2023,
+"link": "https://iccv2023.thecvf.com/",
+"date": "October 4-6, 2023",
+"place": "Paris",
+"timezone": "UTC+0",
+"timeline": [
+{
+"deadline": "2023-03-08T23:59:59Z"
+}
+]
+},
+{
+"year": 2025,
+"link": "https://iccv.thecvf.com/Conferences/2025",
+"date": "October 21-23, 2025",
+"place": "Honolulu, Hawaii (Hybrid)",
+"timezone": "UTC+0",
+"timeline": [
+{
+"abstract_deadline": "2025-03-04T09:59:59Z",
+"deadline": "2025-03-08T09:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://iccv.thecvf.com/Conferences/2027",
+"date": "October 5-7, 2027",
+"place": "Hong Kong, China",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2027-03-05T11:59:59Z",
+"deadline": "2027-03-12T11:59:59Z",
+"rebuttal_deadline": "2027-05-13T11:59:59Z",
+"decision_deadline": "2027-06-10T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 5,
+"wm_examples": [
+{
+"title": "The Stable Signature: Rooting Watermarks in Latent Diffusion Models",
+"year": 2023,
+"url": "https://arxiv.org/abs/2303.15435",
+"code": "https://github.com/facebookresearch/stable_signature"
+},
+{
+"title": "Artificial Fingerprinting for Generative Models: Rooting Deepfake Attribution in Training Data",
+"year": 2021,
+"url": "https://arxiv.org/abs/2007.08457",
+"code": "https://github.com/ningyu1991/ArtificialGANFingerprints"
+},
+{
+"title": "StegaNeRF: Embedding Invisible Information within Neural Radiance Fields",
+"year": 2023,
+"url": "https://arxiv.org/abs/2212.01602",
+"code": "https://github.com/chenxinli001/StegaNeRF"
+}
+],
+"source": "ccf-deadlines",
+"next": {
+"kind": "abstract_deadline",
+"utc": "2027-03-05T11:59:59Z",
+"year": 2027,
+"link": "https://iccv.thecvf.com/Conferences/2027",
+"date": "October 5-7, 2027",
+"place": "Hong Kong, China",
+"full": "2027-03-12T11:59:59Z"
+},
+"estimate": null,
+"link": "https://iccv.thecvf.com/Conferences/2027"
+},
+{
+"title": "ICIP",
+"description": "The IEEE International Conference on Image Processing",
+"ccf": "C",
+"area": "mm",
+"domestic": false,
+"dblp": "icip",
+"confs": [
+{
+"year": 2025,
+"link": "https://2025.ieeeicip.org/",
+"date": "September 15-17, 2025",
+"place": "Anchorage Alaska, USA",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2025-02-06T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://2026.ieeeicip.org/",
+"date": "September 14-16, 2026",
+"place": "Tampere, Finland",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2026-02-05T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.ieeeicip.org/",
+"date": "November 29-December 3, 2027",
+"place": "Singapore",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2027-04-01T11:59:59Z",
+"rebuttal_deadline": "2027-07-08T11:59:59Z",
+"decision_deadline": "2027-08-07T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": {
+"kind": "deadline",
+"utc": "2027-04-01T11:59:59Z",
+"year": 2027,
+"link": "https://2027.ieeeicip.org/",
+"date": "November 29-December 3, 2027",
+"place": "Singapore",
+"full": "2027-04-01T11:59:59Z"
+},
+"estimate": null,
+"link": "https://2027.ieeeicip.org/"
+},
+{
+"title": "EMNLP",
+"description": "The annual Conference on Empirical Methods in Natural Language Processing",
+"ccf": "B",
+"area": "nlp",
+"domestic": false,
+"dblp": "emnlp",
+"confs": [
+{
+"year": 2025,
+"link": "https://2025.emnlp.org/",
+"date": "November 5-7, 2025",
+"place": "Suzhou, China (Hybrid)",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2025-05-20T11:59:59Z",
+"comment": "ARR Submission"
+},
+{
+"deadline": "2025-08-02T11:59:59Z",
+"comment": "Commitment deadline for papers reviewed by ARR"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://2026.emnlp.org/",
+"date": "October 25-27, 2026",
+"place": "Budapest, Hungary (Hybrid)",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2026-05-26T11:59:59Z",
+"comment": "ARR Submission"
+},
+{
+"deadline": "2026-08-03T11:59:59Z",
+"comment": "Commitment deadline for papers with ARR reviews and meta-reviews"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.emnlp.org/",
+"date": "November 2-7, 2027",
+"place": "Barceló Maya Riviera, Mexico",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2027-04-06T11:59:59Z",
+"comment": "ARR Submission"
+}
+]
+}
+],
+"wm_count": 4,
+"wm_examples": [
+{
+"title": "MarkLLM: An Open-Source Toolkit for LLM Watermarking",
+"year": 2024,
+"url": "https://arxiv.org/abs/2405.10051",
+"code": "https://github.com/THU-BPM/MarkLLM"
+},
+{
+"title": "PostMark: A Robust Blackbox Watermark for Large Language Models",
+"year": 2024,
+"url": "https://arxiv.org/abs/2406.14517",
+"code": "https://github.com/lilakk/PostMark"
+},
+{
+"title": "Watermarking LLMs with Weight Quantization",
+"year": 2023,
+"url": "https://arxiv.org/abs/2310.11237",
+"code": "https://github.com/Twilight92z/Quantize-Watermark"
+}
+],
+"source": "ccf-deadlines",
+"next": {
+"kind": "deadline",
+"utc": "2027-04-06T11:59:59Z",
+"year": 2027,
+"link": "https://2027.emnlp.org/",
+"date": "November 2-7, 2027",
+"place": "Barceló Maya Riviera, Mexico",
+"full": "2027-04-06T11:59:59Z"
+},
+"estimate": null,
+"link": "https://2027.emnlp.org/"
+},
+{
+"title": "PRCV",
+"description": "Chinese Conference on Pattern Recognition and Computer Vision",
+"ccf": "C",
+"area": "cv",
+"domestic": true,
+"dblp": "prcv",
+"confs": [
+{
+"year": 2025,
+"link": "http://2025.prcv.cn/",
+"date": "October 15-18, 2025",
+"place": "Shanghai, China",
+"timezone": "UTC+8",
+"timeline": [
+{
+"deadline": "2025-06-30T15:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.prcv.cn/web/#/home",
+"date": "August 23-24, 2026",
+"place": "Harbin, China",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2026-05-31T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://www.prcv.cn/",
+"date": "October 15-17, 2027",
+"place": "Dunhuang, China",
+"timezone": "UTC+8",
+"timeline": [
+{
+"deadline": "2027-06-10T15:59:59Z",
+"decision_deadline": "2027-08-01T15:59:59Z"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": {
+"kind": "deadline",
+"utc": "2027-06-10T15:59:59Z",
+"year": 2027,
+"link": "https://www.prcv.cn/",
+"date": "October 15-17, 2027",
+"place": "Dunhuang, China",
+"full": "2027-06-10T15:59:59Z"
+},
+"estimate": null,
+"link": "https://www.prcv.cn/"
+},
+{
+"title": "ICLR",
+"description": "International Conference on Learning Representations",
+"ccf": "A",
+"area": "ml",
+"domestic": false,
+"dblp": "iclr",
+"confs": [
+{
+"year": 2025,
+"link": "https://iclr.cc/Conferences/2025",
+"date": "April 24-26, 2025",
+"place": "Singapore",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2024-09-28T11:59:59Z",
+"deadline": "2024-10-02T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://iclr.cc/Conferences/2026",
+"date": "April 23-25, 2026",
+"place": "Rio de Janeiro, Brazil",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2025-09-20T11:59:59Z",
+"deadline": "2025-09-25T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://iclr.cc/Conferences/2027",
+"date": "April 26-28, 2027",
+"place": "San Francisco, CA, USA",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2026-09-19T11:59:59Z",
+"deadline": "2026-09-26T11:59:59Z",
+"rebuttal_deadline": "2026-11-19T11:59:59Z",
+"decision_deadline": "2026-12-17T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 18,
+"wm_examples": [
+{
+"title": "Watermark Anything with Localized Messages",
+"year": 2025,
+"url": "https://arxiv.org/abs/2411.07231",
+"code": "https://github.com/facebookresearch/watermark-anything"
+},
+{
+"title": "On the Reliability of Watermarks for Large Language Models",
+"year": 2024,
+"url": "https://arxiv.org/abs/2306.04634",
+"code": "https://github.com/jwkirchenbauer/lm-watermarking"
+},
+{
+"title": "Robust Watermarking Using Generative Priors Against Image Editing: From Benchmarking to Advances",
+"year": 2025,
+"url": "https://arxiv.org/abs/2410.18775",
+"code": "https://github.com/Shilin-LU/VINE"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-09",
+"last": "2026-09-26T11:59:59Z",
+"link": "https://iclr.cc/Conferences/2027"
+},
+{
+"title": "NeurIPS",
+"description": "Conference on Neural Information Processing Systems",
+"ccf": "A",
+"area": "ml",
+"domestic": false,
+"dblp": "nips",
+"confs": [
+{
+"year": 2024,
+"link": "https://neurips.cc/Conferences/2024",
+"date": "December 11-13, 2024",
+"place": "Vancouver, Canada",
+"timezone": "UTC+0",
+"timeline": [
+{
+"abstract_deadline": "2024-05-15T20:00:00Z",
+"deadline": "2024-05-22T20:00:00Z"
+}
+]
+},
+{
+"year": 2025,
+"link": "https://neurips.cc/Conferences/2025",
+"date": "December 3-5 (San Diego and Mexico City), 2025",
+"place": "San Diego Convention Center, USA; Mexico City, Mexico",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2025-05-12T11:59:59Z",
+"deadline": "2025-05-16T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://neurips.cc/Conferences/2026",
+"date": "December 8-10 (Sydney), December 9-11 (Atlanta and Paris), 2026",
+"place": "Sydney, Australia; Atlanta, USA; Paris, France",
+"timezone": "UTC+0",
+"timeline": [
+{
+"abstract_deadline": "2026-05-05T11:59:59Z",
+"deadline": "2026-05-07T11:59:59Z",
+"rebuttal_deadline": "2026-08-04T11:59:59Z",
+"decision_deadline": "2026-09-25T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 13,
+"wm_examples": [
+{
+"title": "Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust",
+"year": 2023,
+"url": "https://arxiv.org/abs/2305.20030",
+"code": "https://github.com/YuxinWenRick/tree-ring-watermark"
+},
+{
+"title": "Invisible Image Watermarks Are Provably Removable Using Generative AI",
+"year": 2024,
+"url": "https://arxiv.org/abs/2306.01953",
+"code": "https://github.com/XuandongZhao/WatermarkAttacker"
+},
+{
+"title": "Paraphrasing evades detectors of AI-generated text, but retrieval is an effective defense",
+"year": 2023,
+"url": "https://arxiv.org/abs/2303.13408",
+"code": "https://github.com/martiansideofthemoon/ai-detection-paraphrases"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-05",
+"last": "2026-05-07T11:59:59Z",
+"link": "https://neurips.cc/Conferences/2026"
+},
+{
+"title": "CVPR",
+"description": "IEEE/CVF Conference on Computer Vision and Pattern Recognition",
+"ccf": "A",
+"area": "cv",
+"domestic": false,
+"dblp": "cvpr",
+"confs": [
+{
+"year": 2025,
+"link": "https://cvpr.thecvf.com/Conferences/2025/CallForPapers",
+"date": "June 13-15, 2025",
+"place": "Nashville, Tennessee, USA (Hybrid)",
+"timezone": "UTC-8",
+"timeline": [
+{
+"abstract_deadline": "2024-11-08T07:59:59Z",
+"deadline": "2024-11-15T07:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://cvpr.thecvf.com/Conferences/2026",
+"date": "June 5-7, 2026",
+"place": "Denver, Colorado, United States (Hybrid)",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-11-08T11:59:59Z",
+"deadline": "2025-11-14T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://cvpr.thecvf.com/Conferences/2027",
+"date": "June 22-24, 2027",
+"place": "Seattle, WA, United States",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2026-11-11T11:59:59Z",
+"deadline": "2026-11-17T11:59:59Z",
+"rebuttal_deadline": "2027-02-02T11:59:59Z",
+"decision_deadline": "2027-02-26T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 8,
+"wm_examples": [
+{
+"title": "StegaStamp: Invisible Hyperlinks in Physical Photographs",
+"year": 2020,
+"url": "https://arxiv.org/abs/1904.05343",
+"code": "https://github.com/tancik/StegaStamp"
+},
+{
+"title": "EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection",
+"year": 2024,
+"url": "https://arxiv.org/abs/2312.08883",
+"code": "https://github.com/xuanyuzhang21/EditGuard"
+},
+{
+"title": "Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models",
+"year": 2024,
+"url": "https://arxiv.org/abs/2404.04956",
+"code": "https://github.com/bsmhmmlf/Gaussian-Shading"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-11",
+"last": "2026-11-17T11:59:59Z",
+"link": "https://cvpr.thecvf.com/Conferences/2027"
+},
+{
+"title": "ECCV",
+"description": "European Conference on Computer Vision",
+"ccf": "B",
+"area": "cv",
+"domestic": false,
+"dblp": "eccv",
+"confs": [
+{
+"year": 2022,
+"link": "https://eccv2022.ecva.net/",
+"date": "October 25-27, 2022",
+"place": "Tel-Aviv, Israel (Hybrid)",
+"timezone": "UTC-8",
+"timeline": [
+{
+"deadline": "2022-03-07T19:59:00Z"
+}
+]
+},
+{
+"year": 2024,
+"link": "https://eccv.ecva.net/Conferences/2024",
+"date": "October 1-4, 2024",
+"place": "MiCo Milano, Italy",
+"timezone": "UTC-8",
+"timeline": [
+{
+"abstract_deadline": "2024-02-29T21:00:00Z",
+"deadline": "2024-03-07T21:00:00Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://eccv.ecva.net/",
+"date": "September 10-12, 2026",
+"place": "Malmö, Sweden",
+"timezone": "UTC-8",
+"timeline": [
+{
+"abstract_deadline": "2026-02-26T22:00:00Z",
+"deadline": "2026-03-05T22:00:00Z"
+}
+]
+}
+],
+"wm_count": 4,
+"wm_examples": [
+{
+"title": "HiDDeN: Hiding Data With Deep Networks",
+"year": 2018,
+"url": "https://arxiv.org/abs/1807.09937",
+"code": "https://github.com/ando-khachatryan/HiDDeN"
+},
+{
+"title": "RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification",
+"year": 2024,
+"url": "https://arxiv.org/abs/2404.14055",
+"code": "https://github.com/showlab/RingID"
+},
+{
+"title": "A Watermark-Conditioned Diffusion Model for IP Protection",
+"year": 2024,
+"url": "https://arxiv.org/abs/2403.10893",
+"code": "https://github.com/rmin2000/WaDiff"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-03",
+"last": "2026-03-05T22:00:00Z",
+"link": "https://eccv.ecva.net/"
+},
+{
+"title": "NAACL",
+"description": "The Annual Conference of the North American Chapter of the Association for Computational Linguistics",
+"ccf": "B",
+"area": "nlp",
+"domestic": false,
+"dblp": "naacl",
+"confs": [
+{
+"year": 2024,
+"link": "https://2024.naacl.org/",
+"date": "June 17-19, 2024",
+"place": "Mexico City, Mexico (Hybrid)",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2023-12-16T11:59:59Z",
+"comment": "ARR Submission"
+},
+{
+"deadline": "2024-02-21T11:59:59Z",
+"comment": "Commitment deadline for papers reviewed by ARR"
+}
+]
+},
+{
+"year": 2025,
+"link": "https://2025.naacl.org/",
+"date": "April 30-May 2, 2025",
+"place": "Albuquerque, New Mexico, USA (Hybrid)",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2024-10-16T11:59:59Z",
+"comment": "ARR Submission"
+},
+{
+"deadline": "2024-12-17T11:59:59Z",
+"comment": "Commitment deadline for papers reviewed by ARR"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.naacl.org/",
+"date": "June 1-5, 2027",
+"place": "San Francisco, California, USA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2026-10-13T11:59:59Z",
+"rebuttal_deadline": "2026-12-01T11:59:59Z",
+"comment": "ARR Submission"
+},
+{
+"deadline": "2026-12-24T11:59:59Z",
+"decision_deadline": "2027-02-11T11:59:59Z",
+"comment": "NAACL commitment after ARR meta-reviews; reviewed papers only"
+}
+]
+}
+],
+"wm_count": 4,
+"wm_examples": [
+{
+"title": "Instructional Fingerprinting of Large Language Models",
+"year": 2024,
+"url": "https://arxiv.org/abs/2401.12255",
+"code": "https://github.com/cnut1648/Model-Fingerprint"
+},
+{
+"title": "SemStamp: A Semantic Watermark with Paraphrastic Robustness for Text Generation",
+"year": 2024,
+"url": "https://arxiv.org/abs/2310.03991",
+"code": "https://github.com/abehou/SemStamp"
+},
+{
+"title": "Advancing Beyond Identification: Multi-bit Watermark for Large Language Models",
+"year": 2024,
+"url": "https://arxiv.org/abs/2308.00221",
+"code": "https://github.com/bangawayoo/mb-lm-watermarking"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-12",
+"last": "2026-12-24T11:59:59Z",
+"link": "https://2027.naacl.org/"
+},
+{
+"title": "S&P",
+"description": "IEEE Symposium on Security and Privacy",
+"ccf": "A",
+"area": "sec",
+"domestic": false,
+"dblp": "sp",
+"confs": [
+{
+"year": 2025,
+"link": "https://www.ieee-security.org/TC/SP2025/",
+"date": "May 12-14, 2025",
+"place": "SAN FRANCISCO, CA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2024-06-07T11:59:59Z",
+"comment": "Cycle 1"
+},
+{
+"deadline": "2024-11-15T11:59:59Z",
+"comment": "Cycle 2"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.ieee-security.org/TC/SP2026/",
+"date": "May 18-20, 2026",
+"place": "SAN FRANCISCO, CA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-05-30T11:59:59Z",
+"deadline": "2025-06-06T11:59:59Z",
+"comment": "Cycle 1"
+},
+{
+"abstract_deadline": "2025-11-07T11:59:59Z",
+"deadline": "2025-11-14T11:59:59Z",
+"comment": "Cycle 2"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://sp2027.ieee-security.org/index.html",
+"date": "May 17-19, 2027",
+"place": "MONTREAL, CANADA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2026-06-05T11:59:59Z",
+"deadline": "2026-06-12T11:59:59Z",
+"rebuttal_deadline": "2026-08-28T11:59:59Z",
+"decision_deadline": "2026-09-12T11:59:59Z",
+"comment": "First Paper submission deadline"
+},
+{
+"abstract_deadline": "2026-11-11T11:59:59Z",
+"deadline": "2026-11-18T11:59:59Z",
+"rebuttal_deadline": "2027-02-17T11:59:59Z",
+"decision_deadline": "2027-03-06T11:59:59Z",
+"comment": "Second Paper submission deadline"
+}
+]
+}
+],
+"wm_count": 3,
+"wm_examples": [
+{
+"title": "UnMarker: A Universal Attack on Defensive Image Watermarking",
+"year": 2025,
+"url": "https://arxiv.org/abs/2405.08363",
+"code": "https://github.com/andrekassis/ai-watermark"
+},
+{
+"title": "SoK: How Robust is Image Classification Deep Neural Network Watermarking?",
+"year": 2022,
+"url": "https://arxiv.org/abs/2108.04974",
+"code": "https://github.com/dnn-security/Watermark-Robustness-Toolbox"
+},
+{
+"title": "Adversarial Watermarking Transformer: Towards Tracing Text Provenance with Data Hiding",
+"year": 2021,
+"url": "https://arxiv.org/abs/2009.03015",
+"code": "https://github.com/S-Abdelnabi/awt"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-11",
+"last": "2026-11-18T11:59:59Z",
+"link": "https://sp2027.ieee-security.org/index.html"
+},
+{
+"title": "ACM MM",
+"description": "ACM International Conference on Multimedia",
+"ccf": "A",
+"area": "mm",
+"domestic": false,
+"dblp": "mm",
+"confs": [
+{
+"year": 2025,
+"link": "https://acmmm2025.org/",
+"date": "October 29-31, 2025",
+"place": "Dublin, Ireland",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-04-05T11:59:59Z",
+"deadline": "2025-04-12T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://2026.acmmm.org/",
+"date": "November 11-14, 2026",
+"place": "Rio de Janeiro, Brazil",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2026-03-26T11:59:00Z",
+"deadline": "2026-04-02T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.acmmm.org/",
+"date": "November 8-12, 2027",
+"place": "Hong Kong SAR, China",
+"timezone": "AoE",
+"timeline": []
+}
+],
+"wm_count": 3,
+"wm_examples": [
+{
+"title": "MBRS: Enhancing Robustness of DNN-based Watermarking by Mini-Batch of Real and Simulated JPEG Compression",
+"year": 2021,
+"url": "https://arxiv.org/abs/2108.08211",
+"code": "https://github.com/jzyustc/MBRS"
+},
+{
+"title": "SepMark: Deep Separable Watermarking for Unified Source Tracing and Deepfake Detection",
+"year": 2023,
+"url": "https://arxiv.org/abs/2305.06321",
+"code": "https://github.com/sh1newu/SepMark"
+},
+{
+"title": "Towards Blind Watermarking: Combining Invertible and Non-invertible Mechanisms",
+"year": 2022,
+"url": "https://arxiv.org/abs/2212.12678",
+"code": "https://github.com/rmpku/CIN"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-04",
+"last": "2026-04-02T11:59:59Z",
+"link": "https://2027.acmmm.org/"
+},
+{
+"title": "ICASSP",
+"description": "IEEE International Conference on Acoustics, Speech, and Signal Processing",
+"ccf": "B",
+"area": "mm",
+"domestic": false,
+"dblp": "icassp",
+"confs": [
+{
+"year": 2026,
+"link": "https://2026.ieeeicassp.org/",
+"date": "May 5-8, 2026",
+"place": "Barcelona, Spain",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2025-09-18T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://2027.ieeeicassp.org/",
+"date": "May 16-21, 2027",
+"place": "Toronto, Canada",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2026-09-24T11:59:59Z",
+"decision_deadline": "2027-01-14T11:59:59Z"
+}
+]
+},
+{
+"year": 2028,
+"link": "https://2028.ieeeicassp.org/",
+"date": "May 28-June 2, 2028",
+"place": "Tokyo, Japan",
+"timezone": "UTC-12",
+"timeline": []
+}
+],
+"wm_count": 2,
+"wm_examples": [
+{
+"title": "Watermarking Images in Self-Supervised Latent Spaces",
+"year": 2022,
+"url": "https://arxiv.org/abs/2112.09581",
+"code": "https://github.com/facebookresearch/ssl_watermarking"
+},
+{
+"title": "ConcealGS: Concealing Invisible Copyright Information in 3D Gaussian Splatting",
+"year": 2025,
+"url": "https://arxiv.org/abs/2501.03605",
+"code": "https://github.com/zxk1212/ConcealGS"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-09",
+"last": "2026-09-24T11:59:59Z",
+"link": "https://2028.ieeeicassp.org/"
+},
+{
+"title": "AAAI",
+"description": "AAAI Conference on Artificial Intelligence",
+"ccf": "A",
+"area": "ml",
+"domestic": false,
+"dblp": "aaai",
+"confs": [
+{
+"year": 2025,
+"link": "https://aaai.org/conference/aaai/aaai-25/",
+"date": "February 27-March 2, 2025",
+"place": "PHILADELPHIA, PENNSYLVANIA, USA",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2024-08-08T11:59:59Z",
+"deadline": "2024-08-16T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://aaai.org/conference/aaai/aaai-26/",
+"date": "January 22-25, 2026",
+"place": "Singapore EXPO",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-07-26T11:59:59Z",
+"deadline": "2025-08-02T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://aaai.org/conference/aaai/aaai-27/",
+"date": "February 16-23, 2027",
+"place": "Montréal, Québec, Canada",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2026-07-22T11:59:59Z",
+"deadline": "2026-07-29T11:59:59Z",
+"rebuttal_deadline": "2026-11-01T11:59:59Z",
+"decision_deadline": "2026-12-01T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 1,
+"wm_examples": [
+{
+"title": "Rethinking Mesh Watermark: Towards Highly Robust and Adaptable Deep 3D Mesh Watermarking",
+"year": 2024,
+"url": "https://arxiv.org/abs/2307.11628",
+"code": "https://github.com/BigBang019/Deep3DMark"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-07",
+"last": "2026-07-29T11:59:59Z",
+"link": "https://aaai.org/conference/aaai/aaai-27/"
+},
+{
+"title": "WACV",
+"description": "IEEE/CVF Winter Conference on Applications of Computer Vision",
+"ccf": "N",
+"area": "cv",
+"domestic": false,
+"dblp": "wacv",
+"confs": [
+{
+"year": 2025,
+"link": "https://wacv2025.thecvf.com/",
+"date": "March 1-3, 2025",
+"place": "Tucson, Arizona, USA (Hybrid)",
+"timezone": "UTC-7",
+"timeline": [
+{
+"deadline": "2024-07-16T06:59:59Z",
+"comment": "first round"
+},
+{
+"deadline": "2024-09-10T06:59:59Z",
+"comment": "second round"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://wacv.thecvf.com/Conferences/2026",
+"date": "March 8-10, 2026",
+"place": "Tucson, Arizona, USA (Hybrid)",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2025-07-12T11:59:59Z",
+"deadline": "2025-07-19T11:59:59Z",
+"comment": "First round"
+},
+{
+"abstract_deadline": "2025-09-13T11:59:59Z",
+"deadline": "2025-09-20T11:59:59Z",
+"comment": "Second round"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://wacv.thecvf.com/",
+"date": "Jan 6 - 8, 2027",
+"place": "Disney Springs, Buena Vista, FL, USA",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2026-06-20T11:59:59Z",
+"deadline": "2026-06-27T11:59:59Z",
+"rebuttal_deadline": "2026-08-29T11:59:59Z",
+"decision_deadline": "2026-10-15T11:59:59Z",
+"comment": "First round"
+},
+{
+"abstract_deadline": "2026-08-22T11:59:59Z",
+"deadline": "2026-08-29T11:59:59Z",
+"decision_deadline": "2026-10-15T11:59:59Z",
+"comment": "Second round"
+}
+]
+}
+],
+"wm_count": 1,
+"wm_examples": [
+{
+"title": "InvisMark: Invisible and Robust Watermarking for AI-generated Image Provenance",
+"year": 2025,
+"url": "https://arxiv.org/abs/2411.07795",
+"code": "https://github.com/microsoft/InvisMark"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-08",
+"last": "2026-08-29T11:59:59Z",
+"link": "https://wacv.thecvf.com/"
+},
+{
+"title": "NDSS",
+"description": "Network and Distributed System Security (NDSS) Symposium",
+"ccf": "A",
+"area": "sec",
+"domestic": false,
+"dblp": "ndss",
+"confs": [
+{
+"year": 2025,
+"link": "https://www.ndss-symposium.org/ndss2025/",
+"date": "February 25-27, 2025",
+"place": "San Diego, California",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2024-04-18T11:59:59Z",
+"comment": "Summer"
+},
+{
+"deadline": "2024-07-11T11:59:59Z",
+"comment": "Fall"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.ndss-symposium.org/ndss2026/",
+"date": "February 24-26, 2026",
+"place": "San Diego, California",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2025-04-17T11:59:59Z",
+"deadline": "2025-04-24T11:59:59Z",
+"comment": "Summer"
+},
+{
+"abstract_deadline": "2025-07-31T11:59:59Z",
+"deadline": "2025-08-07T11:59:59Z",
+"comment": "Fall"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://www.ndss-symposium.org/ndss2027/",
+"date": "March 22 - March 26, 2027",
+"place": "Seoul, Republic of Korea",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2026-05-07T11:59:59Z",
+"rebuttal_deadline": "2026-07-18T11:59:59Z",
+"decision_deadline": "2026-09-17T11:59:59Z",
+"comment": "Summer; author rebuttal date tentative; decision is final major-revision notification"
+},
+{
+"deadline": "2026-08-20T11:59:59Z",
+"rebuttal_deadline": "2026-11-22T11:59:59Z",
+"decision_deadline": "2027-01-26T11:59:59Z",
+"comment": "Fall; decision is final major-revision notification"
+}
+]
+}
+],
+"wm_count": 1,
+"wm_examples": [
+{
+"title": "Detecting Voice Cloning Attacks via Timbre Watermarking",
+"year": 2024,
+"url": "https://arxiv.org/abs/2312.03410",
+"code": "https://github.com/TimbreWatermarking/TimbreWatermarking"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-08",
+"last": "2026-08-20T11:59:59Z",
+"link": "https://www.ndss-symposium.org/ndss2027/"
+},
+{
+"title": "SATML",
+"description": "IEEE Conference on Secure and Trustworthy Machine Learning",
+"ccf": "N",
+"area": "sec",
+"domestic": false,
+"dblp": "satml",
+"confs": [
+{
+"year": 2025,
+"link": "https://satml.org/2025/",
+"date": "April 9-11, 2025",
+"place": "Copenhagen, Denmark",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2024-09-28T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.satml.org",
+"date": "March 23-25, 2026",
+"place": "Munich, Germany",
+"timezone": "UTC-12",
+"timeline": [
+{
+"deadline": "2025-09-25T11:59:59Z"
+}
+]
+},
+{
+"year": 2027,
+"link": "https://satml.org/",
+"date": "May 4-6, 2027",
+"place": "Reykjavik, Iceland",
+"timezone": "UTC-12",
+"timeline": [
+{
+"abstract_deadline": "2026-09-23T11:59:59Z",
+"deadline": "2026-09-30T11:59:59Z",
+"rebuttal_deadline": "2026-12-10T11:59:59Z",
+"decision_deadline": "2026-12-17T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 1,
+"wm_examples": [
+{
+"title": "MarkMyWords: Analyzing and Evaluating Language Model Watermarks",
+"year": 2025,
+"url": "https://arxiv.org/abs/2312.00273",
+"code": "https://github.com/wagner-group/MarkMyWords"
+}
+],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-09",
+"last": "2026-09-30T11:59:59Z",
+"link": "https://satml.org/"
+},
+{
+"title": "WIFS",
+"description": "IEEE International Workshop on Information Forensics and Security",
+"ccf": "N",
+"area": "sec",
+"domestic": false,
+"link": "https://signalprocessingsociety.org/",
+"typical": {
+"en": "Deadline usually in July; workshop in December",
+"zh": "往年约 7 月截稿，12 月开会"
+},
+"confs": [],
+"wm_count": 1,
+"wm_examples": [
+{
+"title": "Three Bricks to Consolidate Watermarks for Large Language Models",
+"year": 2023,
+"url": "https://arxiv.org/abs/2308.00113",
+"code": "https://github.com/facebookresearch/three_bricks"
+}
+],
+"source": "local",
+"next": null,
+"estimate": null
+},
+{
+"title": "IH&MMSec",
+"description": "ACM Workshop on Information Hiding and Multimedia Security",
+"ccf": "C",
+"area": "sec",
+"domestic": false,
+"dblp": "ih",
+"confs": [
+{
+"year": 2024,
+"link": "https://www.ihmmsec.org/",
+"date": "June 24-26, 2024",
+"place": "Baiona, Spain",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2024-03-01T11:59:59Z",
+"comment": "Paper Submission Deadline"
+}
+]
+},
+{
+"year": 2025,
+"link": "https://www.ihmmsec.org/cms/home/index.html",
+"date": "June 18-20, 2025",
+"place": "San Jose, CA, USA",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2025-03-01T11:59:59Z",
+"comment": "Submission Deadline"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.ihmmsec.org/cms/home/home2026.html",
+"date": "June 17-19, 2026",
+"place": "Florence, Italy",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2026-03-03T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-03",
+"last": "2026-03-03T11:59:59Z",
+"link": "https://www.ihmmsec.org/cms/home/home2026.html"
+},
+{
+"title": "NLPCC",
+"description": "CCF International Conference on Natural Language Processing and Chinese Computing",
+"ccf": "C",
+"area": "nlp",
+"domestic": true,
+"dblp": "nlpcc",
+"confs": [
+{
+"year": 2024,
+"link": "http://tcci.ccf.org.cn/conference/2024/index.php",
+"date": "November 2-3, 2024",
+"place": "Hangzhou, China",
+"timezone": "UTC+8",
+"timeline": [
+{
+"deadline": "2024-06-11T15:59:59Z"
+}
+]
+},
+{
+"year": 2025,
+"link": "http://tcci.ccf.org.cn/conference/2025/index.php",
+"date": "August 8-9, 2025",
+"place": "Urumqi, China",
+"timezone": "UTC+8",
+"timeline": [
+{
+"deadline": "2025-04-20T15:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "http://tcci.ccf.org.cn/conference/2026/",
+"date": "November 4-5, 2026",
+"place": "Macau, China",
+"timezone": "UTC+8",
+"timeline": [
+{
+"deadline": "2026-06-20T15:59:59Z",
+"rebuttal_deadline": "2026-07-15T15:59:59Z",
+"decision_deadline": "2026-08-04T15:59:59Z",
+"comment": "Notification expected to be unchanged"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-06",
+"last": "2026-06-20T15:59:59Z",
+"link": "http://tcci.ccf.org.cn/conference/2026/"
+},
+{
+"title": "CICAI",
+"description": "CAAI International Conference on Artificial Intelligence",
+"ccf": "N",
+"area": "ml",
+"domestic": true,
+"dblp": "cicai",
+"confs": [
+{
+"year": 2022,
+"link": "https://cicai2022.caai.cn/",
+"date": "TBD",
+"place": "Beijing, China and Online",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2022-06-22T11:59:59Z"
+}
+]
+},
+{
+"year": 2023,
+"link": "https://cicai.caai.cn/",
+"date": "July 22-23, 2023",
+"place": "Fuzhou, China",
+"timezone": "UTC+8",
+"timeline": [
+{
+"deadline": "2023-06-30T15:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://cicai.caai.cn/index.html",
+"date": "October 17-19, 2026",
+"place": "Haining, Zhejiang, China",
+"timezone": "UTC+8",
+"timeline": [
+{
+"deadline": "2026-06-08T15:59:59Z"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-06",
+"last": "2026-06-08T15:59:59Z",
+"link": "https://cicai.caai.cn/index.html"
+},
+{
+"title": "NCMMSC",
+"description": "National Conference on Man-Machine Speech Communication",
+"ccf": "C",
+"area": "mm",
+"domestic": true,
+"dblp": "ncmmsc",
+"confs": [
+{
+"year": 2024,
+"link": "https://www.ncmmsc.org.cn/2024/",
+"date": "August 17-18, 2024",
+"place": "Urumqi, China",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2024-04-30T11:59:59Z",
+"deadline": "2024-05-07T11:59:59Z",
+"comment": "Round 1"
+},
+{
+"abstract_deadline": "2024-06-15T11:59:59Z",
+"deadline": "2024-06-23T20:00:00Z",
+"comment": "Round 2"
+}
+]
+},
+{
+"year": 2025,
+"link": "https://www.ncmmsc.org.cn/2025/",
+"date": "October 18-19, 2025",
+"place": "Zhenjiang, China",
+"timezone": "AoE",
+"timeline": [
+{
+"deadline": "2025-07-16T11:59:59Z"
+}
+]
+},
+{
+"year": 2026,
+"link": "https://www.ncmmsc.org.cn/",
+"date": "Nov 5-8, 2026",
+"place": "Hengqin, China",
+"timezone": "AoE",
+"timeline": [
+{
+"abstract_deadline": "2026-07-06T11:59:59Z",
+"deadline": "2026-07-13T11:59:59Z",
+"decision_deadline": "2026-09-05T11:59:59Z"
+}
+]
+}
+],
+"wm_count": 0,
+"wm_examples": [],
+"source": "ccf-deadlines",
+"next": null,
+"estimate": "2027-07",
+"last": "2026-07-13T11:59:59Z",
+"link": "https://www.ncmmsc.org.cn/"
+},
+{
+"title": "ChinaMM",
+"description": "中国多媒体大会 (China Multimedia Conference)",
+"ccf": "N",
+"area": "mm",
+"domestic": true,
+"link": "https://www.ccf.org.cn/",
+"typical": {
+"en": "Deadline usually in April; conference in Jul–Aug",
+"zh": "往年约 4 月截稿，7–8 月开会"
+},
+"confs": [],
+"wm_count": 0,
+"wm_examples": [],
+"source": "local",
+"next": null,
+"estimate": null
+},
+{
+"title": "CIHW",
+"description": "全国信息隐藏暨多媒体信息安全学术大会 (China Information Hiding Workshop)",
+"ccf": "N",
+"area": "sec",
+"domestic": true,
+"link": "https://www.cie.org.cn/",
+"typical": {
+"en": "Biennial; follow the Chinese Institute of Electronics",
+"zh": "通常两年一届，关注中国电子学会通知"
+},
+"confs": [],
+"wm_count": 0,
+"wm_examples": [],
+"source": "local",
+"next": null,
+"estimate": null
+},
+{
+"title": "CCL",
+"description": "中国计算语言学大会 (China National Conference on Computational Linguistics)",
+"ccf": "N",
+"area": "nlp",
+"domestic": true,
+"link": "http://www.cipsc.org.cn/",
+"typical": {
+"en": "Deadline usually in May–June; conference in Jul–Oct",
+"zh": "往年约 5–6 月截稿，7–10 月开会"
+},
+"confs": [],
+"wm_count": 0,
+"wm_examples": [],
+"source": "local",
+"next": null,
+"estimate": null
+}
+]
+}

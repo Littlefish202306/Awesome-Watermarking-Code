@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/🌐_Website-search_·_filter_·_demos-6366f1?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/)
 [![Watermark Lab](https://img.shields.io/badge/🧪_Live_Lab-try_in_browser-22d3ee?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/#lab)
+[![Deadlines](https://img.shields.io/badge/⏰_Deadlines-live_countdown-f59e0b?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar)
 [![Videos](https://img.shields.io/badge/🎬_Videos-26-e879f9?style=for-the-badge)](#-videos-talks-explainers--shorts)
 
 ![papers](https://img.shields.io/badge/curated_papers-116-22d3ee)
@@ -18,7 +19,7 @@
 
 **English** | [简体中文](README_zh.md)
 
-**116** curated papers with code (**114** repositories) · **157** auto-tracked recent papers · last updated 2026-12-29
+**116** curated papers with code (**114** repositories) · **157** auto-tracked recent papers · last updated 2026-12-30
 
 </div>
 
@@ -68,6 +69,123 @@ Curated **talks, explainers and short videos** (YouTube & bilibili) to onboard s
 | DNN model watermark removal | [Watermark-Robustness-Toolbox](https://github.com/dnn-security/Watermark-Robustness-Toolbox) |
 
 See [docs/REPRODUCTION.md](docs/REPRODUCTION.md) for environment tips and common pitfalls.
+
+## ⏰ Upcoming deadlines
+
+> Conferences where watermarking papers get published (selected from the venues of the curated papers, plus key Chinese venues).
+> Synced weekly from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · last sync 2026-12-29 · days counted at build time.
+> **Live countdown, CCF filters and calendar export on the [website](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar).** Always double-check the official CFP.
+
+| Conference | CCF | Area | Deadline (AoE) | Beijing time | Days left | Conference date | WM papers here |
+|---|:-:|:-:|:-:|:-:|:-:|---|:-:|
+| [**ACL 2027**](https://2027.aclweb.org/) | A | NLP | 2027-01-04 23:59 (paper) | 2027-01-05 19:59 | **6** | August 20-22, 2027 · Kyoto, Japan | 9 |
+| [**IJCAI 2027**](https://2027.ijcai.org/) | B | ML / AI | 2027-01-04 23:59 (abstract) | 2027-01-05 19:59 | **6** | August 7-13, 2027 · Kyoto, Japan | – |
+| [**ICME 2027**](https://2027.ieeeicme.org/) | B | Multimedia & Signal | 2027-01-10 23:59 (paper) | 2027-01-11 19:59 | **12** | July 13-17, 2027 · Xiamen, China | – |
+| [**CCS 2027**](https://www.sigsac.org/ccs/CCS2027/) | A | Security | 2027-01-11 23:59 (abstract) | 2027-01-12 19:59 | **13** | October 11-15, 2027 · Atlanta, USA | – |
+| [**ICML 2027**](https://icml.cc/Conferences/2027) | A | ML / AI | 2027-01-14 23:59 (abstract) | 2027-01-15 19:59 | **16** | August 2-4, 2027 · Riocentro, Rio de Janeiro, Brazil | 9 |
+| [**USENIX Security 2027**](https://www.usenix.org/conference/usenixsecurity27) | A | Security | 2027-01-19 23:59 (abstract) | 2027-01-20 19:59 | **21** | August 11-13, 2027 · Denver, CO, USA | 3 |
+| [**ICMR 2027**](https://www.icmr2027.org/) | B | Multimedia & Signal | 2027-01-31 23:59 (paper) | 2027-02-01 19:59 | **33** | June 7-10, 2027 · Singapore | 1 |
+| [**InterSpeech 2027**](https://interspeech2027.org/) | B | Multimedia & Signal | 2027-02-09 23:59 (paper) | 2027-02-10 19:59 | **42** | August 29 - September 2, 2027 · São Paulo, Brazil | 1 |
+| [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027) | A | Computer Vision | 2027-03-04 23:59 (abstract) | 2027-03-05 19:59 | **65** | October 5-7, 2027 · Hong Kong, China | 5 |
+| [**ICIP 2027**](https://2027.ieeeicip.org/) | C | Multimedia & Signal | 2027-03-31 23:59 (paper) | 2027-04-01 19:59 | **92** | November 29-December 3, 2027 · Singapore | – |
+| [**EMNLP 2027**](https://2027.emnlp.org/) | B | NLP | 2027-04-05 23:59 (paper) | 2027-04-06 19:59 | **97** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 4 |
+| [**PRCV 2027**](https://www.prcv.cn/) 🇨🇳 | C | Computer Vision | 2027-06-10 03:59 (paper) | 2027-06-10 23:59 | **162** | October 15-17, 2027 · Dunhuang, China | – |
+
+## 🧭 Reading roadmaps
+
+> New to a sub-field? Read these in order — each step links paper + code with a one-line "why read it". Interactive version on the [website](https://littlefish202306.github.io/Awesome-Watermarking-Code/#roadmap).
+
+<details><summary><b>LLM text watermarking</b> — 9 papers</summary>
+
+> Prerequisites: Hypothesis testing & z-scores · Autoregressive decoding / sampling · Hashing & PRNGs
+
+1. `Foundation` **[A Watermark for Large Language Models](https://arxiv.org/abs/2301.10226)** · ICML 2023 · [code](https://github.com/jwkirchenbauer/lm-watermarking) — The starting point: green/red lists, logit bias and a z-test — the baseline for nearly everything after.
+2. `Core` **[Robust Distortion-free Watermarks for Language Models](https://arxiv.org/abs/2307.15593)** · TMLR 2024 · [code](https://github.com/jthickstun/watermark) — The distortion-free route: key-driven sampling (EXP / ITS) that leaves the output distribution unchanged.
+3. `Core` **[Provable Robust Watermarking for AI-Generated Text](https://arxiv.org/abs/2306.17439)** · ICLR 2024 · [code](https://github.com/XuandongZhao/Unigram-Watermark) — A fixed green list gives provable edit robustness — learn the robustness/security trade-off.
+4. `Core` **[Who Wrote this Code? Watermarking for Code Generation](https://arxiv.org/abs/2305.15060)** · ACL 2024 · [code](https://github.com/hongcheki/sweet-watermark) — What about low-entropy text such as code? Watermark only high-entropy positions.
+5. `Advanced` **[A Semantic Invariant Robust Watermark for Large Language Models](https://arxiv.org/abs/2310.06356)** · ICLR 2024 · [code](https://github.com/THU-BPM/Robust_Watermark) — Semantic-level watermarking that survives paraphrasing.
+6. `Advanced` **[Advancing Beyond Identification: Multi-bit Watermark for Large Language Models](https://arxiv.org/abs/2308.00221)** · NAACL 2024 · [code](https://github.com/bangawayoo/mb-lm-watermarking) — From "is it AI?" to "who generated it?": multi-bit watermarks.
+7. `Advanced` **[Scalable watermarking for identifying large language model outputs](https://www.nature.com/articles/s41586-024-08025-4)** · Nature 2024 · [code](https://github.com/google-deepmind/synthid-text) — Production scale: SynthID-Text deployed in Gemini with tournament sampling.
+8. `Attack` **[Watermark Stealing in Large Language Models](https://arxiv.org/abs/2402.19361)** · ICML 2024 · [code](https://github.com/eth-sri/watermark-stealing) — The attacker view: steal the rules, then spoof or scrub.
+9. `Toolkit` **[MarkLLM: An Open-Source Toolkit for LLM Watermarking](https://arxiv.org/abs/2405.10051)** · EMNLP Demo 2024 · [code](https://github.com/THU-BPM/MarkLLM) — Hands-on: run all of the above with MarkLLM and its evaluation pipelines.
+
+</details>
+
+<details><summary><b>Image watermarking</b> — 8 papers</summary>
+
+> Prerequisites: CNN encoder–decoder · Differentiable augmentation · PSNR / SSIM
+
+1. `Foundation` **[HiDDeN: Hiding Data With Deep Networks](https://arxiv.org/abs/1807.09937)** · ECCV 2018 · [code](https://github.com/ando-khachatryan/HiDDeN) — The deep-watermarking recipe: encoder + noise layers + decoder, trained end to end.
+2. `Core` **[StegaStamp: Invisible Hyperlinks in Physical Photographs](https://arxiv.org/abs/1904.05343)** · CVPR 2020 · [code](https://github.com/tancik/StegaStamp) — Into the physical world: print-and-photograph robust hiding.
+3. `Core` **[MBRS: Enhancing Robustness of DNN-based Watermarking by Mini-Batch of Real and Simulated JPEG Compression](https://arxiv.org/abs/2108.08211)** · ACM MM 2021 · [code](https://github.com/jzyustc/MBRS) — A key trick for JPEG robustness: mixing real and simulated compression.
+4. `Core` **[Watermarking Images in Self-Supervised Latent Spaces](https://arxiv.org/abs/2112.09581)** · ICASSP 2022 · [code](https://github.com/facebookresearch/ssl_watermarking) — No encoder training: optimise the mark in a self-supervised feature space.
+5. `Advanced` **[EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection](https://arxiv.org/abs/2312.08883)** · CVPR 2024 · [code](https://github.com/xuanyuzhang21/EditGuard) — Proactive forensics: copyright tracing plus tamper localisation.
+6. `Advanced` **[Watermark Anything with Localized Messages](https://arxiv.org/abs/2411.07231)** · ICLR 2025 · [code](https://github.com/facebookresearch/watermark-anything) — Localised, multiple watermarks — one of the current state-of-the-art methods.
+7. `Attack` **[Invisible Image Watermarks Are Provably Removable Using Generative AI](https://arxiv.org/abs/2306.01953)** · NeurIPS 2024 · [code](https://github.com/XuandongZhao/WatermarkAttacker) — Regeneration attacks: wash pixel-level marks away with a generative model.
+8. `Benchmark` **[WAVES: Benchmarking the Robustness of Image Watermarks](https://arxiv.org/abs/2401.08573)** · ICML 2024 · [code](https://github.com/umd-huang-lab/WAVES) — Benchmark robustness systematically with WAVES before you write the paper.
+
+</details>
+
+<details><summary><b>Diffusion / generative model watermarking</b> — 8 papers</summary>
+
+> Prerequisites: Latent diffusion & VAE · DDIM sampling and inversion · Fourier transform
+
+1. `Foundation` **[Artificial Fingerprinting for Generative Models: Rooting Deepfake Attribution in Training Data](https://arxiv.org/abs/2007.08457)** · ICCV 2021 · [code](https://github.com/ningyu1991/ArtificialGANFingerprints) — Plant fingerprints in the training data so the generator is born watermarked.
+2. `Core` **[The Stable Signature: Rooting Watermarks in Latent Diffusion Models](https://arxiv.org/abs/2303.15435)** · ICCV 2023 · [code](https://github.com/facebookresearch/stable_signature) — Fine-tune the VAE decoder so every output carries the mark.
+3. `Core` **[Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust](https://arxiv.org/abs/2305.20030)** · NeurIPS 2023 · [code](https://github.com/YuxinWenRick/tree-ring-watermark) — Training-free: a ring pattern in the Fourier space of the initial noise, detected by DDIM inversion.
+4. `Core` **[Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models](https://arxiv.org/abs/2404.04956)** · CVPR 2024 · [code](https://github.com/bsmhmmlf/Gaussian-Shading) — Performance-lossless: initial-noise watermarking that keeps the Gaussian distribution intact.
+5. `Advanced` **[An Undetectable Watermark for Generative Image Models](https://arxiv.org/abs/2410.07369)** · ICLR 2025 · [code](https://github.com/XuandongZhao/PRC-Watermark) — A cryptographic angle: undetectable pseudorandom-code watermarks.
+6. `Advanced` **[AquaLoRA: Toward White-box Protection for Customized Stable Diffusion Models via Watermark LoRA](https://arxiv.org/abs/2405.11135)** · ICML 2024 · [code](https://github.com/Georgefwt/AquaLoRA) — White-box setting: protecting customised LoRA models.
+7. `Attack` **[Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models](https://arxiv.org/abs/2412.03283)** · CVPR 2025 · [code](https://github.com/and-mill/semantic-forgery) — Even semantic watermarks can be forged in a black-box way.
+8. `Toolkit` **[MarkDiffusion: An Open-Source Toolkit for Generative Watermarking of Latent Diffusion Models](https://arxiv.org/abs/2509.10569)** · arXiv 2025 · [code](https://github.com/THU-BPM/MarkDiffusion) — Hands-on: unified implementations and evaluation in MarkDiffusion.
+
+</details>
+
+<details><summary><b>Audio & video watermarking</b> — 7 papers</summary>
+
+> Prerequisites: STFT & spectrograms · Psychoacoustics basics · Video codecs
+
+1. `Foundation` **[WavMark: Watermarking for Audio Generation](https://arxiv.org/abs/2308.12770)** · arXiv 2023 · [code](https://github.com/wavmark/wavmark) — Invertible-network audio watermarking, pip-installable.
+2. `Core` **[Proactive Detection of Voice Cloning with Localized Watermarking](https://arxiv.org/abs/2401.17264)** · ICML 2024 · [code](https://github.com/facebookresearch/audioseal) — AudioSeal: sample-level localised detection against voice cloning.
+3. `Core` **[Detecting Voice Cloning Attacks via Timbre Watermarking](https://arxiv.org/abs/2312.03410)** · NDSS 2024 · [code](https://github.com/TimbreWatermarking/TimbreWatermarking) — Timbre watermarking: make cloned voices inherit the mark.
+4. `Benchmark` **[AudioMarkBench: Benchmarking Robustness of Audio Watermarking](https://arxiv.org/abs/2406.06979)** · NeurIPS D&B 2024 · [code](https://github.com/mileskuo42/AudioMarkBench) — AudioMarkBench: a unified robustness benchmark for audio watermarks.
+5. `Foundation` **[Robust Invisible Video Watermarking with Attention](https://arxiv.org/abs/1909.01285)** · arXiv 2019 · [code](https://github.com/DAI-Lab/RivaGAN) — A classic deep video watermark with attention.
+6. `Core` **[Video Seal: Open and Efficient Video Watermarking](https://arxiv.org/abs/2412.09492)** · arXiv 2024 · [code](https://github.com/facebookresearch/videoseal) — Video Seal: open training code for video watermarking, with baselines.
+7. `Advanced` **[VideoShield: Regulating Diffusion-based Video Generation Models via Watermarking](https://arxiv.org/abs/2501.14195)** · ICLR 2025 · [code](https://github.com/hurunyi/VideoShield) — Training-free watermarking and tamper localisation for video diffusion models.
+
+</details>
+
+<details><summary><b>3D watermarking (NeRF / 3DGS / mesh)</b> — 8 papers</summary>
+
+> Prerequisites: NeRF volume rendering · 3D Gaussian Splatting · Mesh & point-cloud basics
+
+1. `Foundation` **[StegaNeRF: Embedding Invisible Information within Neural Radiance Fields](https://arxiv.org/abs/2212.01602)** · ICCV 2023 · [code](https://github.com/chenxinli001/StegaNeRF) — Early work hiding information in NeRF renderings.
+2. `Core` **[CopyRNeRF: Protecting the CopyRight of Neural Radiance Fields](https://arxiv.org/abs/2307.11526)** · ICCV 2023 · [code](https://github.com/luo-ziyuan/CopyRNeRF-code) — Embed copyright in NeRF colour representations, extractable from any view.
+3. `Core` **[GaussianMarker: Uncertainty-Aware Copyright Protection of 3D Gaussian Splatting](https://arxiv.org/abs/2410.23718)** · NeurIPS 2024 · [code](https://github.com/kevinhuangxf/GaussianMarker) — Copyright for 3DGS: uncertainty-aware selection of Gaussians.
+4. `Core` **[3D-GSW: 3D Gaussian Splatting for Robust Watermarking](https://arxiv.org/abs/2409.13222)** · CVPR 2025 · [code](https://github.com/kuai-lab/cvpr25_3D-GSW) — Frequency-guided robust watermarking for 3DGS.
+5. `Advanced` **[GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting](https://arxiv.org/abs/2411.19895)** · CVPR 2025 · [code](https://github.com/NarcissusEx/GuardSplat) — Efficient, robust 3DGS watermarking — a good baseline.
+6. `Advanced` **[GS-Hider: Hiding Messages into 3D Gaussian Splatting](https://arxiv.org/abs/2405.15118)** · NeurIPS 2024 · [code](https://github.com/xuanyuzhang21/GS-Hider) — Hide whole scenes or images inside 3DGS (steganography).
+7. `Advanced` **[Rethinking Mesh Watermark: Towards Highly Robust and Adaptable Deep 3D Mesh Watermarking](https://arxiv.org/abs/2307.11628)** · AAAI 2024 · [code](https://github.com/BigBang019/Deep3DMark) — Deep mesh watermarking that is robust and adaptable.
+8. `Attack` **[Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?](https://arxiv.org/abs/2511.22262)** · arXiv 2025 · [code](https://github.com/insightlab-CG-3DV/GSPure) — Are current 3DGS watermarks safe? A removal attack.
+
+</details>
+
+<details><summary><b>Model & dataset watermarking</b> — 9 papers</summary>
+
+> Prerequisites: Backdoor attacks · Model extraction / stealing · Membership inference
+
+1. `Foundation` **[Embedding Watermarks into Deep Neural Networks](https://arxiv.org/abs/1701.04082)** · ICMR 2017 · [code](https://github.com/yu4u/dnn-watermark) — The first white-box model watermark: write bits into weights via a regulariser.
+2. `Foundation` **[Turning Your Weakness Into a Strength: Watermarking Deep Neural Networks by Backdooring](https://arxiv.org/abs/1802.04633)** · USENIX Security 2018 · [code](https://github.com/adiyoss/WatermarkNN) — Black-box model watermarking: use a backdoor trigger set as the mark.
+3. `Core` **[Rethinking Deep Neural Network Ownership Verification: Embedding Passports to Defeat Ambiguity Attacks](https://arxiv.org/abs/1909.07830)** · NeurIPS 2019 · [code](https://github.com/kamwoh/DeepIPR) — Passports that defeat ambiguity (ownership-forgery) attacks.
+4. `Core` **[Entangled Watermarks as a Defense against Model Extraction](https://arxiv.org/abs/2002.12200)** · USENIX Security 2021 · [code](https://github.com/cleverhans-lab/entangled-watermark) — Entangled watermarks that survive model extraction.
+5. `Benchmark` **[SoK: How Robust is Image Classification Deep Neural Network Watermarking?](https://arxiv.org/abs/2108.04974)** · IEEE S&P 2022 · [code](https://github.com/dnn-security/Watermark-Robustness-Toolbox) — A systematic study of removal attacks, with an open toolbox.
+6. `Core` **[Radioactive data: tracing through training](https://arxiv.org/abs/2002.00937)** · ICML 2020 · [code](https://github.com/facebookresearch/radioactive_data) — Radioactive data: prove a model was trained on your dataset.
+7. `Advanced` **[Untargeted Backdoor Watermark: Towards Harmless and Stealthy Dataset Copyright Protection](https://arxiv.org/abs/2210.00875)** · NeurIPS 2022 · [code](https://github.com/THUYimingLi/Untargeted_Backdoor_Watermark) — Harmless and stealthy dataset copyright protection.
+8. `Advanced` **[Are You Copying My Model? Protecting the Copyright of Large Language Models for EaaS via Backdoor Watermark](https://arxiv.org/abs/2305.10036)** · ACL 2023 · [code](https://github.com/yjw1029/EmbMarker) — LLM era: protect embedding-as-a-service from being copied.
+9. `Advanced` **[Instructional Fingerprinting of Large Language Models](https://arxiv.org/abs/2401.12255)** · NAACL 2024 · [code](https://github.com/cnut1648/Model-Fingerprint) — LLM fingerprints planted via instruction tuning.
+
+</details>
+
 
 ## 📈 The field at a glance
 

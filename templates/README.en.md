@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/🌐_Website-search_·_filter_·_demos-6366f1?style=for-the-badge)]({{SITE}})
 [![Watermark Lab](https://img.shields.io/badge/🧪_Live_Lab-try_in_browser-22d3ee?style=for-the-badge)]({{SITE}}#lab)
+[![Deadlines](https://img.shields.io/badge/⏰_Deadlines-live_countdown-f59e0b?style=for-the-badge)]({{SITE}}#radar)
 [![Videos](https://img.shields.io/badge/🎬_Videos-{{N_VIDEOS}}-e879f9?style=for-the-badge)](#-videos-talks-explainers--shorts)
 
 ![papers](https://img.shields.io/badge/curated_papers-{{N_PAPERS}}-22d3ee)
@@ -68,6 +69,20 @@ Curated **talks, explainers and short videos** (YouTube & bilibili) to onboard s
 | DNN model watermark removal | [Watermark-Robustness-Toolbox](https://github.com/dnn-security/Watermark-Robustness-Toolbox) |
 
 See [docs/REPRODUCTION.md](docs/REPRODUCTION.md) for environment tips and common pitfalls.
+
+## ⏰ Upcoming deadlines
+
+> Conferences where watermarking papers get published (selected from the venues of the curated papers, plus key Chinese venues).
+> Synced weekly from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · last sync {{CONF_SYNCED}} · days counted at build time.
+> **Live countdown, CCF filters and calendar export on the [website]({{SITE}}#radar).** Always double-check the official CFP.
+
+{{DEADLINES}}
+
+## 🧭 Reading roadmaps
+
+> New to a sub-field? Read these in order — each step links paper + code with a one-line "why read it". Interactive version on the [website]({{SITE}}#roadmap).
+
+{{ROADMAP}}
 
 ## 📈 The field at a glance
 

@@ -6,6 +6,7 @@
 
 [![Website](https://img.shields.io/badge/🌐_网站-检索_·_筛选_·_演示-6366f1?style=for-the-badge)]({{SITE}})
 [![Watermark Lab](https://img.shields.io/badge/🧪_在线实验室-浏览器即玩-22d3ee?style=for-the-badge)]({{SITE}}#lab)
+[![Deadlines](https://img.shields.io/badge/⏰_会议倒计时-实时更新-f59e0b?style=for-the-badge)]({{SITE}}#radar)
 [![Videos](https://img.shields.io/badge/🎬_视频-{{N_VIDEOS}}-e879f9?style=for-the-badge)](#-视频讲座科普与短视频)
 
 ![papers](https://img.shields.io/badge/精选论文-{{N_PAPERS}}-22d3ee)
@@ -68,6 +69,20 @@ GitHub Action 每周扫描 **arXiv + Hugging Face Papers**，自动把带代码�
 | 模型水印去除攻击 | [Watermark-Robustness-Toolbox](https://github.com/dnn-security/Watermark-Robustness-Toolbox) |
 
 环境配置与常见坑见 [docs/REPRODUCTION.md](docs/REPRODUCTION.md)。
+
+## ⏰ 近期截稿会议
+
+> 水印论文常投的会议（依据本站收录论文的会议整理，并补充国内重要会议）。
+> 每周自动同步自 [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · 最近同步 {{CONF_SYNCED}} · 剩余天数按构建时计算。
+> **实时倒计时、CCF 筛选与日历导出见 [网站]({{SITE}}#radar)。** 投稿前请以官方征稿页为准。
+
+{{DEADLINES}}
+
+## 🧭 入门路线图
+
+> 刚进入某个方向？按顺序读下面的论文 —— 每一步都附论文与代码链接和一句「为什么读」。交互版见 [网站]({{SITE}}#roadmap)。
+
+{{ROADMAP}}
 
 ## 📈 领域一览
 

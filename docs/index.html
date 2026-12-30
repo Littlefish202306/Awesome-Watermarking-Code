@@ -35,6 +35,10 @@
   <symbol id="i-weights" viewBox="0 0 24 24"><path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5M4 16.5L12 21l8-4.5"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
   <symbol id="i-lab" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6.5L4.6 18.3A1.8 1.8 0 0 0 6.1 21h11.8a1.8 1.8 0 0 0 1.5-2.7L14 9.5V3"/><path d="M7.5 15h9"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4.5L3.5 6.5v13l5.5-2 6 2 5.5-2v-13l-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
   <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></symbol>
 </svg>
 
@@ -43,6 +47,8 @@
     <a class="brand" href="#top"><img src="assets/logo.svg" alt="" width="30" height="30"><span><b>WM</b>Code</span></a>
     <div class="nav-links">
       <a href="#start" data-i18n="navStart">Start</a>
+      <a href="#radar" data-i18n="navRadar">Deadlines</a>
+      <a href="#roadmap" data-i18n="navRoadmap">Roadmap</a>
       <a href="#landscape" data-i18n="navLandscape">Landscape</a>
       <a href="#lab" data-i18n="navLab">Live Lab</a>
       <a href="#papers" data-i18n="navPapers">Papers</a>
@@ -53,6 +59,7 @@
       <a id="gh" class="btn sm" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg><span>Star</span></a>
     </div>
   </div>
+  <a class="ticker" href="#radar" aria-label="upcoming deadlines"><span class="ticker-lbl"><svg class="i"><use href="#i-clock"/></svg><span data-i18n="tickerLbl">Next deadlines</span></span><span class="ticker-win"><span class="ticker-in" id="ticker-in"></span></span></a>
 </nav>
 
 <header class="hero" id="top">
@@ -84,10 +91,45 @@
     </div>
   </section>
 
+  <section class="section" id="radar" data-wm="DEADLINE">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>02</i><span data-i18n="radarE">Deadline radar</span></span>
+        <h2 data-i18n="radarT">Where & when to submit</h2>
+        <p data-i18n="radarD">Conferences that publish watermarking work — picked from the venues of the curated papers, plus key Chinese venues. Live countdown in AoE and Beijing time.</p>
+      </div>
+      <div class="grid feature" id="radar-feature"></div>
+      <div class="toolbar radar-bar">
+        <div class="seg" id="r-status">
+          <button data-s="open" class="active" data-i18n="rOpen">Open now</button>
+          <button data-s="all" data-i18n="rAll">All</button>
+          <button data-s="cn" data-i18n="rCN">China</button>
+        </div>
+        <div class="filters" id="r-filters"></div>
+        <label class="chk"><input type="checkbox" id="r-wm"> <span data-i18n="rWm">Only venues with watermark papers here</span></label>
+      </div>
+      <div class="grid confs" id="confs"></div>
+      <p class="small" id="r-note"></p>
+    </div>
+  </section>
+
+  <section class="section" id="roadmap" data-wm="ROADMAP">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>03</i><span data-i18n="rmE">Reading roadmap</span></span>
+        <h2 data-i18n="rmT">New to a sub-field? Start here</h2>
+        <p data-i18n="rmD">A hand-picked reading order for each direction — foundations first, then core ideas, attacks and the toolkit to reproduce them.</p>
+      </div>
+      <div class="seg" id="rm-tabs"></div>
+      <div class="rm-pre" id="rm-pre"></div>
+      <ol class="timeline" id="rm-list"></ol>
+    </div>
+  </section>
+
   <section class="section" id="landscape" data-wm="LANDSCAPE">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow"><i>02</i><span data-i18n="landE">Landscape</span></span>
+        <span class="eyebrow"><i>04</i><span data-i18n="landE">Landscape</span></span>
         <h2 data-i18n="landT">Eight modalities, one map</h2>
         <p data-i18n="landD">Hover to reveal, click to explore a modality's papers.</p>
       </div>
@@ -108,7 +150,7 @@
   <section class="section" id="lab" data-wm="LAB">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow"><i>03</i><span data-i18n="labE">Watermark Lab</span></span>
+        <span class="eyebrow"><i>05</i><span data-i18n="labE">Watermark Lab</span></span>
         <h2 data-i18n="labT">Feel how a watermark works</h2>
         <p data-i18n="labD">Two classic ideas, running entirely in your browser. Nothing is uploaded.</p>
       </div>
@@ -185,7 +227,7 @@
   <section class="section" id="papers" data-wm="PAPERS">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow"><i>04</i><span data-i18n="papersE">Papers</span></span>
+        <span class="eyebrow"><i>06</i><span data-i18n="papersE">Papers</span></span>
         <h2 data-i18n="papersT">Papers with code</h2>
         <p data-i18n="papersD">Curated entries are verified (arXiv ID + repository). "Latest" is discovered automatically every week.</p>
       </div>
@@ -217,7 +259,7 @@
   <section class="section" id="videos" data-wm="WATCH">
     <div class="wrap">
       <div class="sec-head">
-        <span class="eyebrow"><i>05</i><span data-i18n="videosE">Videos</span></span>
+        <span class="eyebrow"><i>07</i><span data-i18n="videosE">Videos</span></span>
         <h2 data-i18n="videosT">Talks, explainers & shorts</h2>
         <p data-i18n="videosD">Learn the field in minutes — and share them to spread the word about watermarking.</p>
       </div>
@@ -256,5 +298,6 @@
 <script src="fx.js"></script>
 <script src="lab.js"></script>
 <script src="app.js"></script>
+<script src="radar.js"></script>
 </body>
 </html>
