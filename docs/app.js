@@ -1,6 +1,6 @@
 /* WMCode — Awesome Watermarking with Code: site logic (no build step). */
 const S = { tab: 'curated', lang: localStorage.getItem('lang') || (navigator.language.startsWith('zh') ? 'zh' : 'en'),
-            q: '', cat: '', type: '', year: '', sort: 'year', official: false, tag: '', limit: 30, v: 'all' };
+            q: '', cat: '', type: '', year: '', sort: 'year', official: false, tag: '', entity: null, limit: 30, v: 'all' };
 let DATA = { papers: [], categories: {} }, TRACKED = { papers: [] }, VIDEOS = { videos: [] };
 
 const T = {
@@ -232,6 +232,13 @@ function filtered() {
   const q = S.q.trim().toLowerCase().split(/\s+/).filter(Boolean);
   let ps = current().filter(p => (!S.cat || p.category === S.cat) && (!S.type || p.type === S.type) && (!S.year || p.year == S.year) &&
     (!S.official || p.official !== false) && (!S.tag || (p.tags || []).includes(S.tag)));
+  if (S.entity && S.entity.keywords && S.entity.keywords.length) {
+    const kws = S.entity.keywords.map(k => k.toLowerCase());
+    ps = ps.filter(p => {
+      const hay = [p.title, p.repo || '', ...(Array.isArray(p.authors) ? p.authors : [p.authors])].join(' ').toLowerCase();
+      return kws.some(k => hay.includes(k));
+    });
+  }
   if (q.length) ps = ps.filter(p => {
     const hay = [p.title, p.venue, p.type, p.framework, p.note, p.repo, p.code, p.arxiv, ...(p.tags || []), ...(Array.isArray(p.authors) ? p.authors : [p.authors])].join(' ').toLowerCase();
     return q.every(w => hay.includes(w));
@@ -287,10 +294,12 @@ function card(p, i) {
   const lic = p.license && !/^(NOASSERTION|Other)$/i.test(p.license) ? p.license : '';
   const pushed = p.pushed_at ? String(p.pushed_at).slice(0, 7) : '';
   const sel = SELECTED.has(paperKey(p));
+  const vMatch = p.venue && typeof CONF !== 'undefined' && CONF.venues ? CONF.venues.find(v => v.title.toLowerCase() === p.venue.toLowerCase() || (v.venues || []).some(a => a.toLowerCase() === p.venue.toLowerCase())) : null;
+  const venueHtml = p.venue ? (vMatch ? `<a class="venue venue-link" href="venue.html?v=${encodeURIComponent(vMatch.title)}">${esc(p.venue)} ${p.year}</a> · ` : `<span class="venue">${esc(p.venue)} ${p.year}</span> · `) : `${esc(p.date || p.year)} · `;
   return `<article class="card spot ${sel ? 'selected' : ''}" style="--cc:${PALETTE[p.category]}">
     <div class="head"><span class="cat-l">${ic(p.category)}${esc(catLabel(p.category))}</span>${starHtml(p.stars)}</div>
     <h3>${paperUrl ? `<a href="${esc(paperUrl)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>
-    <div class="meta">${p.venue ? `<span class="venue">${esc(p.venue)} ${p.year}</span> · ` : `${esc(p.date || p.year)} · `}${esc(authors)}</div>
+    <div class="meta">${venueHtml}${esc(authors)}</div>
     <div class="badges">${p.type ? `<span class="badge">${esc(p.type)}</span>` : ''}${p.fresh ? `<span class="badge new">${t('fresh')}</span>` : ''}
       ${p.official === false ? `<span class="badge warn">${t('unofficial')}</span>` : ''}${p.archived ? `<span class="badge warn">${t('archived')}</span>` : ''}
       ${p.framework ? `<span class="badge">${esc(p.framework)}</span>` : ''}
@@ -311,7 +320,10 @@ let LAST = [];
 function renderList() {
   LAST = filtered();
   $('#count').innerHTML = t('results')(LAST.length) + (S.tab === 'tracked' ? ` · ${t('pending')}` : '');
-  $('#chips').innerHTML = S.tag ? `<span class="chip" id="clear-tag">#${esc(S.tag)} ✕</span>` : '';
+  const chips = [];
+  if (S.entity) chips.push(`<span class="chip" id="clear-entity">${esc(S.entity.label)} ✕</span>`);
+  if (S.tag) chips.push(`<span class="chip" id="clear-tag">#${esc(S.tag)} ✕</span>`);
+  $('#chips').innerHTML = chips.join('');
   $('#list').innerHTML = LAST.slice(0, S.limit).map(card).join('');
   $('#more').parentElement.style.display = LAST.length > S.limit ? '' : 'none';
   document.querySelectorAll('[data-tag]').forEach(e => e.onclick = () => { S.tag = S.tag === e.dataset.tag ? '' : e.dataset.tag; renderList(); });
@@ -325,6 +337,7 @@ function renderList() {
     renderList(); renderTray();
   });
   const c = $('#clear-tag'); if (c) c.onclick = () => { S.tag = ''; renderList(); };
+  const ce = $('#clear-entity'); if (ce) ce.onclick = () => { S.entity = null; renderList(); };
 }
 
 // ---------- videos ----------

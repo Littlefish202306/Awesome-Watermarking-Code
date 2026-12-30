@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conference · WMCode · 水印论文代码库</title>
+<meta name="description" content="Conference watermarking papers with code, deadlines, and official website links.">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="venue-page">
+<!-- icon sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-llm_text" viewBox="0 0 24 24"><path d="M4 6h11M4 10.5h16M4 15h9M4 19.5h6"/><path d="M18.5 14.5l.9 2.1 2.1.9-2.1.9-.9 2.1-.9-2.1-2.1-.9 2.1-.9z"/></symbol>
+  <symbol id="i-image" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="9.5" r="1.8"/><path d="M3.5 17.5l5-5 4 4 2.5-2.5 5.5 5.5"/></symbol>
+  <symbol id="i-generative" viewBox="0 0 24 24"><path d="M12 3l1.8 4.9L18.7 9.7l-4.9 1.8L12 16.4l-1.8-4.9L5.3 9.7l4.9-1.8z"/><path d="M18.5 15.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8zM5.5 15l.6 1.5 1.5.6-1.5.6-.6 1.5-.6-1.5L3.4 17.1l1.5-.6z"/></symbol>
+  <symbol id="i-audio" viewBox="0 0 24 24"><path d="M3 12h1.5M6.5 8.5v7M10 5v14M13.5 8v8M17 10v4M20.5 11.5v1"/></symbol>
+  <symbol id="i-video" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10.2 9.3v5.4l4.6-2.7z"/><path d="M3 9h2M3 15h2M19 9h2M19 15h2"/></symbol>
+  <symbol id="i-3d" viewBox="0 0 24 24"><path d="M12 2.8l8 4.6v9.2l-8 4.6-8-4.6V7.4z"/><path d="M4 7.4l8 4.6 8-4.6M12 12v9.2"/></symbol>
+  <symbol id="i-model_data" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2"/><circle cx="5" cy="18" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="19" cy="18" r="2"/><path d="M6.7 7.1l3.6 3.8M6.7 16.9l3.6-3.8M13.7 10.9l3.6-3.8M13.7 13.1l3.6 3.8"/></symbol>
+  <symbol id="i-other" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="2"/><rect x="13.5" y="3.5" width="7" height="7" rx="2"/><rect x="3.5" y="13.5" width="7" height="7" rx="2"/><path d="M17 13.5v7M13.5 17h7"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></symbol>
+  <symbol id="i-paper" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M8 7l-4 5 4 5M16 7l4 5-4 5"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-back" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+  <symbol id="i-weights" viewBox="0 0 24 24"><path d="M12 3l8 4.5-8 4.5-8-4.5z"/><path d="M4 12l8 4.5 8-4.5M4 16.5L12 21l8-4.5"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
+</svg>
+
+<nav class="topnav">
+  <div class="wrap nav-in">
+    <a class="brand" href="index.html"><img src="assets/logo.svg" alt="" width="30" height="30"><span><b>WM</b>Code</span></a>
+    <div class="nav-links">
+      <a href="index.html#radar" id="v-back-radar"><svg class="i" style="vertical-align:-3px;margin-right:4px"><use href="#i-back"/></svg><span data-vi="backRadar">Back to Deadlines</span></a>
+      <a href="index.html#papers" data-vi="allPapers">All Papers</a>
+      <a href="index.html#labs" data-vi="hallOfFame">Hall of Fame</a>
+    </div>
+    <div class="nav-actions">
+      <button id="lang" class="btn ghost sm">EN</button>
+      <a id="gh" class="btn sm" href="https://github.com/Littlefish202306/Awesome-Watermarking-Code" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg><span>Star</span></a>
+    </div>
+  </div>
+</nav>
+
+<header class="venue-hero" id="venue-hero">
+  <div class="venue-bg" id="venue-bg"></div>
+  <div class="venue-scrim"></div>
+  <div class="wrap venue-hero-in">
+    <div class="venue-crumb">
+      <a class="btn ghost sm" href="index.html#radar"><svg class="i"><use href="#i-back"/></svg><span data-vi="backHome">Back to Main Site</span></a>
+      <div class="venue-badges" id="venue-badges"></div>
+    </div>
+    <div class="venue-hero-grid">
+      <div>
+        <h1 class="venue-title" id="venue-title">Loading…</h1>
+        <p class="venue-desc" id="venue-desc"></p>
+        <div class="venue-editions" id="venue-editions"></div>
+        <div class="venue-cta" id="venue-cta"></div>
+      </div>
+      <div class="venue-cd-box hidden" id="venue-cd-box"></div>
+    </div>
+    <div class="venue-stats" id="venue-stats"></div>
+    <div class="venue-credit" id="venue-credit"></div>
+  </div>
+</header>
+
+<main class="venue-main">
+  <section class="wrap venue-switch-wrap">
+    <div class="venue-switch-lbl" data-vi="switchLbl">Switch conference</div>
+    <div class="venue-switch" id="venue-switch"></div>
+  </section>
+
+  <section class="wrap venue-papers-wrap">
+    <div class="toolbar">
+      <div class="sec-head" style="margin-bottom:0">
+        <span class="eyebrow"><i>INDEXED</i><span data-vi="indexedEyebrow">Indexed Watermarking Papers</span></span>
+        <h2 id="vp-heading" style="margin-top:8px;font-size:clamp(22px,2.8vw,32px)">Papers</h2>
+      </div>
+      <div class="searchbox"><svg class="i"><use href="#i-search"/></svg><input id="vq" type="search" placeholder="Search in this conference…" autocomplete="off"></div>
+    </div>
+    <div class="filters" id="vcats"></div>
+    <div class="controls" style="margin-bottom:8px">
+      <select id="vyear"></select>
+      <select id="vsort">
+        <option value="year" data-vi="sortYear">Newest first</option>
+        <option value="stars" data-vi="sortStars">Most stars</option>
+        <option value="title" data-vi="sortTitle">Title A–Z</option>
+      </select>
+      <span class="count" id="vcount"></span>
+    </div>
+    <div id="vlist" class="list"></div>
+  </section>
+</main>
+
+<div class="modal hidden" id="modal"><div class="modal-in"><button class="close" id="modal-close" aria-label="close">✕</button><div id="modal-body"></div></div></div>
+<div class="toast hidden" id="toast"></div>
+
+<footer>
+  <div class="wrap foot">
+    <div class="foot-brand">
+      <img src="assets/logo.svg" alt="" width="40" height="40">
+      <div><b>WMCode</b><span class="muted"> · Awesome Watermarking with Code</span>
+        <p class="muted small" data-vi="footer">Dedicated conference view · synced with curated watermarking papers.</p></div>
+    </div>
+    <div class="foot-links">
+      <a href="index.html" data-vi="backHome">Back to Main Site</a>
+      <a id="gh2" href="https://github.com/Littlefish202306/Awesome-Watermarking-Code" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
+      <span class="visit-pill" title="Site traffic via Vercount"><span data-vi="sitePv">Views</span> <b id="busuanzi_value_site_pv">–</b> · <span data-vi="siteUv">Visitors</span> <b id="busuanzi_value_site_uv">–</b></span>
+    </div>
+  </div>
+</footer>
+<script src="fx.js"></script>
+<script src="venue.js"></script>
+<script defer src="https://events.vercount.one/js"></script>
+</body>
+</html>

@@ -86,19 +86,36 @@ def build_conferences(papers: list[dict], meta: dict) -> dict:
         ps.sort(key=lambda p: -((meta.get("repos", {}).get(github_slug(p["code"]) or "", {}) or {}).get("stars") or 0))
         return len(ps), [{"title": p["title"], "year": p["year"], "url": paper_url(p), "code": p["code"]} for p in ps[:3]]
 
+    banners_f = DATA_DIR / "venue_banners.json"
+    banners = json.loads(banners_f.read_text(encoding="utf-8")) if banners_f.exists() else {}
+
+    def slugify(name: str) -> str:
+        return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+    def attach_banner(item: dict) -> dict:
+        b = banners.get(item["title"])
+        item["slug"] = slugify(item["title"])
+        if b and b.get("image"):
+            item["banner"] = b["image"]
+            item["banner_source"] = b.get("page_url") or b.get("source_url") or item.get("link")
+            item["banner_origin"] = b.get("origin", "official")
+        return item
+
     for w in cfg.get("watch", []):
         v = synced["venues"].get(w["ccfddl"])
         if not v:
             continue
-        n, ex = wm_stats(w.get("venues", []))
-        venues.append({"title": v["title"], "description": v["description"], "ccf": v.get("ccf") or "N",
+        vnames = w.get("venues", [])
+        n, ex = wm_stats(vnames)
+        venues.append(attach_banner({"title": v["title"], "description": v["description"], "ccf": v.get("ccf") or "N",
                        "area": w["area"], "domestic": bool(w.get("domestic")), "dblp": v.get("dblp"),
-                       "confs": norm_confs(v["confs"]), "wm_count": n, "wm_examples": ex, "source": "ccf-deadlines"})
+                       "venues": vnames, "confs": norm_confs(v["confs"]), "wm_count": n, "wm_examples": ex, "source": "ccf-deadlines"}))
     for l in cfg.get("local", []):
-        n, ex = wm_stats(l.get("venues", []))
-        venues.append({"title": l["title"], "description": l["description"], "ccf": l.get("ccf", "N"), "area": l["area"],
+        vnames = l.get("venues", [])
+        n, ex = wm_stats(vnames)
+        venues.append(attach_banner({"title": l["title"], "description": l["description"], "ccf": l.get("ccf", "N"), "area": l["area"],
                        "domestic": bool(l.get("domestic")), "link": l.get("link"), "typical": l.get("typical"),
-                       "confs": norm_confs(l.get("confs") or []), "wm_count": n, "wm_examples": ex, "source": "local"})
+                       "venues": vnames, "confs": norm_confs(l.get("confs") or []), "wm_count": n, "wm_examples": ex, "source": "local"}))
     for v in venues:
         nd = next_deadline(v["confs"], now)
         v["next"] = {k: nd[k] for k in ("kind", "utc", "year", "link", "date", "place", "full")} if nd else None

@@ -31,6 +31,10 @@
 "area": "nlp",
 "domestic": false,
 "dblp": "acl",
+"venues": [
+"ACL",
+"ACL Findings"
+],
 "confs": [
 {
 "year": 2025,
@@ -108,6 +112,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "acl",
+"banner": "assets/venues/acl.jpg",
+"banner_source": "https://2027.aclweb.org/",
+"banner_origin": "official",
 "next": {
 "kind": "deadline",
 "utc": "2027-01-05T11:59:59Z",
@@ -127,6 +135,9 @@
 "area": "ml",
 "domestic": false,
 "dblp": "ijcai",
+"venues": [
+"IJCAI"
+],
 "confs": [
 {
 "year": 2025,
@@ -175,6 +186,10 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "ijcai",
+"banner": "assets/venues/ijcai.jpg",
+"banner_source": "https://2026.ijcai.org/",
+"banner_origin": "official",
 "next": {
 "kind": "abstract_deadline",
 "utc": "2027-01-05T11:59:59Z",
@@ -194,6 +209,9 @@
 "area": "mm",
 "domestic": false,
 "dblp": "icme",
+"venues": [
+"ICME"
+],
 "confs": [
 {
 "year": 2025,
@@ -237,6 +255,10 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "icme",
+"banner": "assets/venues/icme.jpg",
+"banner_source": "https://2027.ieeeicme.org/",
+"banner_origin": "official",
 "next": {
 "kind": "deadline",
 "utc": "2027-01-11T11:59:59Z",
@@ -256,6 +278,10 @@
 "area": "sec",
 "domestic": false,
 "dblp": "ccs",
+"venues": [
+"CCS",
+"ACM CCS"
+],
 "confs": [
 {
 "year": 2025,
@@ -322,6 +348,10 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "ccs",
+"banner": "assets/venues/ccs.jpg",
+"banner_source": "https://www.sigsac.org/ccs/CCS2026/",
+"banner_origin": "official",
 "next": {
 "kind": "abstract_deadline",
 "utc": "2027-01-12T11:59:59Z",
@@ -341,6 +371,9 @@
 "area": "ml",
 "domestic": false,
 "dblp": "icml",
+"venues": [
+"ICML"
+],
 "confs": [
 {
 "year": 2025,
@@ -407,6 +440,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "icml",
+"banner": "assets/venues/icml.jpg",
+"banner_source": "https://icml.cc/Conferences/2027",
+"banner_origin": "official",
 "next": {
 "kind": "abstract_deadline",
 "utc": "2027-01-15T11:59:59Z",
@@ -426,6 +463,9 @@
 "area": "sec",
 "domestic": false,
 "dblp": "uss",
+"venues": [
+"USENIX Security"
+],
 "confs": [
 {
 "year": 2025,
@@ -509,6 +549,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "usenix-security",
+"banner": "assets/venues/usenix-security.jpg",
+"banner_source": "https://www.usenix.org/conference/usenixsecurity26",
+"banner_origin": "official",
 "next": {
 "kind": "abstract_deadline",
 "utc": "2027-01-20T11:59:59Z",
@@ -528,6 +572,9 @@
 "area": "mm",
 "domestic": false,
 "dblp": "mir",
+"venues": [
+"ICMR"
+],
 "confs": [
 {
 "year": 2025,
@@ -577,6 +624,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "icmr",
+"banner": "assets/venues/icmr.jpg",
+"banner_source": "https://www.icmr2027.org/",
+"banner_origin": "official",
 "next": {
 "kind": "deadline",
 "utc": "2027-02-01T11:59:59Z",
@@ -596,6 +647,9 @@
 "area": "mm",
 "domestic": false,
 "dblp": "interspeech",
+"venues": [
+"Interspeech"
+],
 "confs": [
 {
 "year": 2025,
@@ -647,6 +701,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "interspeech",
+"banner": "assets/venues/interspeech.jpg",
+"banner_source": "https://interspeech2027.org/",
+"banner_origin": "official",
 "next": {
 "kind": "deadline",
 "utc": "2027-02-10T11:59:59Z",
@@ -666,6 +724,10 @@
 "area": "cv",
 "domestic": false,
 "dblp": "iccv",
+"venues": [
+"ICCV",
+"ICCV Workshop"
+],
 "confs": [
 {
 "year": 2023,
@@ -730,6 +792,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "iccv",
+"banner": "assets/venues/iccv.jpg",
+"banner_source": "https://iccv.thecvf.com/Conferences/2027",
+"banner_origin": "official",
 "next": {
 "kind": "abstract_deadline",
 "utc": "2027-03-05T11:59:59Z",
@@ -749,6 +815,9 @@
 "area": "mm",
 "domestic": false,
 "dblp": "icip",
+"venues": [
+"ICIP"
+],
 "confs": [
 {
 "year": 2025,
@@ -792,6 +861,10 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "icip",
+"banner": "assets/venues/icmr.jpg",
+"banner_source": "https://www.icmr2027.org/",
+"banner_origin": "host_city_official",
 "next": {
 "kind": "deadline",
 "utc": "2027-04-01T11:59:59Z",
@@ -811,6 +884,11 @@
 "area": "nlp",
 "domestic": false,
 "dblp": "emnlp",
+"venues": [
+"EMNLP",
+"EMNLP Findings",
+"EMNLP Demo"
+],
 "confs": [
 {
 "year": 2025,
@@ -882,6 +960,7 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "emnlp",
 "next": {
 "kind": "deadline",
 "utc": "2027-04-06T11:59:59Z",
@@ -901,6 +980,9 @@
 "area": "cv",
 "domestic": true,
 "dblp": "prcv",
+"venues": [
+"PRCV"
+],
 "confs": [
 {
 "year": 2025,
@@ -943,6 +1025,10 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "prcv",
+"banner": "assets/venues/prcv.jpg",
+"banner_source": "https://www.prcv.cn/",
+"banner_origin": "official",
 "next": {
 "kind": "deadline",
 "utc": "2027-06-10T15:59:59Z",
@@ -962,6 +1048,9 @@
 "area": "ml",
 "domestic": false,
 "dblp": "iclr",
+"venues": [
+"ICLR"
+],
 "confs": [
 {
 "year": 2025,
@@ -1027,6 +1116,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "iclr",
+"banner": "assets/venues/iclr.jpg",
+"banner_source": "https://iclr.cc/Conferences/2027",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-09",
 "last": "2026-09-26T11:59:59Z",
@@ -1039,6 +1132,10 @@
 "area": "ml",
 "domestic": false,
 "dblp": "nips",
+"venues": [
+"NeurIPS",
+"NeurIPS D&B"
+],
 "confs": [
 {
 "year": 2024,
@@ -1104,6 +1201,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "neurips",
+"banner": "assets/venues/neurips.jpg",
+"banner_source": "https://neurips.cc/Conferences/2026",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-05",
 "last": "2026-05-07T11:59:59Z",
@@ -1116,6 +1217,10 @@
 "area": "cv",
 "domestic": false,
 "dblp": "cvpr",
+"venues": [
+"CVPR",
+"CVPR Workshop"
+],
 "confs": [
 {
 "year": 2025,
@@ -1181,6 +1286,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "cvpr",
+"banner": "assets/venues/cvpr.jpg",
+"banner_source": "https://cvpr.thecvf.com/Conferences/2027",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-11",
 "last": "2026-11-17T11:59:59Z",
@@ -1193,6 +1302,9 @@
 "area": "cv",
 "domestic": false,
 "dblp": "eccv",
+"venues": [
+"ECCV"
+],
 "confs": [
 {
 "year": 2022,
@@ -1255,6 +1367,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "eccv",
+"banner": "assets/venues/eccv.jpg",
+"banner_source": "https://eccv.ecva.net/Conferences/2024",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-03",
 "last": "2026-03-05T22:00:00Z",
@@ -1267,6 +1383,10 @@
 "area": "nlp",
 "domestic": false,
 "dblp": "naacl",
+"venues": [
+"NAACL",
+"NAACL Findings"
+],
 "confs": [
 {
 "year": 2024,
@@ -1344,6 +1464,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "naacl",
+"banner": "assets/venues/naacl.jpg",
+"banner_source": "https://2027.naacl.org/",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-12",
 "last": "2026-12-24T11:59:59Z",
@@ -1356,6 +1480,9 @@
 "area": "sec",
 "domestic": false,
 "dblp": "sp",
+"venues": [
+"IEEE S&P"
+],
 "confs": [
 {
 "year": 2025,
@@ -1439,6 +1566,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "s-p",
+"banner": "assets/venues/aaai.jpg",
+"banner_source": "https://aaai.org/conference/aaai/aaai-27/",
+"banner_origin": "host_city_official",
 "next": null,
 "estimate": "2027-11",
 "last": "2026-11-18T11:59:59Z",
@@ -1451,6 +1582,9 @@
 "area": "mm",
 "domestic": false,
 "dblp": "mm",
+"venues": [
+"ACM MM"
+],
 "confs": [
 {
 "year": 2025,
@@ -1509,6 +1643,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "acm-mm",
+"banner": "assets/venues/iccv.jpg",
+"banner_source": "https://iccv.thecvf.com/Conferences/2027",
+"banner_origin": "host_city_official",
 "next": null,
 "estimate": "2027-04",
 "last": "2026-04-02T11:59:59Z",
@@ -1521,6 +1659,9 @@
 "area": "mm",
 "domestic": false,
 "dblp": "icassp",
+"venues": [
+"ICASSP"
+],
 "confs": [
 {
 "year": 2026,
@@ -1572,6 +1713,7 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "icassp",
 "next": null,
 "estimate": "2027-09",
 "last": "2026-09-24T11:59:59Z",
@@ -1584,6 +1726,9 @@
 "area": "ml",
 "domestic": false,
 "dblp": "aaai",
+"venues": [
+"AAAI"
+],
 "confs": [
 {
 "year": 2025,
@@ -1637,6 +1782,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "aaai",
+"banner": "assets/venues/aaai.jpg",
+"banner_source": "https://aaai.org/conference/aaai/aaai-27/",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-07",
 "last": "2026-07-29T11:59:59Z",
@@ -1649,6 +1798,9 @@
 "area": "cv",
 "domestic": false,
 "dblp": "wacv",
+"venues": [
+"WACV"
+],
 "confs": [
 {
 "year": 2025,
@@ -1719,6 +1871,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "wacv",
+"banner": "assets/venues/wacv.jpg",
+"banner_source": "https://wacv.thecvf.com/",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-08",
 "last": "2026-08-29T11:59:59Z",
@@ -1731,6 +1887,9 @@
 "area": "sec",
 "domestic": false,
 "dblp": "ndss",
+"venues": [
+"NDSS"
+],
 "confs": [
 {
 "year": 2025,
@@ -1800,6 +1959,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "ndss",
+"banner": "assets/venues/ndss.jpg",
+"banner_source": "https://www.ndss-symposium.org/ndss2027/",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-08",
 "last": "2026-08-20T11:59:59Z",
@@ -1812,6 +1975,9 @@
 "area": "sec",
 "domestic": false,
 "dblp": "satml",
+"venues": [
+"SaTML"
+],
 "confs": [
 {
 "year": 2025,
@@ -1863,6 +2029,10 @@
 }
 ],
 "source": "ccf-deadlines",
+"slug": "satml",
+"banner": "assets/venues/satml.jpg",
+"banner_source": "https://satml.org/",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-09",
 "last": "2026-09-30T11:59:59Z",
@@ -1879,6 +2049,9 @@
 "en": "Deadline usually in July; workshop in December",
 "zh": "往年约 7 月截稿，12 月开会"
 },
+"venues": [
+"WIFS"
+],
 "confs": [],
 "wm_count": 1,
 "wm_examples": [
@@ -1890,6 +2063,10 @@
 }
 ],
 "source": "local",
+"slug": "wifs",
+"banner": "assets/venues/wifs.jpg",
+"banner_source": "https://signalprocessingsociety.org/",
+"banner_origin": "official",
 "next": null,
 "estimate": null
 },
@@ -1900,6 +2077,9 @@
 "area": "sec",
 "domestic": false,
 "dblp": "ih",
+"venues": [
+"IH&MMSec"
+],
 "confs": [
 {
 "year": 2024,
@@ -1943,6 +2123,7 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "ih-mmsec",
 "next": null,
 "estimate": "2027-03",
 "last": "2026-03-03T11:59:59Z",
@@ -1955,6 +2136,9 @@
 "area": "nlp",
 "domestic": true,
 "dblp": "nlpcc",
+"venues": [
+"NLPCC"
+],
 "confs": [
 {
 "year": 2024,
@@ -1999,6 +2183,7 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "nlpcc",
 "next": null,
 "estimate": "2027-06",
 "last": "2026-06-20T15:59:59Z",
@@ -2011,6 +2196,9 @@
 "area": "ml",
 "domestic": true,
 "dblp": "cicai",
+"venues": [
+"CICAI"
+],
 "confs": [
 {
 "year": 2022,
@@ -2052,6 +2240,10 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "cicai",
+"banner": "assets/venues/cicai.jpg",
+"banner_source": "https://cicai.caai.cn/index.html",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-06",
 "last": "2026-06-08T15:59:59Z",
@@ -2064,6 +2256,9 @@
 "area": "mm",
 "domestic": true,
 "dblp": "ncmmsc",
+"venues": [
+"NCMMSC"
+],
 "confs": [
 {
 "year": 2024,
@@ -2114,6 +2309,10 @@
 "wm_count": 0,
 "wm_examples": [],
 "source": "ccf-deadlines",
+"slug": "ncmmsc",
+"banner": "assets/venues/ncmmsc.jpg",
+"banner_source": "https://www.ncmmsc.org.cn/",
+"banner_origin": "official",
 "next": null,
 "estimate": "2027-07",
 "last": "2026-07-13T11:59:59Z",
@@ -2130,10 +2329,14 @@
 "en": "Deadline usually in April; conference in Jul–Aug",
 "zh": "往年约 4 月截稿，7–8 月开会"
 },
+"venues": [
+"ChinaMM"
+],
 "confs": [],
 "wm_count": 0,
 "wm_examples": [],
 "source": "local",
+"slug": "chinamm",
 "next": null,
 "estimate": null
 },
@@ -2148,10 +2351,14 @@
 "en": "Biennial; follow the Chinese Institute of Electronics",
 "zh": "通常两年一届，关注中国电子学会通知"
 },
+"venues": [
+"CIHW"
+],
 "confs": [],
 "wm_count": 0,
 "wm_examples": [],
 "source": "local",
+"slug": "cihw",
 "next": null,
 "estimate": null
 },
@@ -2166,10 +2373,14 @@
 "en": "Deadline usually in May–June; conference in Jul–Oct",
 "zh": "往年约 5–6 月截稿，7–10 月开会"
 },
+"venues": [
+"CCL"
+],
 "confs": [],
 "wm_count": 0,
 "wm_examples": [],
 "source": "local",
+"slug": "ccl",
 "next": null,
 "estimate": null
 }

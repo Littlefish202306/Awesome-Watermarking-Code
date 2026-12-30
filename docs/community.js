@@ -42,13 +42,34 @@ let LABS = [], SCHOLARS = [], REPORTS = [];
 const communityReady = Promise.all(['data/labs.json', 'data/reports.json'].map(u => fetch(u).then(r => r.ok ? r.json() : {}).catch(() => ({}))))
   .then(([l, r]) => { LABS = l.labs || []; SCHOLARS = l.scholars || []; REPORTS = r.reports || []; });
 
-function scholarInitials(sc) {
+function scholarAvatarText(sc) {
   if (sc.region === 'cn' && sc.name_zh) {
     const clean = sc.name_zh.replace(/（.*?）|\(.*?\)/g, '').trim();
-    return clean.slice(0, 2);
+    return clean.slice(0, 3);
   }
-  const parts = (sc.name_en || '').replace(/\(.*?\)/g, '').trim().split(/\s+/).filter(Boolean);
-  return parts.length >= 2 ? (parts[0][0] + parts[parts.length - 1][0]).toUpperCase() : (parts[0] || '?').slice(0, 2).toUpperCase();
+  const cleanEn = (sc.name_en || '').replace(/&.*$/, '').replace(/\(.*?\)/g, '').trim();
+  const parts = cleanEn.split(/\s+/).filter(Boolean);
+  if (parts.length >= 2) {
+    const last = parts[parts.length - 1];
+    return last.length <= 7 ? last : (parts[0][0] + last[0]).toUpperCase();
+  }
+  return (parts[0] || '?').slice(0, 6);
+}
+
+function scholarPhotoUrl(sc) {
+  const m = String(sc.scholar || '').match(/[?&]user=([^&]+)/i);
+  return m ? `https://scholar.googleusercontent.com/citations?view_op=medium_photo&user=${encodeURIComponent(m[1])}` : '';
+}
+
+function venuePageUrl(venueStr) {
+  if (!venueStr || typeof CONF === 'undefined' || !CONF.venues) return '';
+  const raw = String(venueStr).replace(/\s*\(.*?\)\s*/g, '').trim().toLowerCase();
+  const hit = CONF.venues.find(v =>
+    v.title.toLowerCase() === raw ||
+    (v.venues || []).some(a => a.toLowerCase() === raw) ||
+    raw.startsWith(v.title.toLowerCase() + ' ')
+  );
+  return hit ? `venue.html?v=${encodeURIComponent(hit.title)}` : '';
 }
 
 function renderPubItem(p) {
@@ -56,8 +77,13 @@ function renderPubItem(p) {
   const titleHtml = href
     ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(p.title)}</a>`
     : `<span>${esc(p.title)}</span>`;
+  const vUrl = venuePageUrl(p.venue);
+  const vLabel = `${esc(p.venue || 'Paper')} ${esc(p.year || '')}`.trim();
+  const venueHtml = vUrl
+    ? `<a class="pub-v pub-v-link" href="${vUrl}" title="${S.lang === 'zh' ? '进入会议专题页' : 'Open conference page'}">${vLabel}</a>`
+    : `<span class="pub-v">${vLabel}</span>`;
   return `<li>
-    <span class="pub-v">${esc(p.venue || 'Paper')} ${esc(p.year || '')}</span>
+    ${venueHtml}
     <span class="pub-t">${titleHtml}</span>
     ${p.code ? `<a class="pub-c" href="${esc(p.code)}" target="_blank" rel="noopener" title="Code">${ic('github')}</a>` : ''}
   </li>`;
@@ -100,9 +126,14 @@ function renderLabs() {
       const focus = (sc.focus || []).map(m => `<span class="atag" style="--cc:${PALETTE[m] || '#818cf8'}">${ic(m)}${esc(catLabel(m))}</span>`).join('');
       const primaryName = sc['name_' + lang];
       const altName = lang === 'zh' && sc.name_en && sc.name_en !== sc.name_zh ? sc.name_en : '';
+      const photo = scholarPhotoUrl(sc);
+      const avTxt = scholarAvatarText(sc);
       return `<article class="scholar-card spot reveal" style="--d:${(i % 8) * 30}ms">
         <div class="sc-top">
-          <div class="sc-avatar ${sc.region === 'cn' ? 'cn' : 'intl'}">${esc(scholarInitials(sc))}</div>
+          <div class="sc-avatar ${sc.region === 'cn' ? 'cn' : 'intl'}${avTxt.length >= 3 ? ' long' : ''}">
+            <span class="sc-av-txt">${esc(avTxt)}</span>
+            ${photo ? `<img class="sc-av-img" src="${esc(photo)}" alt="${esc(primaryName)}" loading="lazy" referrerpolicy="no-referrer" onload="if(this.naturalWidth<=1||this.naturalHeight<=1)this.remove()" onerror="this.remove()">` : ''}
+          </div>
           <div class="sc-id">
             <div class="sc-name-row">
               <h3>${esc(primaryName)}</h3>
@@ -113,13 +144,13 @@ function renderLabs() {
           </div>
         </div>
         <p class="lab-sum">${esc(sc['bio_' + lang])}</p>
-        <div class="conf-tags">${focus}${sc.paper_count ? `<span class="atag wm">${t('lPapers')(sc.paper_count)}</span>` : ''}</div>
+        <div class="conf-tags">${focus}${sc.paper_count ? `<button type="button" class="atag wm wm-link" data-et="scholar" data-eid="${esc(sc.id)}" title="${S.lang === 'zh' ? '点击跳转查看本站收录的论文' : 'Click to view indexed papers'}">${t('lPapers')(sc.paper_count)} ↗</button>` : ''}</div>
         <div class="actions sc-actions">
           ${sc.homepage ? `<a class="code" href="${esc(sc.homepage)}" target="_blank" rel="noopener">${ic('ext')}<span>${t('lHome')}</span></a>` : ''}
           ${sc.scholar ? `<a class="scholar-btn" href="${esc(sc.scholar)}" target="_blank" rel="noopener">${ic('paper')}<span>${t('lScholar')}</span></a>` : ''}
           ${sc.github ? `<a href="${esc(sc.github)}" target="_blank" rel="noopener">${ic('github')}<span>GitHub</span></a>` : ''}
           ${sc.dblp ? `<a href="${esc(sc.dblp)}" target="_blank" rel="noopener">${ic('ext')}<span>${t('lDblp')}</span></a>` : ''}
-          ${sc.match_query ? `<button data-lq="${esc(sc.match_query)}">${ic('search')}${t('lFilter')}</button>` : ''}
+          ${sc.paper_count ? `<button type="button" data-et="scholar" data-eid="${esc(sc.id)}">${ic('search')}${t('lFilter')}</button>` : ''}
         </div>
       </article>`;
     }).join('') || `<div class="empty">${S.lang === 'zh' ? '没有符合条件的学者' : 'No matching scholars'}</div>`;
@@ -138,13 +169,13 @@ function renderLabs() {
         </div>
         <div class="lab-leaders">${ic('users')}<span>${esc(l['leaders_' + lang])}</span></div>
         <p class="lab-sum">${esc(l['summary_' + lang])}</p>
-        <div class="conf-tags">${focus}${l.paper_count ? `<span class="atag wm">${t('lPapers')(l.paper_count)}</span>` : ''}</div>
+        <div class="conf-tags">${focus}${l.paper_count ? `<button type="button" class="atag wm wm-link" data-et="lab" data-eid="${esc(l.id)}" title="${S.lang === 'zh' ? '点击跳转查看本站收录的论文' : 'Click to view indexed papers'}">${t('lPapers')(l.paper_count)} ↗</button>` : ''}</div>
         ${pubs.length ? `<details class="pub-drawer">
           <summary>${ic('paper')}<span>${t('lPubs')(pubs.length)}</span></summary>
           <ul class="pub-list">${pubs.map(renderPubItem).join('')}</ul>
         </details>` : ''}
         <div class="actions sc-actions">
-          ${l.match_query ? `<button data-lq="${esc(l.match_query)}">${ic('search')}${t('lFilter')}</button>` : ''}
+          ${l.paper_count ? `<button type="button" data-et="lab" data-eid="${esc(l.id)}">${ic('search')}${t('lFilter')}</button>` : ''}
           ${l.homepage ? `<a class="code" href="${esc(l.homepage)}" target="_blank" rel="noopener">${ic('ext')}<span>${t('lHome')}</span></a>` : ''}
           ${l.scholar ? `<a class="scholar-btn" href="${esc(l.scholar)}" target="_blank" rel="noopener">${ic('paper')}<span>${t('lScholar')}</span></a>` : ''}
           ${l.github ? `<a href="${esc(l.github)}" target="_blank" rel="noopener">${ic('github')}<span>GitHub</span></a>` : ''}
@@ -154,8 +185,16 @@ function renderLabs() {
     }).join('') || `<div class="empty">${S.lang === 'zh' ? '没有符合条件的团队' : 'No matching research groups'}</div>`;
   }
 
-  document.querySelectorAll('[data-lq]').forEach(b => b.onclick = () => {
-    S.tab = 'curated'; S.cat = ''; S.type = ''; S.q = b.dataset.lq; $('#q').value = S.q; syncTabs(); update(); $('#papers').scrollIntoView();
+  document.querySelectorAll('[data-eid]').forEach(b => b.onclick = () => {
+    const pool = b.dataset.et === 'scholar' ? SCHOLARS : LABS;
+    const item = pool.find(x => x.id === b.dataset.eid);
+    if (!item) return;
+    const lbl = item['name_' + lang] || item.name_en || item.id;
+    S.tab = 'curated'; S.cat = ''; S.type = ''; S.year = ''; S.tag = ''; S.q = '';
+    S.entity = { label: lbl, keywords: item.keywords || (item.match_query ? [item.match_query] : [lbl]) };
+    $('#q').value = '';
+    syncTabs(); update();
+    $('#papers').scrollIntoView({ behavior: 'smooth' });
   });
   observeReveal();
 }

@@ -81,17 +81,18 @@ function rows(v) {
 }
 function confCard(v, i) {
   const n = v.next, color = AREA_COLOR[v.area];
+  const vHref = `venue.html?v=${encodeURIComponent(v.title)}`;
   const ex = v.wm_examples.map(p => `<a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a>`).join('');
   return `<article class="conf spot ${n ? urg(n.utc) : 'tba'}" style="--cc:${color}">
-    <div class="conf-h"><div class="conf-t"><h3>${esc(v.title)} <span class="yr">${n ? n.year : ''}</span></h3><div class="conf-d">${esc(v.description || '')}</div></div>${ccfBadge(v.ccf)}</div>
+    <div class="conf-h"><div class="conf-t"><h3><a class="conf-title-link" href="${vHref}">${esc(v.title)} <span class="yr">${n ? n.year : ''}</span></a></h3><div class="conf-d">${esc(v.description || '')}</div></div>${ccfBadge(v.ccf)}</div>
     <div class="conf-tags"><span class="atag">${ic(AREA_ICON[v.area])}${esc(areaName(v.area))}</span>${v.domestic ? `<span class="atag cn">${t('domestic')}</span>` : ''}
-      ${v.wm_count ? `<span class="atag wm" title="${esc(v.wm_examples.map(p => p.title).join(' / '))}">${t('papersHere')(v.wm_count)}</span>` : ''}</div>
+      ${v.wm_count ? `<a class="atag wm wm-link" href="${vHref}" title="${esc(v.wm_examples.map(p => p.title).join(' / '))}">${t('papersHere')(v.wm_count)} ↗</a>` : ''}</div>
     ${n ? `<div class="conf-cd"><span class="lbl2">${t('closesIn')} · ${t(n.kind === 'abstract_deadline' ? 'abs' : 'full')}</span>${cdHtml(n.utc)}</div>${rows(v)}
       <div class="conf-meta"><span class="nb">${ic('cal')}${esc(n.date || '')}</span>${n.place ? `<span class="nb">${ic('pin')}${esc(n.place)}</span>` : ''}</div>`
       : `<div class="conf-tba">${ic('clock')}<div><b>${t('tba')}</b><span>${v.estimate ? t('est')(v.estimate) : esc((v.typical || {})[S.lang] || '')}</span></div></div>`}
     ${ex ? `<div class="conf-ex">${ex}</div>` : ''}
     <div class="actions">${(n && n.link) || v.link ? `<a href="${esc((n && n.link) || v.link)}" target="_blank" rel="noopener">${ic('ext')}${t('site')}</a>` : ''}
-      ${n ? `<button data-ics="${i}">${ic('cal')}${t('ics')}</button>` : ''}${v.wm_count ? `<button data-vp="${esc(v.title)}">${ic('paper')}${t('seePapers')}</button>` : ''}</div>
+      ${n ? `<button data-ics="${i}">${ic('cal')}${t('ics')}</button>` : ''}<a class="${v.wm_count ? 'code' : ''}" href="${vHref}">${ic('paper')}${t('seePapers')}</a></div>
   </article>`;
 }
 let RV = [];
@@ -100,11 +101,11 @@ function renderRadar() {
   if (!vs.length) return;
   const open = vs.filter(v => v.next);
   // featured: next three
-  $('#radar-feature').innerHTML = open.slice(0, 3).map((v, i) => `<div class="feat spot ${urg(v.next.utc)}" style="--cc:${AREA_COLOR[v.area]}">
+  $('#radar-feature').innerHTML = open.slice(0, 3).map((v, i) => `<a class="feat spot ${urg(v.next.utc)}" style="--cc:${AREA_COLOR[v.area]}" href="venue.html?v=${encodeURIComponent(v.title)}">
       <div class="feat-top"><span class="rank">#${i + 1} ${t('nextUp')}</span>${ccfBadge(v.ccf)}</div>
       <h3>${esc(v.title)} ${v.next.year}</h3><div class="conf-d">${esc(areaName(v.area))} · ${t(v.next.kind === 'abstract_deadline' ? 'abs' : 'full')}</div>
       ${cdHtml(v.next.utc, true)}
-      <div class="feat-foot"><span>${aoe(v.next.utc)} AoE</span><span>${bj(v.next.utc)} ${S.lang === 'zh' ? '北京' : 'BJT'}</span></div></div>`).join('');
+      <div class="feat-foot"><span>${aoe(v.next.utc)} AoE</span><span>${bj(v.next.utc)} ${S.lang === 'zh' ? '北京' : 'BJT'}</span></div></a>`).join('');
   // area + ccf chips
   const areas = [...new Set(vs.map(v => v.area))];
   $('#r-filters').innerHTML = `<button class="fchip ${R.area ? '' : 'on'}" data-ra="">${t('rAllArea')}</button>` +
@@ -117,8 +118,6 @@ function renderRadar() {
   $('#confs').innerHTML = RV.map(confCard).join('') || `<div class="empty">${S.lang === 'zh' ? '没有符合条件的会议' : 'No conferences match these filters'} <button class="btn sm ghost" id="r-reset">${S.lang === 'zh' ? '重置筛选' : 'Reset filters'}</button></div>`;
   const rr = document.getElementById('r-reset'); if (rr) rr.onclick = () => { Object.assign(R, { status: 'all', area: '', ccf: '', wm: false }); document.getElementById('r-wm').checked = false; renderRadar(); };
   document.querySelectorAll('[data-ics]').forEach(b => b.onclick = () => ics(RV[+b.dataset.ics]));
-  document.querySelectorAll('[data-vp]').forEach(b => b.onclick = () => {
-    S.tab = 'curated'; S.cat = ''; S.type = ''; S.q = b.dataset.vp; $('#q').value = S.q; syncTabs(); update(); $('#papers').scrollIntoView(); });
   $('#r-note').innerHTML = t('note')(CONF.synced || '–', CONF.source || 'https://github.com/ccfddl/ccf-deadlines');
   // ticker
   const items = open.slice(0, 10).map(v => `<span class="tk-item ${urg(v.next.utc)}">${ccfBadge(v.ccf)}<b>${esc(v.title)} ${v.next.year}</b>${cdHtml(v.next.utc)}</span>`).join('');

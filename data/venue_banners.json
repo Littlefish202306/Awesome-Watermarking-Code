@@ -1,0 +1,180 @@
+{
+  "ACL": {
+    "image": "assets/venues/acl.jpg",
+    "source_url": "https://2027.aclweb.org/assets/images/inari.jpg",
+    "page_url": "https://2027.aclweb.org/",
+    "origin": "official",
+    "size": "1440x717"
+  },
+  "IJCAI": {
+    "image": "assets/venues/ijcai.jpg",
+    "source_url": "https://2026.ijcai.org/wp-content/uploads/2025/09/bremen.webp",
+    "page_url": "https://2026.ijcai.org/",
+    "origin": "official",
+    "size": "1440x596"
+  },
+  "ICME": {
+    "image": "assets/venues/icme.jpg",
+    "source_url": "https://confcats-siteplex.s3.amazonaws.com/icme/glide-cache/http/icme/images/dreamstime_l_33871187.jpg/d640570424ec4b1433573bc0e13f84cc/dreamstime_l_33871187.jpg",
+    "page_url": "https://2027.ieeeicme.org/",
+    "origin": "official",
+    "size": "1024x682"
+  },
+  "CCS": {
+    "image": "assets/venues/ccs.jpg",
+    "source_url": "https://www.sigsac.org/ccs/CCS2026/img/1143.jpg",
+    "page_url": "https://www.sigsac.org/ccs/CCS2026/",
+    "origin": "official",
+    "size": "800x533"
+  },
+  "ICML": {
+    "image": "assets/venues/icml.jpg",
+    "source_url": "https://icml.cc/static/core/img/rio_de_janeiro_icml_2027.jpg",
+    "page_url": "https://icml.cc/Conferences/2027",
+    "origin": "official",
+    "size": "1440x450"
+  },
+  "USENIX Security": {
+    "image": "assets/venues/usenix-security.jpg",
+    "source_url": "https://files.usenix.org/s3fs-public/sec26_banner_social_share_1200x630.png",
+    "page_url": "https://www.usenix.org/conference/usenixsecurity26",
+    "origin": "official",
+    "size": "1200x630"
+  },
+  "ICMR": {
+    "image": "assets/venues/icmr.jpg",
+    "source_url": "https://www.icmr2027.org/media/og-image.jpg",
+    "page_url": "https://www.icmr2027.org/",
+    "origin": "official",
+    "size": "1200x630"
+  },
+  "InterSpeech": {
+    "image": "assets/venues/interspeech.jpg",
+    "source_url": "https://interspeech2027.org/assets/images/luz_fullhd.jpg",
+    "page_url": "https://interspeech2027.org/",
+    "origin": "official",
+    "size": "1440x466"
+  },
+  "ICCV": {
+    "image": "assets/venues/iccv.jpg",
+    "source_url": "https://media.eventhosts.cc/Conferences/ICCV2027/hong-kong-convention-and-exhibition-centre.jpg",
+    "page_url": "https://iccv.thecvf.com/Conferences/2027",
+    "origin": "official",
+    "size": "900x600"
+  },
+  "PRCV": {
+    "image": "assets/venues/prcv.jpg",
+    "source_url": "https://www.prcv.cn/static/prcv/assets/cover.dcddd9256ae6.webp",
+    "page_url": "https://www.prcv.cn/",
+    "origin": "official",
+    "size": "1440x450"
+  },
+  "ICLR": {
+    "image": "assets/venues/iclr.jpg",
+    "source_url": "https://media.iclr.cc/Conferences/ICLR2027/venue-hero.jpg",
+    "page_url": "https://iclr.cc/Conferences/2027",
+    "origin": "official",
+    "size": "1000x667"
+  },
+  "NeurIPS": {
+    "image": "assets/venues/neurips.jpg",
+    "source_url": "https://neurips.cc/static/core/img/sydney_hero.jpg",
+    "page_url": "https://neurips.cc/Conferences/2026",
+    "origin": "official",
+    "size": "1440x743"
+  },
+  "CVPR": {
+    "image": "assets/venues/cvpr.jpg",
+    "source_url": "https://media.eventhosts.cc/Conferences/CVPR2027/img/cvpr-2027-hero.jpg",
+    "page_url": "https://cvpr.thecvf.com/Conferences/2027",
+    "origin": "official",
+    "size": "1440x765"
+  },
+  "ECCV": {
+    "image": "assets/venues/eccv.jpg",
+    "source_url": "https://media.eventhosts.cc/Conferences/ECCV2024/img/milan.jpg",
+    "page_url": "https://eccv.ecva.net/Conferences/2024",
+    "origin": "official",
+    "size": "800x290"
+  },
+  "NAACL": {
+    "image": "assets/venues/naacl.jpg",
+    "source_url": "https://2027.naacl.org/assets/images/sf.jpg",
+    "page_url": "https://2027.naacl.org/",
+    "origin": "official",
+    "size": "1440x570"
+  },
+  "AAAI": {
+    "image": "assets/venues/aaai.jpg",
+    "source_url": "https://aaai.org/wp-content/uploads/2026/03/montreal-river-sunset-with-city-lights-urban-buildings-scaled.jpg",
+    "page_url": "https://aaai.org/conference/aaai/aaai-27/",
+    "origin": "official",
+    "size": "1440x961"
+  },
+  "WACV": {
+    "image": "assets/venues/wacv.jpg",
+    "source_url": "https://media.eventhosts.cc/Conferences/WACV2027/wacv27-hero.jpg",
+    "page_url": "https://wacv.thecvf.com/",
+    "origin": "official",
+    "size": "800x498"
+  },
+  "NDSS": {
+    "image": "assets/venues/ndss.jpg",
+    "source_url": "https://www.ndss-symposium.org/wp-content/uploads/WJH_7428.jpg",
+    "page_url": "https://www.ndss-symposium.org/ndss2027/",
+    "origin": "official",
+    "size": "1000x563"
+  },
+  "SATML": {
+    "image": "assets/venues/satml.jpg",
+    "source_url": "https://satml.org//images/header/header.jpg",
+    "page_url": "https://satml.org/",
+    "origin": "official",
+    "size": "1440x961"
+  },
+  "WIFS": {
+    "image": "assets/venues/wifs.jpg",
+    "source_url": "https://signalprocessingsociety.org/sites/default/files/styles/cke_media_resize_xl/public/2025-09/Homepage-Banner-Image.jpg?itok=97Dd_G57",
+    "page_url": "https://signalprocessingsociety.org/",
+    "origin": "official",
+    "size": "1200x750"
+  },
+  "CICAI": {
+    "image": "assets/venues/cicai.jpg",
+    "source_url": "https://cmsfiles.zhongkefu.com.cn/meetcmsrengongzhineng/upload/202603/30690-1774749984.png",
+    "page_url": "https://cicai.caai.cn/index.html",
+    "origin": "official",
+    "size": "1440x457"
+  },
+  "NCMMSC": {
+    "image": "assets/venues/ncmmsc.jpg",
+    "source_url": "https://www.ncmmsc.org.cn/UploadFile/202433110257.JPG",
+    "page_url": "https://www.ncmmsc.org.cn/",
+    "origin": "official",
+    "size": "854x653"
+  },
+  "ACM MM": {
+    "image": "assets/venues/iccv.jpg",
+    "source_url": "https://media.eventhosts.cc/Conferences/ICCV2027/hong-kong-convention-and-exhibition-centre.jpg",
+    "page_url": "https://iccv.thecvf.com/Conferences/2027",
+    "origin": "host_city_official",
+    "size": "900x600",
+    "note": "Hong Kong (ACM MM 2027 host city)"
+  },
+  "S&P": {
+    "image": "assets/venues/aaai.jpg",
+    "source_url": "https://aaai.org/wp-content/uploads/2026/03/montreal-river-sunset-with-city-lights-urban-buildings-scaled.jpg",
+    "page_url": "https://aaai.org/conference/aaai/aaai-27/",
+    "origin": "host_city_official",
+    "size": "1440x961",
+    "note": "Montreal (IEEE S&P 2027 host city)"
+  },
+  "ICIP": {
+    "image": "assets/venues/icmr.jpg",
+    "source_url": "https://www.icmr2027.org/media/og-image.jpg",
+    "page_url": "https://www.icmr2027.org/",
+    "origin": "host_city_official",
+    "size": "1200x630",
+    "note": "Singapore (ICIP 2027 host city)"
+  }
+}
