@@ -12,6 +12,9 @@ const T = {
     heroHint: 'Move your cursor — the hidden watermark appears. Click to send a ripple.',
     cPapers: 'Curated papers', cRepos: 'Code repositories', cStars: 'GitHub stars indexed', cTracked: 'New papers tracked', cVideos: 'Videos',
     startE: 'Start here', startT: 'Reproduce faster with unified codebases', startD: "Don't re-implement baselines. These toolkits already cover most published methods.",
+    reproT: 'Unified Modality Repro Suites (ModelScope / Hugging Face)',
+    reproD: 'Fair side-by-side comparison within the same carrier (Image, Audio, 3D) — one Docker/Python interface with ModelScope (China) & Hugging Face weight mirrors.',
+    reproBtn: 'Copy server command', reproCode: 'Browse suite', reproCopied: 'Repro command copied', sitePv: 'Views', siteUv: 'Visitors', demoLbl: 'Demo', weightsCn: 'ModelScope', reproLbl: 'Repro',
     landE: 'Landscape', landT: 'Eight modalities, one map', landD: 'Hover to reveal the hidden watermark; click a modality to explore its papers.',
     trendT: 'Papers with code per year', trendS: 'curated + auto-tracked', topT: 'Most-starred repositories',
     labE: 'Watermark Lab', labT: 'Feel how a watermark works', labD: 'Classic demos & a binomial significance calculator, running entirely in your browser. Nothing is uploaded.',
@@ -49,6 +52,9 @@ const T = {
     heroHint: '移动鼠标 —— 隐藏的水印会显现出来；点击可激起涟漪。',
     cPapers: '精选论文', cRepos: '代码仓库', cStars: '累计 GitHub Star', cTracked: '最新追踪论文', cVideos: '讲解视频',
     startE: '快速开始', startT: '用统一代码库，更快复现', startD: '不要重复造轮子 —— 这些工具包已覆盖大多数已发表方法。',
+    reproT: '按载体统一复现套件（支持 ModelScope 魔搭 / Hugging Face）',
+    reproD: '同载体横向对比（图像 / 音频 / 3D）：统一 Docker 环境、标准攻击集与评测指标，支持魔搭国内高速下载与 Hugging Face 双平台同步。',
+    reproBtn: '复制服务器复现命令', reproCode: '查看套件源码', reproCopied: '已复制复现命令', sitePv: '总访问', siteUv: '访客', demoLbl: '在线试玩', weightsCn: '魔搭权重', reproLbl: '一键复现',
     landE: '研究全景', landT: '八大模态，一图尽览', landD: '鼠标悬停可显出隐藏水印；点击模态查看对应论文。',
     trendT: '每年带代码的论文数', trendS: '精选 + 自动追踪', topT: 'Star 最多的代码仓库',
     labE: '水印实验室', labT: '亲手感受水印如何工作', labD: '经典水印交互演示 + 统计显著性计算器，完全在浏览器本地运行，不上传任何数据。',
@@ -89,6 +95,23 @@ const TOOLKITS = [
   { repo: 'dnn-security/Watermark-Robustness-Toolbox', mod: 'model_data', en: 'DNN model watermarks and many removal attacks under one framework.', zh: '模型水印与多种去除攻击的统一框架。' },
   { repo: 'NarcissusEx/GuardSplat', mod: '3d', en: 'Efficient, robust 3D Gaussian Splatting watermarking (CVPR 2025) — a strong 3DGS baseline.', zh: '高效鲁棒的 3D 高斯水印（CVPR 2025），3DGS 方向的强基线。' },
 ];
+const REPRO_SUITES = [
+  { id: 'image', mod: 'image', title_zh: '图像水印统一对比套件', title_en: 'Unified Image Watermark Suite',
+    methods: ['HiDDeN', 'StegaStamp (PyTorch)', 'MBRS', 'TrustMark', 'WAM'],
+    desc_zh: '解决 TF 1.x / 老版 PyTorch 环境冲突，统一 JPEG、裁剪、噪声、模糊攻击与 PSNR / SSIM / Bit-Acc / p-value 评测，自带 Gradio 创空间 Demo。',
+    desc_en: 'Unified CUDA 12 / PyTorch environment with standardized JPEG, crop, noise, blur attacks, PSNR/SSIM/Bit-Acc/p-value metrics, and a Gradio Space app.',
+    cmd: 'git clone https://github.com/Littlefish202306/Awesome-Watermarking-Code.git\ncd Awesome-Watermarking-Code/repro/image\n# 国内推荐 ModelScope 镜像；海外可换 --mirror hf\npython run_benchmark.py --methods hidden,stegastamp,mbrs,trustmark --mirror modelscope --input ./samples --out ./results' },
+  { id: 'audio', mod: 'audio', title_zh: '音频水印统一对比套件', title_en: 'Unified Audio Watermark Suite',
+    methods: ['AudioSeal', 'WavMark', 'SilentCipher'],
+    desc_zh: '统一 16kHz/24kHz 音频载入、加噪、重采样、低通滤波、变速与有损压缩攻击，输出 SNR、比特准确率与显著性 p-value 对比表。',
+    desc_en: 'Unified 16kHz/24kHz audio loader with noise, resampling, lowpass, speed perturbation, and compression attacks + SNR / Bit-Acc / p-value table.',
+    cmd: 'git clone https://github.com/Littlefish202306/Awesome-Watermarking-Code.git\ncd Awesome-Watermarking-Code/repro/audio\npython run_benchmark.py --methods audioseal,wavmark --mirror modelscope --input ./samples --out ./results' },
+  { id: '3d', mod: '3d', title_zh: '3D（3DGS / Mesh）统一对比套件', title_en: 'Unified 3D (3DGS / Mesh) Suite',
+    methods: ['GuardSplat', 'GaussianMarker', 'WaterSplatting', 'Mesh-WM'],
+    desc_zh: '针对 3D Gaussian Splatting 与网格载体，统一高斯剪枝、点云加噪、量化、视角渲染攻击，一键导出 PSNR / SSIM / Bit-Acc 对比表。',
+    desc_en: 'Unified 3DGS & Mesh benchmark covering Gaussian pruning, vertex/attribute noise, quantization, and multi-view rendering metrics.',
+    cmd: 'git clone https://github.com/Littlefish202306/Awesome-Watermarking-Code.git\ncd Awesome-Watermarking-Code/repro/3d\npython run_benchmark.py --methods guardsplat,gaussianmarker --mirror modelscope --input ./samples --out ./results' },
+];
 const PALETTE = { llm_text: '#22d3ee', image: '#818cf8', generative: '#e879f9', audio: '#34d399', video: '#fbbf24', '3d': '#fb7185', model_data: '#60a5fa', other: '#94a3b8' };
 
 const t = k => T[S.lang][k];
@@ -127,6 +150,26 @@ function renderToolkits() {
     <div class="tk-top"><img src="${avatar(k.repo)}" alt="" loading="lazy"><div><div class="tk-name">${esc(k.repo.split('/')[1])}</div><div class="tk-owner">${esc(k.repo.split('/')[0])}</div></div></div>
     <p>${esc(k[S.lang])}</p>
     <div class="tk-foot"><span class="mod">${ic(k.mod)}${esc(catLabel(k.mod))}</span>${starHtml(starsOf(k.repo) || 0)}</div></a>`).join('');
+  const rs = $('#repro-suites');
+  if (rs) {
+    const lang = S.lang === 'zh' ? 'zh' : 'en';
+    const baseRepo = DATA.repo && !DATA.repo.startsWith('YOUR_GITHUB_ID') ? `https://github.com/${DATA.repo}` : 'https://github.com/Littlefish202306/Awesome-Watermarking-Code';
+    rs.innerHTML = REPRO_SUITES.map((s, i) => `<article class="repro-card spot reveal" style="--cc:${PALETTE[s.mod]};--d:${i * 45}ms">
+      <div class="repro-top"><span class="cat-l">${ic(s.mod)}${esc(catLabel(s.mod))}</span><span class="badge repro live">ModelScope · HF</span></div>
+      <h4>${esc(s['title_' + lang])}</h4>
+      <p class="lab-sum">${esc(s['desc_' + lang])}</p>
+      <div class="badges">${s.methods.map(m => `<span class="badge">${esc(m)}</span>`).join('')}</div>
+      <div class="actions sc-actions">
+        <button class="code" data-repro-idx="${i}">${ic('quote')}<span>${t('reproBtn')}</span></button>
+        <a href="${esc(baseRepo)}/tree/main/repro/${esc(s.id)}" target="_blank" rel="noopener">${ic('github')}<span>${t('reproCode')}</span></a>
+      </div>
+    </article>`).join('');
+    rs.querySelectorAll('[data-repro-idx]').forEach(b => b.onclick = () => {
+      const s = REPRO_SUITES[+b.dataset.reproIdx];
+      navigator.clipboard?.writeText(s.cmd).then(() => toast('✓ ' + t('reproCopied')), () => {});
+      openModal(`<pre>${esc(s.cmd)}</pre>`);
+    });
+  }
 }
 function renderCats() {
   const all = DATA.papers.concat(TRACKED.papers), keys = Object.keys(DATA.categories);
@@ -255,9 +298,11 @@ function card(p, i) {
       ${pushed ? `<span class="badge repro ${isRecent(p.pushed_at) ? 'live' : ''}">${t('activeLbl')} ${esc(pushed)}</span>` : ''}</div>
     ${tags ? `<div class="tags">${tags}</div>` : ''}
     ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
-    <div class="actions"><a class="code" href="${esc(p.code)}" target="_blank" rel="noopener" title="${esc(p.repo || '')}">${ic('github')}<span>${esc(p.repo || t('code'))}</span></a>
+    <div class="actions sc-actions"><a class="code" href="${esc(p.code)}" target="_blank" rel="noopener" title="${esc(p.repo || '')}">${ic('github')}<span>${esc(p.repo || t('code'))}</span></a>
       ${paperUrl ? `<a href="${esc(paperUrl)}" target="_blank" rel="noopener">${ic('paper')}${t('paper')}</a>` : ''}
       ${p.weights ? `<a href="${esc(p.weights)}" target="_blank" rel="noopener">${ic('weights')}${t('weights')}</a>` : ''}
+      ${p.weights_cn ? `<a href="${esc(p.weights_cn)}" target="_blank" rel="noopener">${ic('weights')}${t('weightsCn')}</a>` : ''}
+      ${p.demo ? `<a class="scholar-btn" href="${esc(p.demo)}" target="_blank" rel="noopener">${ic('play')}${t('demoLbl')}</a>` : ''}
       <button data-bib="${i}">${ic('quote')}${t('bib')}</button>
       <button class="sel-btn ${sel ? 'on' : ''}" data-sel="${i}">${ic('check')}${sel ? t('citeAdded') : t('citeAdd')}</button></div>
   </article>`;

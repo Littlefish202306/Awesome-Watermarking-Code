@@ -94,6 +94,13 @@
         <p data-i18n="startD">Don't re-implement baselines. These toolkits already cover most published methods.</p>
       </div>
       <div class="grid toolkits" id="toolkits"></div>
+      <div class="repro-head">
+        <div>
+          <h3 data-i18n="reproT">Unified Modality Repro Suites (ModelScope / Hugging Face)</h3>
+          <p class="small" data-i18n="reproD">Compare same-carrier baselines (Image, Audio, 3D) in one environment — download weights via ModelScope (China) or Hugging Face and run standardized attack benchmarks on your server.</p>
+        </div>
+      </div>
+      <div class="grid repro-grid" id="repro-suites"></div>
     </div>
   </section>
 
@@ -399,6 +406,7 @@
       <a id="gh2" href="#" target="_blank" rel="noopener"><svg class="i"><use href="#i-github"/></svg>GitHub</a>
       <a href="#papers" data-i18n="navPapers">Papers</a>
       <a href="#lab" data-i18n="navLab">Live Lab</a>
+      <span class="visit-pill" title="Site traffic via Vercount"><span data-i18n="sitePv">Views</span> <b id="busuanzi_value_site_pv">–</b> · <span data-i18n="siteUv">Visitors</span> <b id="busuanzi_value_site_uv">–</b></span>
       <span class="muted small" id="updated"></span>
     </div>
   </div>
@@ -409,5 +417,6 @@
 <script src="app.js"></script>
 <script src="radar.js"></script>
 <script src="community.js"></script>
+<script defer src="https://events.vercount.one/js"></script>
 </body>
 </html>

@@ -433,7 +433,8 @@ def main() -> None:
             "category": p["category"], "type": p["type"], "paper": paper_url(p), "arxiv": p.get("arxiv"),
             "code": p["code"], "repo": slug, "official": p.get("official", True),
             "framework": p.get("framework", ""), "tags": p.get("tags", []), "note": p.get("note", ""),
-            "weights": p.get("weights"), "authors": am.get("authors", []), "date": am.get("published", ""),
+            "weights": p.get("weights"), "weights_cn": p.get("weights_cn"), "demo": p.get("demo"), "repro": p.get("repro"),
+            "authors": am.get("authors", []), "date": am.get("published", ""),
             "stars": rm.get("stars"), "pushed_at": rm.get("pushed_at"), "license": rm.get("license"),
             "archived": rm.get("archived"),
         })

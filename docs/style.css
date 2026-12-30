@@ -475,3 +475,17 @@ input[type=checkbox] { accent-color: var(--c2); width: 15px; height: 15px; }
 .pub-c { color: var(--muted); display: inline-flex; align-items: center; } .pub-c:hover { color: var(--c1); }
 .pub-c .i { width: 13px; height: 13px; }
 
+/* ---------- unified modality repro suites & visit counter ---------- */
+.repro-head { margin: 34px 0 14px; }
+.repro-head h3 { margin: 0 0 6px; font-size: 18px; font-weight: 680; letter-spacing: -.01em; }
+.repro-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 960px) { .repro-grid { grid-template-columns: 1fr; } }
+.repro-card { display: flex; flex-direction: column; padding: 20px 20px 18px; transition: transform .3s cubic-bezier(.2,.8,.2,1), background .3s; }
+.repro-card:hover { transform: translateY(-2px); background: var(--card-h); }
+.repro-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
+.repro-top .cat-l { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--cc); font-weight: 650; }
+.repro-top .cat-l .i { width: 15px; height: 15px; }
+.repro-card h4 { margin: 0; font-size: 16px; font-weight: 650; line-height: 1.35; }
+.visit-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); padding: 4px 10px; border-radius: 999px; border: 1px solid var(--line); background: rgba(255,255,255,.03); font-variant-numeric: tabular-nums; }
+.visit-pill b { color: var(--c1); font-weight: 650; }
+
