@@ -138,3 +138,19 @@ entries:
   framework: PyTorch
   type: Toolkit / benchmark
   tags: [benchmark]
+- title: 'LampMark: Proactive Deepfake Detection via Training-Free Landmark Perceptual Watermarks'
+  arxiv: '2411.17209'
+  venue: ACM MM
+  year: 2024
+  code: https://github.com/wangty1/LampMark
+  framework: PyTorch
+  type: Proactive forensics
+  tags: [deepfake, training-free, landmark, 隐者联盟]
+- title: 'Watermark Vaccine: Adversarial Attacks to Prevent Watermark Removal'
+  arxiv: '2207.08178'
+  venue: ECCV
+  year: 2022
+  code: https://github.com/thinwayliu/Watermark-Vaccine
+  framework: PyTorch
+  type: Proactive forensics
+  tags: [watermark protection, adversarial, 隐者联盟]

@@ -112,3 +112,11 @@ entries:
   framework: PyTorch
   type: Fingerprinting
   tags: [LLM fingerprint, training-free]
+- title: Unambiguous and High-Fidelity Backdoor Watermarking for Deep Neural Networks
+  paper: https://doi.org/10.1109/TNNLS.2023.3250210
+  venue: IEEE TNNLS
+  year: 2023
+  code: https://github.com/ghua-ac/DNN_Watermark
+  framework: PyTorch
+  type: Black-box (backdoor) watermark
+  tags: [backdoor, unambiguous, 隐者联盟]

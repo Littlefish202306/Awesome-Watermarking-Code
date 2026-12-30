@@ -298,3 +298,11 @@ entries:
   framework: PyTorch
   type: Toolkit / benchmark
   tags: [benchmark]
+- title: 'PromptCARE: Prompt Copyright Protection by Watermark Injection and Verification'
+  arxiv: '2308.02816'
+  venue: IEEE S&P
+  year: 2024
+  code: https://github.com/grasses/PromptCARE
+  framework: PyTorch
+  type: Prompt watermark
+  tags: [PromptCARE, prompt copyright, 隐者联盟]

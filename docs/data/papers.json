@@ -1199,6 +1199,32 @@
 "archived": false
 },
 {
+"title": "PromptCARE: Prompt Copyright Protection by Watermark Injection and Verification",
+"year": 2024,
+"venue": "IEEE S&P",
+"category": "llm_text",
+"type": "Prompt watermark",
+"paper": "https://arxiv.org/abs/2308.02816",
+"arxiv": "2308.02816",
+"code": "https://github.com/grasses/PromptCARE",
+"repo": "grasses/PromptCARE",
+"official": true,
+"framework": "PyTorch",
+"tags": [
+"PromptCARE",
+"prompt copyright",
+"隐者联盟"
+],
+"note": "",
+"weights": null,
+"authors": [],
+"date": "",
+"stars": null,
+"pushed_at": null,
+"license": null,
+"archived": null
+},
+{
 "title": "HiDDeN: Hiding Data With Deep Networks",
 "year": 2018,
 "venue": "ECCV",
@@ -1716,6 +1742,59 @@
 "pushed_at": "2024-09-15",
 "license": null,
 "archived": false
+},
+{
+"title": "LampMark: Proactive Deepfake Detection via Training-Free Landmark Perceptual Watermarks",
+"year": 2024,
+"venue": "ACM MM",
+"category": "image",
+"type": "Proactive forensics",
+"paper": "https://arxiv.org/abs/2411.17209",
+"arxiv": "2411.17209",
+"code": "https://github.com/wangty1/LampMark",
+"repo": "wangty1/LampMark",
+"official": true,
+"framework": "PyTorch",
+"tags": [
+"deepfake",
+"training-free",
+"landmark",
+"隐者联盟"
+],
+"note": "",
+"weights": null,
+"authors": [],
+"date": "",
+"stars": null,
+"pushed_at": null,
+"license": null,
+"archived": null
+},
+{
+"title": "Watermark Vaccine: Adversarial Attacks to Prevent Watermark Removal",
+"year": 2022,
+"venue": "ECCV",
+"category": "image",
+"type": "Proactive forensics",
+"paper": "https://arxiv.org/abs/2207.08178",
+"arxiv": "2207.08178",
+"code": "https://github.com/thinwayliu/Watermark-Vaccine",
+"repo": "thinwayliu/Watermark-Vaccine",
+"official": true,
+"framework": "PyTorch",
+"tags": [
+"watermark protection",
+"adversarial",
+"隐者联盟"
+],
+"note": "",
+"weights": null,
+"authors": [],
+"date": "",
+"stars": null,
+"pushed_at": null,
+"license": null,
+"archived": null
 },
 {
 "title": "Artificial Fingerprinting for Generative Models: Rooting Deepfake Attribution in Training Data",
@@ -2922,6 +3001,32 @@
 "pushed_at": "2025-06-17",
 "license": null,
 "archived": false
+},
+{
+"title": "Unambiguous and High-Fidelity Backdoor Watermarking for Deep Neural Networks",
+"year": 2023,
+"venue": "IEEE TNNLS",
+"category": "model_data",
+"type": "Black-box (backdoor) watermark",
+"paper": "https://doi.org/10.1109/TNNLS.2023.3250210",
+"arxiv": null,
+"code": "https://github.com/ghua-ac/DNN_Watermark",
+"repo": "ghua-ac/DNN_Watermark",
+"official": true,
+"framework": "PyTorch",
+"tags": [
+"backdoor",
+"unambiguous",
+"隐者联盟"
+],
+"note": "",
+"weights": null,
+"authors": [],
+"date": "",
+"stars": null,
+"pushed_at": null,
+"license": null,
+"archived": null
 },
 {
 "title": "StegaNeRF: Embedding Invisible Information within Neural Radiance Fields",

@@ -1,0 +1,1296 @@
+# Renowned Watermarking Research Groups & Scholars Hall of Fame (Domestic & International)
+# 国内外知名水印研究团队与学者名人堂
+# PRs welcome! Add or update entries (including homepage / scholar links & publications) and run `python scripts/build.py`.
+
+scholars:
+  # ==================== Domestic Scholars (China) ====================
+  - id: nenghai-yu
+    region: cn
+    name_zh: 俞能海
+    name_en: Nenghai Yu
+    org_zh: 中国科学技术大学 · 网络空间安全学院
+    org_en: University of Science and Technology of China (USTC)
+    role_zh: 教授、执行院长
+    role_en: Professor & Executive Dean
+    focus: [image, generative, llm_text, 3d, audio]
+    bio_zh: 国内信息隐藏与数字水印领域领军学者，长期引领物理鲁棒图像水印、AIGC 版权保护、大模型水印与多媒体取证研究。
+    bio_en: Leading Chinese scholar in information hiding and digital watermarking, pioneering physical-robust watermarking, AIGC copyright protection, and multimedia forensics.
+    keywords: ["Nenghai Yu", "USTC"]
+
+  - id: weiming-zhang
+    region: cn
+    name_zh: 张卫明
+    name_en: Weiming Zhang
+    org_zh: 中国科学技术大学 · 网络空间安全学院
+    org_en: University of Science and Technology of China (USTC)
+    role_zh: 教授、博导
+    role_en: Professor
+    focus: [image, generative, llm_text, 3d]
+    bio_zh: 信息隐藏、隐写编码与深度学习数字水印核心专家，在 MBRS、Gaussian Shading、TAG-WM、向量数据库水印等方向成果丰硕。
+    bio_en: Core expert in steganographic coding and deep watermarking, co-leading landmark works including MBRS, Gaussian Shading, TAG-WM, and vector database watermarking.
+    scholar: https://scholar.google.com/citations?user=eTCfl6cAAAAJ&hl=en
+    keywords: ["Weiming Zhang", "MBRS", "Gaussian Shading"]
+
+  - id: han-fang
+    region: cn
+    name_zh: 方涵
+    name_en: Han Fang
+    org_zh: 中国科学技术大学
+    org_en: University of Science and Technology of China (USTC)
+    role_zh: 青年学者 / 研究员
+    role_en: Researcher / Professor
+    focus: [image, generative, audio]
+    bio_zh: 专注跨媒介物理鲁棒（屏摄/打印拍照）水印、扩散模型生成水印与音频水印（DeAR、PIMoG、Gaussian Shading 系列）。
+    bio_en: Specializes in physical-channel (screen-shooting/print-camera) robust watermarking, diffusion watermarking, and audio watermarking (DeAR, PIMoG, Gaussian Shading).
+    keywords: ["Han Fang", "DeAR", "PIMoG"]
+
+  - id: kejiang-chen
+    region: cn
+    name_zh: 陈可江
+    name_en: Kejiang Chen
+    org_zh: 中国科学技术大学 · 网络空间安全学院
+    org_en: University of Science and Technology of China (USTC)
+    role_zh: 副研究员 / 副教授
+    role_en: Associate Professor
+    focus: [image, generative, llm_text]
+    bio_zh: 聚焦生成式 AI 水印、隐写术与主动取证（TAG-WM、LoT-Pass 等），持续在 CVPR、ICCV、ECCV、NeurIPS 发表前沿成果。
+    bio_en: Focuses on generative AI watermarking, steganography, and proactive forensics (TAG-WM, LoT-Pass), publishing regularly at CVPR, ICCV, ECCV, and NeurIPS.
+    homepage: http://home.ustc.edu.cn/~chenkj/
+    keywords: ["Kejiang Chen"]
+
+  - id: zehua-ma
+    region: cn
+    name_zh: 马泽华
+    name_en: Zehua Ma
+    org_zh: 中国科学技术大学
+    org_en: University of Science and Technology of China (USTC)
+    role_zh: 青年学者
+    role_en: Researcher
+    focus: [image, generative]
+    bio_zh: 专注物理鲁棒数字水印与生成式内容防篡改保护，在对称性抗几何失真水印与 AIGC 溯源方向有代表性工作。
+    bio_en: Works on geometric-distortion resilient watermarking and AIGC provenance protection.
+    homepage: https://mzh045.github.io/
+    keywords: ["Zehua Ma"]
+
+  - id: xinpeng-zhang
+    region: cn
+    name_zh: 张新鹏
+    name_en: Xinpeng Zhang
+    org_zh: 复旦大学 · 计算机科学技术学院（MAS 实验室）
+    org_en: Fudan University (MAS Lab)
+    role_zh: 教授、国家杰青
+    role_en: Professor
+    focus: [image, generative, video, model_data]
+    bio_zh: 国际知名信息隐藏与可逆数据隐藏权威学者，复旦大学多媒体安全实验室带头人，在图像/视频鲁棒水印与生成模型版权保护领域影响深远。
+    bio_en: Internationally renowned authority in information hiding and reversible data hiding; leads Fudan MAS Lab across robust image/video watermarking and generative model IP protection.
+    keywords: ["Xinpeng Zhang", "Fudan"]
+
+  - id: zhenxing-qian
+    region: cn
+    name_zh: 钱振兴
+    name_en: Zhenxing Qian
+    org_zh: 复旦大学 · 计算机科学技术学院（MAS 实验室）
+    org_en: Fudan University (MAS Lab)
+    role_zh: 教授、博导
+    role_en: Professor
+    focus: [image, generative, video, model_data]
+    bio_zh: 深耕多媒体内容安全、抗屏摄水印（ScreenMark/ScreenGuard）、扩散模型水印（Spherical Watermark/GenPTW）与模型版权保护。
+    bio_en: Active leader in multimedia security, screen-shooting watermarking (ScreenMark/ScreenGuard), diffusion watermarking (Spherical Watermark/GenPTW), and model IP protection.
+    scholar: https://scholar.google.com/citations?user=90AsMtQAAAAJ&hl=zh-CN
+    keywords: ["Zhenxing Qian", "Fudan"]
+
+  - id: xin-liao
+    region: cn
+    name_zh: 廖鑫
+    name_en: Xin Liao
+    org_zh: 湖南大学 · 信息科学与工程学院
+    org_en: Hunan University
+    role_zh: 教授、副院长
+    role_en: Professor & Vice Dean
+    focus: [image, video, generative]
+    bio_zh: 聚焦鲁棒数字水印、深度伪造主动取证与抗屏摄/录屏水印，代表作 SepMark 获 ACM MM 2023 Best Paper，高频发表于 IEEE TIFS/TCSVT/TMM。
+    bio_en: Focuses on robust watermarking, proactive deepfake forensics, and screen-shooting/camera-recording resilience; SepMark won ACM MM 2023 Best Paper.
+    homepage: https://xin-liao.github.io/
+    scholar: https://scholar.google.com/citations?user=mo49xkgAAAAJ&hl=en
+    github: https://github.com/xin-liao/xin-liao
+    keywords: ["Xin Liao", "SepMark"]
+
+  - id: xingjun-wang
+    region: cn
+    name_zh: 王兴军
+    name_en: Xingjun Wang
+    org_zh: 清华大学 / 清华大学深圳国际研究生院
+    org_en: Tsinghua University (SIGS)
+    role_zh: 教授 / 研究员
+    role_en: Professor
+    focus: [3d, image, llm_text]
+    bio_zh: 长期研究数字水印与多媒体信息安全，近期涵盖 3D Gaussian Splatting 频域水印（Se3DGSMark）、可变字体通用文本水印（BTW）及兴趣点鲁棒盲图像水印。
+    bio_en: Researches digital watermarking and multimedia security, spanning 3DGS frequency watermarking (Se3DGSMark), variable-font text watermarking (BTW), and blind image watermarking.
+    scholar: https://scholar.google.com/citations?user=4Gk6gSIAAAAJ&hl=en
+    keywords: ["Xingjun Wang"]
+
+  - id: xianfeng-zhao
+    region: cn
+    name_zh: 赵险峰
+    name_en: Xianfeng Zhao
+    org_zh: 中国科学院信息工程研究所（IIE, CAS）
+    org_en: Institute of Information Engineering, CAS
+    role_zh: 研究员、博导
+    role_en: Professor
+    focus: [image, video, generative]
+    bio_zh: 信息隐藏、鲁棒隐写与扩散模型潜空间水印专家，兼顾国家内容安全治理与多媒体隐式标识标准研究。
+    bio_en: Specialist in information hiding, robust JPEG/video steganography, latent-space diffusion watermarking, and national AIGC content provenance standards.
+    homepage: https://people.ucas.edu.cn/~xianfeng?language=en
+    dblp: https://dblp.org/pid/76/7010
+    keywords: ["Xianfeng Zhao", "IIE"]
+
+  - id: gongshen-liu
+    region: cn
+    name_zh: 刘功申
+    name_en: Gongshen Liu
+    org_zh: 上海交通大学 · 网络空间安全学院
+    org_en: Shanghai Jiao Tong University (SJTU)
+    role_zh: 教授、博导
+    role_en: Professor
+    focus: [llm_text, model_data]
+    bio_zh: 专注自然语言与大模型文本水印（跨语言一致水印 X-SIR、PLMmark、EmbTracker），在 ACL、AAAI 等顶会持续产出。
+    bio_en: Focuses on NLP and LLM watermarking including cross-lingual text watermarking (X-SIR), PLMmark, and embedding tracking (EmbTracker).
+    scholar: https://scholar.google.com/citations?user=r0FIQBAAAAAJ&hl=en
+    dblp: https://dblp.org/pid/02/2134
+    keywords: ["Gongshen Liu", "X-SIR"]
+
+  - id: run-wang
+    region: cn
+    name_zh: 汪润
+    name_en: Run Wang
+    org_zh: 武汉大学 · 国家网络安全学院
+    org_en: Wuhan University
+    role_zh: 副教授 / 研究员
+    role_en: Associate Professor
+    focus: [audio, image, generative, model_data]
+    bio_zh: 聚焦生成式 AI 音频/图像水印攻防（MarkNull、VocaLock、DIP-Watermark、StyleMark），在 USENIX Security、IEEE TIFS/TDSC 活跃发表。
+    bio_en: Active in generative audio/image watermarking and attacks (MarkNull, VocaLock, DIP-Watermark, StyleMark) at USENIX Security and IEEE TIFS/TDSC.
+    scholar: https://scholar.google.com/citations?user=LpuwwNUAAAAJ&hl=zh-CN
+    dblp: https://dblp.org/pid/95/8501-1
+    keywords: ["Run Wang", "Wuhan"]
+
+  - id: zhihua-xia
+    region: cn
+    name_zh: 夏志华
+    name_en: Zhihua Xia
+    org_zh: 南京信息工程大学 / 暨南大学
+    org_en: NUIST / Jinan University
+    role_zh: 教授、博导
+    role_en: Professor
+    focus: [image, generative, model_data]
+    bio_zh: 长期深耕鲁棒可逆水印、抗屏摄水印、扩散模型抗合谋指纹与深度神经网络版权保护，在 IEEE TPAMI/TIFS/TDSC/TMM 发表大量论文。
+    bio_en: Prolific researcher in robust reversible watermarking, screen-shooting resilience, anti-collusion diffusion fingerprinting, and DNN IP protection.
+    dblp: https://dblp.org/pid/94/8286
+    keywords: ["Zhihua Xia", "NUIST"]
+
+  # ==================== International Scholars ====================
+  - id: pierre-fernandez
+    region: intl
+    name_zh: Pierre Fernandez
+    name_en: Pierre Fernandez
+    org_zh: Meta FAIR
+    org_en: Meta FAIR
+    role_zh: Research Scientist
+    role_en: Research Scientist
+    focus: [generative, image, audio, video, llm_text]
+    bio_zh: 当代 AIGC 全模态水印核心推动者，主导或共同主导 Stable Signature、AudioSeal、Video Seal、WAM、DistSeal、TextSeal 及 LLM Radioactivity。
+    bio_en: "Key driving force behind modern multi-modal AI watermarking: Stable Signature, AudioSeal, Video Seal, WAM, DistSeal, TextSeal, and LLM Radioactivity."
+    homepage: https://pierrefdz.github.io/
+    scholar: https://scholar.google.com/citations?user=osCX1YQAAAAJ&hl=fr
+    github: https://github.com/facebookresearch/videoseal
+    keywords: ["Pierre Fernandez", "facebookresearch"]
+
+  - id: teddy-furon
+    region: intl
+    name_zh: Teddy Furon
+    name_en: Teddy Furon
+    org_zh: Inria Rennes
+    org_en: Inria Rennes
+    role_zh: Research Director
+    role_en: Research Director
+    focus: [image, generative, llm_text, audio, video]
+    bio_zh: 欧洲数字水印与信息安全泰斗级学者，横跨经典统计水印理论与现代生成模型水印（Three Bricks、Stable Signature、Radioactive Watermark）。
+    bio_en: Renowned European watermarking theorist bridging classical statistical detection theory with modern generative AI watermarking (Three Bricks, Stable Signature, Radioactivity).
+    scholar: https://scholar.google.com/citations?user=aLUbWzAAAAAJ&hl=zh-CN
+    keywords: ["Teddy Furon", "three_bricks"]
+
+  - id: tom-goldstein
+    region: intl
+    name_zh: Tom Goldstein
+    name_en: Tom Goldstein
+    org_zh: 马里兰大学（UMD）
+    org_en: University of Maryland (UMD)
+    role_zh: Professor
+    role_en: Professor
+    focus: [llm_text, generative, image]
+    bio_zh: 现代大模型与扩散模型水印开创者之一，其实验室提出的 KGW（ICML 2023 杰出论文）与 Tree-Ring（NeurIPS 2023）奠定了两大方向的核心范式。
+    bio_en: Co-pioneer of modern LLM and diffusion watermarking via KGW (ICML 2023 Outstanding Paper) and Tree-Ring Watermarks (NeurIPS 2023).
+    scholar: https://scholar.google.com/citations?user=KmSuVtgAAAAJ&hl=en
+    github: https://github.com/tomgoldstein
+    keywords: ["Tom Goldstein", "KGW", "Tree-Ring"]
+
+  - id: john-kirchenbauer
+    region: intl
+    name_zh: John Kirchenbauer
+    name_en: John Kirchenbauer
+    org_zh: 马里兰大学（UMD）
+    org_en: University of Maryland (UMD)
+    role_zh: Researcher
+    role_en: Researcher
+    focus: [llm_text]
+    bio_zh: 红绿表大模型文本水印（KGW）第一作者，系统研究了文本水印的可靠性、抗改写鲁棒性与统计检测边界。
+    bio_en: First author of the seminal KGW green/red-list LLM watermark and follow-up reliability analyses.
+    homepage: https://jwkirchenbauer.github.io/
+    scholar: https://scholar.google.com/citations?user=48GJrbsAAAAJ&hl=en
+    github: https://github.com/jwkirchenbauer/lm-watermarking
+    keywords: ["John Kirchenbauer", "lm-watermarking"]
+
+  - id: yuxin-wen
+    region: intl
+    name_zh: Yuxin Wen
+    name_en: Yuxin Wen
+    org_zh: 马里兰大学（UMD）
+    org_en: University of Maryland (UMD)
+    role_zh: Researcher
+    role_en: Researcher
+    focus: [generative, image]
+    bio_zh: 扩散模型初始噪声频域水印 Tree-Ring Watermarks 第一作者，开创了生成期潜空间水印范式。
+    bio_en: First author of Tree-Ring Watermarks, pioneering initial-noise frequency watermarking for diffusion models.
+    scholar: https://scholar.google.com/citations?user=oUYfjg0AAAAJ&hl=en
+    github: https://github.com/YuxinWenRick/tree-ring-watermark
+    keywords: ["Yuxin Wen", "Tree-Ring"]
+
+  - id: furong-huang
+    region: intl
+    name_zh: Furong Huang
+    name_en: Furong Huang
+    org_zh: 马里兰大学（UMD）
+    org_en: University of Maryland (UMD)
+    role_zh: Associate Professor
+    role_en: Associate Professor
+    focus: [image, generative, llm_text]
+    bio_zh: 主导 WAVES 图像水印鲁棒性综合评测基准与 NeurIPS 2024 Erasing the Invisible 竞赛，深入研究对抗改写与组合对抗训练。
+    bio_en: Leads the WAVES image watermark benchmark and NeurIPS 2024 Erasing the Invisible competition, advancing adversarial robustness and evaluation.
+    homepage: https://furong-huang.com/
+    scholar: https://scholar.google.com/citations?user=13yyuCcAAAAJ&hl=en
+    github: https://github.com/umd-huang-lab
+    keywords: ["Furong Huang", "WAVES"]
+
+  - id: soheil-feizi
+    region: intl
+    name_zh: Soheil Feizi
+    name_en: Soheil Feizi
+    org_zh: 马里兰大学（UMD）
+    org_en: University of Maryland (UMD)
+    role_zh: Associate Professor
+    role_en: Associate Professor
+    focus: [image, generative, llm_text]
+    bio_zh: 在 AI 生成文本检测理论极限、图像水印扩散净化/伪造攻击（ICLR 2024）及鲁棒性基准方面贡献卓著。
+    bio_en: Foundational contributor to theoretical detection limits of AI text and diffusion purification/spoofing attacks on image watermarks.
+    scholar: https://scholar.google.com/citations?user=lptAmrMAAAAJ&hl=en
+    github: https://github.com/sfeizi
+    keywords: ["Soheil Feizi", "watermark_robustness"]
+
+  - id: neil-gong
+    region: intl
+    name_zh: Neil Zhenqiang Gong
+    name_en: Neil Zhenqiang Gong
+    org_zh: 杜克大学（Duke University）
+    org_en: Duke University
+    role_zh: Associate Professor
+    role_en: Associate Professor
+    focus: [image, audio, video, generative, llm_text]
+    bio_zh: 水印攻防安全核心学者，代表作涵盖 WEvade（CCS）、可证明鲁棒图像水印（ECCV）、迁移移除攻击（ICLR）、AudioMarkBench 与 VideoMarkBench。
+    bio_en: "Leading researcher in adversarial watermarking security: WEvade (CCS), certified image watermarks (ECCV), transfer attacks (ICLR), AudioMarkBench, and VideoMarkBench."
+    homepage: https://people.duke.edu/~zg70/
+    scholar: https://scholar.google.com/citations?user=t6uCsYoAAAAJ&hl=en
+    keywords: ["Neil Zhenqiang Gong", "WEvade", "AudioMarkBench"]
+
+  - id: sven-gowal
+    region: intl
+    name_zh: Sven Gowal & SynthID Team
+    name_en: Sven Gowal & SynthID Team
+    org_zh: Google DeepMind
+    org_en: Google DeepMind
+    role_zh: Principal Scientist / Team
+    role_en: Principal Scientist / Team
+    focus: [llm_text, image, generative, audio, video]
+    bio_zh: 主导工业界首个全模态生产级水印系统 SynthID（文本、图像、音频、视频），在 Nature 2024 发表并开源 SynthID-Text。
+    bio_en: Spearheaded SynthID, the first production-scale multi-modal watermarking suite (text, image, audio, video), publishing SynthID-Text in Nature 2024.
+    homepage: https://deepmind.google/models/synthid/
+    scholar: https://scholar.google.com/citations?user=7wclGnQAAAAJ&hl=en
+    github: https://github.com/google-deepmind/synthid-text
+    keywords: ["SynthID", "google-deepmind"]
+
+  - id: martin-vechev
+    region: intl
+    name_zh: Martin Vechev
+    name_en: Martin Vechev
+    org_zh: 苏黎世联邦理工学院（ETH Zurich · SRI Lab）
+    org_en: ETH Zurich (SRI Lab)
+    role_zh: Professor
+    role_en: Professor
+    focus: [llm_text, generative, model_data]
+    bio_zh: ETH SRI 实验室负责人，带领团队在 LLM 水印窃取/伪造攻击、黑盒水印存在性检测、RAG 数据集推理（Ward）与扩散语言模型水印持续突破。
+    bio_en: Head of ETH SRI Lab, advancing LLM watermark stealing/spoofing, black-box presence detection, RAG dataset inference (Ward), and diffusion LM watermarking.
+    homepage: https://www.sri.inf.ethz.ch/research/watermarks
+    scholar: https://scholar.google.com/citations?user=aZ1Rh50AAAAJ&hl=en
+    keywords: ["Martin Vechev", "eth-sri"]
+
+  - id: nikola-jovanovic
+    region: intl
+    name_zh: Nikola Jovanović
+    name_en: Nikola Jovanović
+    org_zh: 苏黎世联邦理工学院（ETH Zurich · SRI Lab）
+    org_en: ETH Zurich (SRI Lab)
+    role_zh: Researcher
+    role_en: Researcher
+    focus: [llm_text, generative]
+    bio_zh: ETH SRI 水印安全核心作者，主导 Watermark Stealing（ICML 2024）、Black-Box Detection（ICLR 2025）、Ward 及开源 LLM 抗合并水印等系列研究。
+    bio_en: Lead author of ETH SRI's watermark security series including Watermark Stealing (ICML 2024), Black-Box Detection (ICLR 2025), and Ward.
+    scholar: https://scholar.google.com/citations?user=nE1czKQAAAAJ&hl=en
+    github: https://github.com/eth-sri/watermark-stealing
+    keywords: ["Nikola Jovanovic", "eth-sri"]
+
+  - id: mauro-barni
+    region: intl
+    name_zh: Mauro Barni
+    name_en: Mauro Barni
+    org_zh: 锡耶纳大学（University of Siena · VIPP Lab）
+    org_en: University of Siena (VIPP Lab)
+    role_zh: Professor, IEEE Fellow
+    role_en: Professor, IEEE Fellow
+    focus: [image, model_data, video]
+    bio_zh: 国际数字水印与多媒体取证领域奠基人之一，IEEE Signal Processing 权威专家，研究横跨经典信号处理水印与深度神经网络模型水印。
+    bio_en: Pioneer of digital watermarking and multimedia forensics (IEEE Fellow), bridging classical signal-processing watermarking theory and DNN watermarking.
+    homepage: https://clem.dii.unisi.it/~vipp/
+    scholar: https://scholar.google.com/citations?user=ntRScY8AAAAJ&hl=it
+    keywords: ["Mauro Barni"]
+
+  - id: benedetta-tondi
+    region: intl
+    name_zh: Benedetta Tondi
+    name_en: Benedetta Tondi
+    org_zh: 锡耶纳大学（University of Siena · VIPP Lab）
+    org_en: University of Siena (VIPP Lab)
+    role_zh: Associate Professor
+    role_en: Associate Professor
+    focus: [image, model_data, audio]
+    bio_zh: VIPP 实验室核心学者，在对抗多媒体取证、GAN/CycleGAN 水印与大容量鲁棒深度神经网络水印方向发表多项 IEEE TIFS/TDSC 顶刊工作。
+    bio_en: Core VIPP Lab scholar advancing adversarial multimedia forensics, GAN/CycleGAN watermarking, and large-payload DNN watermarking in IEEE TIFS/TDSC.
+    homepage: https://clem.dii.unisi.it/~vipp/btondi.html
+    scholar: https://scholar.google.com/citations?user=xpNEfq4AAAAJ&hl=it
+    keywords: ["Benedetta Tondi"]
+
+  - id: jessica-fridrich
+    region: intl
+    name_zh: Jessica Fridrich
+    name_en: Jessica Fridrich
+    org_zh: 宾厄姆顿大学（Binghamton University · DDE Lab）
+    org_en: Binghamton University (DDE Lab)
+    role_zh: Distinguished Professor, IEEE Fellow
+    role_en: Distinguished Professor, IEEE Fellow
+    focus: [image, other]
+    bio_zh: 数字隐写术、隐写分析（STC 编码）与相机指纹取证（PRNU）泰斗级学者，为信息隐藏领域奠定了核心信息论与统计检测基础。
+    bio_en: Foundational pioneer of steganography (Syndrome-Trellis Codes), steganalysis, and PRNU camera fingerprinting.
+    homepage: http://dde.binghamton.edu/fridrich/index.php
+    keywords: ["Jessica Fridrich"]
+
+  - id: scott-aaronson
+    region: intl
+    name_zh: Scott Aaronson
+    name_en: Scott Aaronson
+    org_zh: 得克萨斯大学奥斯汀分校（UT Austin）
+    org_en: University of Texas at Austin
+    role_zh: Professor
+    role_en: Professor
+    focus: [llm_text]
+    bio_zh: 提出基于伪随机采样的无失真（Distortion-Free）大模型文本水印理论框架，深刻影响了 EXP-edit、SynthID-Text 等生产级文本水印。
+    bio_en: Proposed the foundational cryptographic distortion-free LLM watermarking scheme via pseudo-random sampling, inspiring EXP-edit and SynthID-Text.
+    keywords: ["Scott Aaronson"]
+
+entries:
+  # ==================== Domestic (China) ====================
+  - id: ustc-wm
+    region: cn
+    kind: academic
+    org_zh: 中国科学技术大学（USTC）
+    org_en: University of Science and Technology of China (USTC)
+    name_zh: 信息隐藏与数字水印团队
+    name_en: Information Hiding & Digital Watermarking Group
+    leaders_zh: 俞能海、张卫明、方涵、陈可江、马泽华 等
+    leaders_en: Nenghai Yu, Weiming Zhang, Han Fang, Kejiang Chen, Zehua Ma, et al.
+    focus: [image, generative, llm_text, 3d, audio]
+    summary_zh: 国内数字水印与信息隐藏领域的标杆团队，长期深耕物理鲁棒（屏摄/打印）图像水印、AIGC 与扩散模型版权保护（Gaussian Shading 系列）、向量数据库水印及多模态内容安全。
+    summary_en: Leading Chinese research group in information hiding and watermarking, known for screen-shooting/print-robust watermarking, diffusion provenance (Gaussian Shading), vector DB watermarking, and multi-modal security.
+    homepage: http://home.ustc.edu.cn/~chenkj/
+    scholar: https://scholar.google.com/citations?user=eTCfl6cAAAAJ&hl=en
+    keywords: ["Weiming Zhang", "Nenghai Yu", "Han Fang", "USTC", "MBRS", "Gaussian Shading"]
+    publications:
+      - title: "LoT-Pass: Localized Tamper-Aware Watermarking"
+        venue: ECCV
+        year: 2026
+      - title: "VaRiA: Versatile and Robust Image Watermarking"
+        venue: IEEE TDSC
+        year: 2026
+      - title: "AuthSig: Authentic Signature Watermarking"
+        venue: AAAI
+        year: 2026
+      - title: "Q-Tag: Quantization-Aware Watermarking"
+        venue: arXiv
+        year: 2026
+        arxiv: "2602.23085"
+        url: https://arxiv.org/html/2602.23085v1
+      - title: "Vector Database Watermarking"
+        venue: NeurIPS
+        year: 2025
+        url: https://dblp.org/rec/conf/nips/RenFYQZY25
+      - title: "TAG-WM: Tamper-Aware Generative Image Watermarking via Diffusion Inversion Sensitivity"
+        venue: ICCV
+        year: 2025
+        arxiv: "2506.23484"
+        url: https://openaccess.thecvf.com/content/ICCV2025/html/Chen_TAG-WM_Tamper-Aware_Generative_Image_Watermarking_via_Diffusion_Inversion_Sensitivity_ICCV_2025_paper.html
+      - title: "Gaussian Shading++: Rethinking the Realistic Deployment of Performance-Lossless Diffusion Model Watermark"
+        venue: arXiv
+        year: 2025
+        arxiv: "2504.15026"
+        url: https://arxiv.org/html/2504.15026v1
+      - title: "RoPaSS: Robust Partial Screen-Shooting Watermarking"
+        venue: AAAI
+        year: 2025
+      - title: "Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models"
+        venue: CVPR
+        year: 2024
+        arxiv: "2404.04956"
+        url: https://cvpr.thecvf.com/virtual/2024/poster/29269
+      - title: "DeAR: A Deep-Learning-Based Audio Re-recording Resilient Watermarking"
+        venue: AAAI
+        year: 2023
+        url: https://dblp.org/rec/conf/aaai/Liu0FMZY23
+      - title: "PIMoG: An Effective Screen-Shooting Noise-Layer Simulation for Deep-Learning-Based Watermarking Network"
+        venue: ACM MM
+        year: 2022
+      - title: "MBRS: Enhancing Robustness of DNN-based Watermarking by Mini-Batch of Real and Simulated JPEG Compression"
+        venue: ACM MM
+        year: 2021
+        arxiv: "2108.08211"
+        url: https://arxiv.org/abs/2108.08211
+        code: https://github.com/jzyustc/MBRS
+      - title: "Deep Model Intellectual Property Protection via Deep Watermarking"
+        venue: IEEE TPAMI
+        year: 2021
+      - title: "Local Geometric Distortions Resilient Watermarking Scheme Based on Symmetry"
+        venue: IEEE TCSVT
+        year: 2021
+        arxiv: "2007.10240"
+        url: https://arxiv.org/abs/2007.10240
+
+  - id: fudan-wm
+    region: cn
+    kind: academic
+    org_zh: 复旦大学（Fudan University）
+    org_en: Fudan University
+    name_zh: 多媒体安全与信息隐藏实验室（MAS Lab）
+    name_en: Multimedia Security & Information Hiding Lab (MAS Lab)
+    leaders_zh: 张新鹏、钱振兴、李晟、彭万里 等
+    leaders_en: Xinpeng Zhang, Zhenxing Qian, Sheng Li, Wanli Peng, et al.
+    focus: [image, generative, model_data, video]
+    summary_zh: 国内信息隐藏、可逆数据隐藏与多媒体安全权威团队，近年来在深度学习图像/视频水印、抗屏摄水印与扩散模型版权保护方向持续产出顶刊与顶会成果。
+    summary_en: Premier Chinese group in information hiding and multimedia security, with foundational work on reversible data hiding, screen-shooting watermarking, and diffusion model IP protection.
+    scholar: https://scholar.google.com/citations?user=90AsMtQAAAAJ&hl=zh-CN
+    keywords: ["Xinpeng Zhang", "Zhenxing Qian", "Fudan"]
+    publications:
+      - title: "Spherical Watermark for Diffusion Models"
+        venue: ICLR
+        year: 2026
+        url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bb97e9a7c811904c9b01f51fde66edcf-Abstract-Conference.html
+      - title: "GenPTW: Generative Post-Training Watermarking"
+        venue: AAAI
+        year: 2026
+        arxiv: "2504.19567"
+        url: https://arxiv.org/abs/2504.19567
+      - title: "DNLMark: Deep Non-Local Watermarking"
+        venue: ICASSP
+        year: 2026
+      - title: "Sealing Text-to-Image Models with Signet"
+        venue: ICASSP
+        year: 2026
+      - title: "Watermarking One for All: A Robust Watermarking Scheme Against Partial Manipulation"
+        venue: CVPR
+        year: 2025
+        url: https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Watermarking_One_for_All_A_Robust_Watermarking_Scheme_Against_Partial_CVPR_2025_paper.html
+      - title: "DynMark: Dynamic Watermarking"
+        venue: ACM MM
+        year: 2025
+      - title: "ScreenMark: Screen-Shooting Resilient Watermarking"
+        venue: AAAI
+        year: 2025
+      - title: "ScreenGuard: Screen-Shooting Robust Watermarking"
+        venue: IEEE TMM
+        year: 2025
+      - title: "SyncGuard: Synchronization-Robust Watermarking"
+        venue: ECAI
+        year: 2025
+        arxiv: "2508.17121"
+        url: https://arxiv.org/abs/2508.17121
+      - title: "Adversarial Shallow Watermarking"
+        venue: arXiv
+        year: 2025
+        arxiv: "2504.19529"
+        url: https://arxiv.org/html/2504.19529v1
+      - title: "Steal My Artworks for Fine-tuning? A Watermarking Framework for Detecting Art Theft Mimicry in Text-to-Image Models"
+        venue: arXiv
+        year: 2023
+        arxiv: "2311.13619"
+        url: https://arxiv.org/abs/2311.13619
+      - title: "WRAP: Watermarking for Robust Attribution and Protection"
+        venue: ACM MM
+        year: 2023
+      - title: "DRAW: Defending Camera-Shooted RAW Against Image Manipulation"
+        venue: ICCV
+        year: 2023
+      - title: "Exploring Stable Coefficients on Joint Sub-bands for Robust Video Watermarking in DT CWT Domain"
+        venue: IEEE TCSVT
+        year: 2021
+
+  - id: hnu-wm
+    region: cn
+    kind: academic
+    org_zh: 湖南大学（Hunan University）
+    org_en: Hunan University
+    name_zh: 多媒体内容安全与隐写水印团队
+    name_en: Multimedia Content Security & Watermarking Group
+    leaders_zh: 廖鑫 等
+    leaders_en: Xin Liao, et al.
+    focus: [image, video, generative]
+    summary_zh: 聚焦鲁棒数字水印、抗屏摄/录屏水印、深度伪造主动取证与跨模态生成内容溯源，代表作 SepMark 获 ACM MM 2023 最佳论文奖。
+    summary_en: Focuses on robust digital watermarking, screen-shooting/camera-recording resilience, and proactive deepfake forensics; SepMark won ACM MM 2023 Best Paper.
+    homepage: https://xin-liao.github.io/
+    scholar: https://scholar.google.com/citations?user=mo49xkgAAAAJ&hl=en
+    github: https://github.com/xin-liao/xin-liao
+    keywords: ["Xin Liao", "SepMark", "Hunan"]
+    publications:
+      - title: "Instance-Level Multi-Watermark Embedding with Mask-gated Adapter against Partial Screen-shooting"
+        venue: IEEE TIFS
+        year: 2026
+      - title: "Local Conditional Watermarking for Geometrically Robust Deepfake Proactive Forensics"
+        venue: IEEE SPL
+        year: 2026
+      - title: "Robust Deep Video Watermarking Against Camera Recording Attacks"
+        venue: IEEE TCSVT
+        year: 2026
+      - title: "ReaguMark: Resilient Watermarking"
+        venue: IEEE TMM
+        year: 2026
+      - title: "DrawMark: Watermarking for Image Protection"
+        venue: ICASSP
+        year: 2026
+      - title: "NiMark: Neural Implicit Watermarking"
+        venue: arXiv
+        year: 2026
+        arxiv: "2601.11978"
+        url: https://arxiv.org/html/2601.11978v1
+      - title: "Versatile and Harmless Deepfake Proactive Forensics via Conditional Watermarking"
+        venue: Information Sciences
+        year: 2025
+      - title: "Sim-to-Real: Robust Screen-Shooting Watermarking"
+        venue: AAAI
+        year: 2025
+      - title: "Flexible Partial Screen-shooting Watermarking with Provable Robustness"
+        venue: IEEE TCSVT
+        year: 2025
+      - title: "WaveRecovery: Wavelet-Based Watermark Recovery"
+        venue: IEEE TCSVT
+        year: 2024
+      - title: "Screen-Shooting Resistant Watermarking with Grayscale Deviation Simulation"
+        venue: IEEE TMM
+        year: 2024
+      - title: "Are Watermarks Bugs for Deepfake Detectors? Rethinking Proactive Forensics"
+        venue: IJCAI
+        year: 2024
+        url: https://ijcai.org/proceedings/2024/673
+      - title: "SepMark: Deep Separable Watermarking for Unified Source Tracing and Deepfake Detection (Best Paper)"
+        venue: ACM MM
+        year: 2023
+        arxiv: "2305.06321"
+        code: https://github.com/sh1newu/SepMark
+      - title: "GIFMarking: Robust Watermarking for GIF Images"
+        venue: JVCIR
+        year: 2021
+
+  - id: thu-bpm
+    region: cn
+    kind: academic
+    org_zh: 清华大学（Tsinghua University）
+    org_en: Tsinghua University
+    name_zh: 软件学院 BPM 实验室（THU-BPM）
+    name_en: THU-BPM Watermarking & AI Security Group
+    leaders_zh: 闻立杰、刘艾韦、潘乐逸、胡旭明 等
+    leaders_en: Lijie Wen, Aiwei Liu, Leyi Pan, Xuming Hu, et al.
+    focus: [llm_text, generative]
+    summary_zh: 大模型与扩散模型水印开源基础设施的标杆团队，推出的 MarkLLM（EMNLP 2024）与 MarkDiffusion（JMLR 2026）已成为社区复现文本与扩散水印的事实标准工具包。
+    summary_en: Creators of MarkLLM (EMNLP 2024) and MarkDiffusion (JMLR 2026), the de facto open-source toolkits for LLM and diffusion watermarking, alongside SIR, UPV, EWD, and WaterSeeker.
+    github: https://github.com/THU-BPM
+    keywords: ["THU-BPM", "MarkLLM", "MarkDiffusion", "WaterSeeker", "Robust_Watermark"]
+    publications:
+      - title: "MarkDiffusion: An Open-Source Toolkit for Generative Watermarking of Latent Diffusion Models"
+        venue: JMLR
+        year: 2026
+        arxiv: "2509.10569"
+        url: https://www.jmlr.org/papers/v27/25-2553.html
+        code: https://github.com/THU-BPM/MarkDiffusion
+      - title: "Can LLM Watermarks Robustly Prevent Unauthorized Knowledge Distillation?"
+        venue: ACL
+        year: 2025
+        arxiv: "2502.11598"
+        url: https://aclanthology.org/2025.acl-long.648/
+        code: https://github.com/THU-BPM/Watermark-Radioactivity-Attack
+      - title: "WaterSeeker: Pioneering Efficient Detection of Watermarked Segments in Large Documents"
+        venue: NAACL Findings
+        year: 2025
+        arxiv: "2409.05112"
+        code: https://github.com/THU-BPM/WaterSeeker
+      - title: "Can Watermarked LLMs be Identified by Users via Crafted Prompts?"
+        venue: ICLR (Spotlight)
+        year: 2025
+      - title: "A Survey of Text Watermarking in the Era of Large Language Models"
+        venue: ACM CSUR
+        year: 2025
+      - title: "MarkLLM: An Open-Source Toolkit for LLM Watermarking"
+        venue: EMNLP Demo
+        year: 2024
+        arxiv: "2405.10051"
+        url: https://aclanthology.org/2024.emnlp-demo.7/
+        code: https://github.com/THU-BPM/MarkLLM
+      - title: "A Semantic Invariant Robust Watermark for Large Language Models (SIR)"
+        venue: ICLR
+        year: 2024
+        arxiv: "2310.06356"
+        url: https://arxiv.org/html/2310.06356v3
+        code: https://github.com/THU-BPM/Robust_Watermark
+      - title: "An Unforgeable Publicly Verifiable Watermark for Large Language Models (UPV)"
+        venue: ICLR
+        year: 2024
+        arxiv: "2307.16230"
+        url: https://arxiv.org/abs/2307.16230
+        code: https://github.com/THU-BPM/unforgeable_watermark
+      - title: "An Entropy-based Text Watermarking Detection Method (EWD)"
+        venue: ACL
+        year: 2024
+        arxiv: "2403.13485"
+        code: https://github.com/luyijian3/EWD
+
+  - id: thu-wang
+    region: cn
+    kind: academic
+    org_zh: 清华大学 / 清华深圳国际研究生院
+    org_en: Tsinghua University (SIGS)
+    name_zh: 王兴军教授多媒体安全与数字水印团队
+    name_en: Xingjun Wang Multimedia Security & Watermarking Group
+    leaders_zh: 王兴军 等
+    leaders_en: Xingjun Wang, et al.
+    focus: [3d, image, llm_text]
+    summary_zh: 独立于 THU-BPM 实验室，深耕数字水印、数字版权管理与多媒体内容安全，近期成果覆盖 3D Gaussian Splatting 频域水印（Se3DGSMark）、可变字体通用文本水印（BTW）及兴趣点鲁棒盲图像水印。
+    summary_en: Distinct from THU-BPM; focuses on digital watermarking, DRM, and multimedia security, including 3DGS frequency watermarking (Se3DGSMark), variable-font text watermarking (BTW), and interest-point blind image watermarking.
+    scholar: https://scholar.google.com/citations?user=4Gk6gSIAAAAJ&hl=en
+    keywords: ["Xingjun Wang", "Se3DGSMark"]
+    publications:
+      - title: "Se3DGSMark: Securing Frequency-Based Watermarking with Token Chunking for 3DGS"
+        venue: ICASSP
+        year: 2026
+      - title: "BTW: Boosting Generic Text Watermarking Generation via Variable Font Encoding"
+        venue: Preprint / Journal
+        year: 2025
+      - title: "Robust Blind Image Watermarking Based on Interest Points"
+        venue: Virtual Reality & Intelligent Hardware
+        year: 2024
+
+  - id: iie-cas-wm
+    region: cn
+    kind: academic
+    org_zh: 中国科学院信息工程研究所（IIE, CAS）
+    org_en: Institute of Information Engineering, CAS
+    name_zh: 信息内容安全与多媒体取证团队
+    name_en: Information Content Security & Multimedia Forensics
+    leaders_zh: 赵险峰、曹纭 等
+    leaders_en: Xianfeng Zhao, Yun Cao, et al.
+    focus: [image, audio, video, generative]
+    summary_zh: 面向国家内容安全与合规治理需求，在扩散模型潜空间水印、鲁棒图像/视频隐写与 AIGC 隐式标识标准制定及评测方面具有深厚积累。
+    summary_en: Deep expertise in latent-space diffusion watermarking, robust JPEG/video steganography, and national standards/evaluation for AIGC implicit labeling.
+    homepage: https://people.ucas.edu.cn/~xianfeng?language=en
+    dblp: https://dblp.org/pid/76/7010
+    keywords: ["Xianfeng Zhao", "IIE", "CAS"]
+    publications:
+      - title: "Robust Diffusion Watermarking via Latent-Space Rotation Synchrony"
+        venue: arXiv
+        year: 2026
+        arxiv: "2607.27551"
+        url: https://arxiv.org/html/2607.27551
+      - title: "StructMark: Structure-Aware Watermarking"
+        venue: arXiv
+        year: 2026
+        arxiv: "2603.09454"
+        url: https://arxiv.org/html/2603.09454
+      - title: "Errorless Robust JPEG Steganography Using Steganographic Polar Codes"
+        venue: arXiv
+        year: 2023
+        arxiv: "2306.15246"
+        url: https://arxiv.org/pdf/2306.15246
+      - title: "Adaptive QIM With Minimum Embedding Cost for Robust Video Steganography"
+        venue: IEEE TIFS
+        year: 2022
+      - title: "Improving the Robustness of JPEG Steganography"
+        venue: IEEE SPL
+        year: 2022
+
+  - id: sjtu-wm
+    region: cn
+    kind: academic
+    org_zh: 上海交通大学（SJTU）
+    org_en: Shanghai Jiao Tong University (SJTU)
+    name_zh: 多媒体安全与大模型水印团队
+    name_en: Multimedia Security & LLM Watermarking Group
+    leaders_zh: 刘功申、张卓胜、李生红 等
+    leaders_en: Gongshen Liu, Zhuosheng Zhang, Shenghong Li, et al.
+    focus: [llm_text, model_data, image]
+    summary_zh: 在大模型跨语言文本水印（X-SIR）、预训练模型水印（PLMmark）与 Embedding 追踪（EmbTracker）方向成果突出，频繁亮相 ACL、AAAI 等顶会。
+    summary_en: Active across cross-lingual LLM text watermarking (X-SIR), pretrained language model watermarking (PLMmark), and embedding tracking (EmbTracker).
+    scholar: https://scholar.google.com/citations?user=r0FIQBAAAAAJ&hl=en
+    dblp: https://dblp.org/pid/02/2134
+    keywords: ["Gongshen Liu", "X-SIR", "SJTU"]
+    publications:
+      - title: "EmbTracker: Tracking Embeddings for Model Provenance"
+        venue: arXiv
+        year: 2026
+        arxiv: "2603.12089"
+        url: https://dblp.org/rec/journals/corr/abs-2603-12089
+      - title: "Can Watermarks Survive Translation? On the Cross-lingual Consistency of Text Watermark for Large Language Models (X-SIR)"
+        venue: ACL
+        year: 2024
+        arxiv: "2402.14007"
+        url: https://arxiv.org/html/2402.14007v2
+        code: https://github.com/zwhe99/X-SIR
+      - title: "PLMmark: A Secure and Robust Black-Box Watermarking Framework for Pre-trained Language Models"
+        venue: AAAI
+        year: 2023
+
+  - id: whu-wm
+    region: cn
+    kind: academic
+    org_zh: 武汉大学（Wuhan University）
+    org_en: Wuhan University
+    name_zh: 国家网络安全学院多媒体安全与水印团队
+    name_en: School of Cyber Science & Engineering — Multimedia Security
+    leaders_zh: 王丽娜、汪润、任延珍 等（合作学者：叶登攀）
+    leaders_en: "Lina Wang, Run Wang, Yanzhen Ren, et al. (collab: Dengpan Ye)"
+    focus: [audio, image, generative, model_data]
+    summary_zh: 依托国家网络安全学院，聚焦音频/图像水印攻防、换脸主动取证与风格保护，近期在 USENIX Security 2026、IEEE TIFS、TDSC、TMM 发表多项重要工作。
+    summary_en: Researches audio/image watermarking attacks & defenses, proactive deepfake forensics, and style protection at USENIX Security, IEEE TIFS, TDSC, and TMM.
+    scholar: https://scholar.google.com/citations?user=LpuwwNUAAAAJ&hl=zh-CN
+    dblp: https://dblp.org/pid/95/8501-1
+    keywords: ["Run Wang", "Wuhan"]
+    publications:
+      - title: "MarkNull: Watermark Removal Attack"
+        venue: USENIX Security
+        year: 2026
+        url: https://www.usenix.org/conference/usenixsecurity26/technical-sessions
+      - title: "VocaLock: Proactive Voice Protection via Watermarking"
+        venue: IEEE TIFS
+        year: 2026
+      - title: "DIP-Watermark: Deep Image Prior Watermarking"
+        venue: IEEE TDSC
+        year: 2026
+        arxiv: "2404.14693"
+        url: https://dblp.org/rec/journals/tdsc/ZhangYXSLDST26
+      - title: "ErasableMask: Controllable Watermark Protection"
+        venue: IEEE TMM
+        year: 2026
+        arxiv: "2412.17038"
+      - title: "StyleMark: Style-Preserving Watermarking"
+        venue: arXiv
+        year: 2024
+        arxiv: "2412.07129"
+        url: https://arxiv.org/html/2412.07129v1
+
+  - id: nuist-wm
+    region: cn
+    kind: academic
+    org_zh: 南京信息工程大学（NUIST）
+    org_en: Nanjing University of Information Science & Technology
+    name_zh: 数字取证与鲁棒水印团队
+    name_en: Digital Forensics & Robust Watermarking Group
+    leaders_zh: 付章杰、孙星明、夏志华 等
+    leaders_en: Zhangjie Fu, Xingming Sun, Zhihua Xia, et al.
+    focus: [image, generative, model_data]
+    summary_zh: 在鲁棒可逆水印、抗屏摄水印、扩散模型抗合谋指纹与深度神经网络版权保护方向持续高产，注重跨平台传播与实际部署鲁棒性。
+    summary_en: Highly prolific across robust reversible watermarking, screen-shooting resilience, anti-collusion diffusion fingerprinting, and DNN IP protection.
+    dblp: https://dblp.org/pid/94/8286
+    keywords: ["Zhihua Xia", "NUIST"]
+    publications:
+      - title: "RShield: Robust Watermark Shielding"
+        venue: ACL Findings
+        year: 2026
+        url: https://dblp.org/rec/conf/acl/XiangZOXYZF26
+      - title: "Watermarking Deep Neural Networks With Invisible Trigger Pattern and Low-Weight Masking Strategy"
+        venue: IEEE TMM
+        year: 2026
+        url: https://dblp.org/rec/journals/tmm/GaoLSFXS26
+      - title: "Secure Distribution: Anti-collusion Watermarking via Spectral Weight Modulation in LDMs"
+        venue: Pattern Recognition
+        year: 2026
+        url: https://dblp.org/rec/journals/pr/DaiFHHX26
+      - title: "A Robust Dual-Pronged Proactive Defense Framework Against Deepfakes via Adversarial Semi-Fragile Watermarking"
+        venue: ESWA
+        year: 2026
+        url: https://dblp.org/rec/journals/eswa/YuanCZFXW26
+      - title: "A Robust Reversible Watermarking Scheme Using DC Prediction and Histogram Shifting"
+        venue: Signal Processing
+        year: 2026
+        url: https://dblp.org/rec/journals/sigpro/XiaoWFZ0X026
+      - title: "Zero-Knowledge Proof-Based IP Protection of Visual Large Models"
+        venue: IEEE TIFS
+        year: 2026
+        url: https://dblp.org/rec/journals/tifs/YuanCLZXF26
+      - title: "High-Fidelity Face Content Recovery via Tamper-Resilient Versatile Watermarking"
+        venue: arXiv
+        year: 2026
+        arxiv: "2603.23940"
+      - title: "Efficient, Robust, and Anti-Collusion Fingerprinting of Image Diffusion Models"
+        venue: IEEE TPAMI
+        year: 2025
+      - title: "ROIF: Screen-Shooting Watermarking Based on Reuse of Important Features"
+        venue: IEEE TCSVT
+        year: 2024
+      - title: "Secure Difference Contraction Watermarking for Static DNNs"
+        venue: IEEE TDSC
+        year: 2024
+
+  # ==================== International (Global & Industry) ====================
+  - id: meta-inria
+    region: intl
+    kind: industry
+    org_zh: Meta FAIR & Inria Rennes
+    org_en: Meta FAIR & Inria Rennes
+    name_zh: 生成式 AI 水印与溯源联合团队
+    name_en: Generative AI Watermarking & Provenance Team
+    leaders_zh: Pierre Fernandez, Teddy Furon, Matthijs Douze 等
+    leaders_en: Pierre Fernandez, Teddy Furon, Matthijs Douze, et al.
+    focus: [generative, image, audio, video, llm_text]
+    summary_zh: 当代 AIGC 水印最具影响力的产学联合团队，打造 Seal 全家桶（Stable Signature、AudioSeal、Video Seal、WAM、DistSeal、TextSeal）及 LLM 水印放射性等里程碑工作。
+    summary_en: "Most influential industry-academic team in modern AI watermarking: Stable Signature, AudioSeal, Video Seal, WAM, DistSeal, TextSeal, and LLM Radioactivity."
+    homepage: https://pierrefdz.github.io/
+    scholar: https://scholar.google.com/citations?user=osCX1YQAAAAJ&hl=fr
+    github: https://github.com/facebookresearch/videoseal
+    keywords: ["Pierre Fernandez", "Teddy Furon", "facebookresearch", "Stable Signature", "AudioSeal", "Video Seal"]
+    publications:
+      - title: "TextSeal2: Scaling Distortion-Free Text Watermarking"
+        venue: arXiv
+        year: 2026
+        arxiv: "2610.40613"
+        url: https://arxiv.org/pdf/2610.40613
+      - title: "TextSeal: Post-hoc and Generative Text Watermarking"
+        venue: NeurIPS
+        year: 2026
+        arxiv: "2605.12456"
+        url: https://arxiv.org/html/2605.12456v2
+        code: https://github.com/facebookresearch/textseal
+      - title: "DistSeal: Distilling Watermarks for Generative Models"
+        venue: arXiv
+        year: 2026
+        arxiv: "2601.16140"
+        url: https://arxiv.org/html/2601.16140v1
+        code: https://github.com/facebookresearch/distseal
+      - title: "Pixel Seal: High-Fidelity Pixel-Space Watermarking"
+        venue: arXiv
+        year: 2025
+        arxiv: "2512.16874"
+      - title: "ChunkySeal: Long-Context Watermarking"
+        venue: arXiv
+        year: 2025
+        arxiv: "2510.12812"
+      - title: "Watermark Anything with Localized Messages (WAM)"
+        venue: ICLR
+        year: 2025
+        arxiv: "2411.07231"
+        code: https://github.com/facebookresearch/watermark-anything
+      - title: "Detecting Benchmark Contamination Through Watermarking"
+        venue: arXiv
+        year: 2025
+        arxiv: "2502.17259"
+      - title: "Latent Watermarking of Audio Generative Models"
+        venue: ICASSP
+        year: 2025
+        arxiv: "2409.02915"
+      - title: "Video Seal: Open and Efficient Video Watermarking"
+        venue: arXiv
+        year: 2024
+        arxiv: "2412.09492"
+        code: https://github.com/facebookresearch/videoseal
+      - title: "Watermarking Makes Language Models Radioactive"
+        venue: NeurIPS
+        year: 2024
+        arxiv: "2402.14904"
+        code: https://github.com/facebookresearch/radioactive-watermark
+      - title: "AudioSeal: Proactive Detection of Voice Cloning with Localized Watermarking"
+        venue: ICML
+        year: 2024
+        arxiv: "2401.17264"
+        code: https://github.com/facebookresearch/audioseal
+      - title: "The Stable Signature: Rooting Watermarks in Latent Diffusion Models"
+        venue: ICCV
+        year: 2023
+        code: https://github.com/facebookresearch/stable_signature
+      - title: "Three Bricks to Consolidate Watermarks for Large Language Models"
+        venue: IEEE WIFS
+        year: 2023
+        arxiv: "2308.00113"
+        code: https://github.com/facebookresearch/three_bricks
+      - title: "Watermarking Images in Self-Supervised Latent Spaces (SSL Watermarking)"
+        venue: ICASSP
+        year: 2022
+        arxiv: "2112.09581"
+        code: https://github.com/facebookresearch/ssl_watermarking
+
+  - id: umd-goldstein
+    region: intl
+    kind: academic
+    org_zh: 马里兰大学（UMD）
+    org_en: University of Maryland (UMD)
+    name_zh: Tom Goldstein Lab
+    name_en: Tom Goldstein Lab
+    leaders_zh: Tom Goldstein, John Kirchenbauer, Yuxin Wen 等
+    leaders_en: Tom Goldstein, John Kirchenbauer, Yuxin Wen, et al.
+    focus: [llm_text, generative, image]
+    summary_zh: 现代大模型与扩散模型水印的开创性实验室，提出红绿表文本水印（KGW, ICML 2023 杰出论文）与 Tree-Ring 扩散模型水印（NeurIPS 2023），奠定了两个方向的核心范式。
+    summary_en: Pioneering lab behind KGW green/red-list LLM text watermarking (ICML 2023 Outstanding Paper) and Tree-Ring Watermarks for diffusion models (NeurIPS 2023).
+    homepage: https://jwkirchenbauer.github.io/
+    scholar: https://scholar.google.com/citations?user=KmSuVtgAAAAJ&hl=en
+    github: https://github.com/tomgoldstein
+    keywords: ["Tom Goldstein", "John Kirchenbauer", "Yuxin Wen", "Tree-Ring", "lm-watermarking"]
+    publications:
+      - title: "Can Watermarking Large Language Models Prevent Copyrighted Text Generation and Hide Training Data?"
+        venue: AAAI
+        year: 2025
+        arxiv: "2407.17417"
+      - title: "Erasing the Invisible: A Stress-Test Challenge for Image Watermarks"
+        venue: NeurIPS Competition
+        year: 2024
+      - title: "WAVES: Benchmarking the Robustness of Image Watermarks"
+        venue: ICML
+        year: 2024
+        arxiv: "2401.08573"
+        code: https://github.com/umd-huang-lab/WAVES
+      - title: "On the Reliability of Watermarks for Large Language Models"
+        venue: ICLR
+        year: 2024
+        arxiv: "2306.04634"
+        code: https://github.com/jwkirchenbauer/lm-watermarking
+      - title: "Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust"
+        venue: NeurIPS
+        year: 2023
+        arxiv: "2305.20030"
+        code: https://github.com/YuxinWenRick/tree-ring-watermark
+      - title: "A Watermark for Large Language Models (KGW · Outstanding Paper)"
+        venue: ICML
+        year: 2023
+        arxiv: "2301.10226"
+        code: https://github.com/jwkirchenbauer/lm-watermarking
+
+  - id: umd-feizi-huang
+    region: intl
+    kind: academic
+    org_zh: 马里兰大学（UMD）
+    org_en: University of Maryland (UMD)
+    name_zh: 可信 AI 与水印评测团队（Feizi & Huang Labs）
+    name_en: Trustworthy AI & Watermark Benchmarking (Feizi & Huang Labs)
+    leaders_zh: Soheil Feizi, Furong Huang 等
+    leaders_en: Soheil Feizi, Furong Huang, et al.
+    focus: [image, generative, llm_text]
+    summary_zh: 提出 WAVES 图像水印鲁棒性综合评测基准，并在扩散净化攻击、对抗改写、组合对抗训练与检测理论极限方面做出了系统性研究。
+    summary_en: Built the WAVES image watermark robustness benchmark and published foundational studies on diffusion purification, adversarial paraphrasing, and theoretical detection limits.
+    homepage: https://furong-huang.com/
+    scholar: https://scholar.google.com/citations?user=13yyuCcAAAAJ&hl=en
+    github: https://github.com/umd-huang-lab
+    keywords: ["Soheil Feizi", "Furong Huang", "umd-huang-lab", "WAVES", "watermark_robustness"]
+    publications:
+      - title: "Adaptable Watermarking for Visual Generative Models"
+        venue: WACV / arXiv
+        year: 2026
+        arxiv: "2611.18363"
+      - title: "Compositional Adversarial Training for Robust Visual Watermarking"
+        venue: arXiv
+        year: 2026
+        arxiv: "2605.16720"
+      - title: "Adversarial Paraphrasing: A Universal Attack for Humanizing AI-Generated Text"
+        venue: NeurIPS
+        year: 2025
+        arxiv: "2506.07001"
+      - title: "IConMark: In-Context Watermarking"
+        venue: arXiv
+        year: 2025
+        arxiv: "2507.13407"
+      - title: "Can AI-Generated Text be Reliably Detected?"
+        venue: TMLR
+        year: 2025
+        arxiv: "2303.11156"
+      - title: "Can Watermarking LLMs Prevent Copyrighted Text Generation?"
+        venue: AAAI
+        year: 2025
+        arxiv: "2407.17417"
+      - title: "DREW: Diffusion-based Robust Watermarking"
+        venue: arXiv
+        year: 2024
+        arxiv: "2406.02836"
+      - title: "Erasing the Invisible: A Stress-Test Challenge for Image Watermarks"
+        venue: NeurIPS
+        year: 2024
+      - title: "WAVES: Benchmarking the Robustness of Image Watermarks"
+        venue: ICML
+        year: 2024
+        arxiv: "2401.08573"
+        code: https://github.com/umd-huang-lab/WAVES
+      - title: "Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks"
+        venue: ICLR
+        year: 2024
+        arxiv: "2310.00076"
+        code: https://github.com/mehrdadsaberi/watermark_robustness
+
+  - id: duke-gong
+    region: intl
+    kind: academic
+    org_zh: 杜克大学（Duke University）
+    org_en: Duke University
+    name_zh: Neil Zhenqiang Gong Lab
+    name_en: Neil Zhenqiang Gong Lab
+    leaders_zh: Neil Zhenqiang Gong, Zhengyuan Jiang 等
+    leaders_en: Neil Zhenqiang Gong, Zhengyuan Jiang, et al.
+    focus: [image, generative, llm_text, audio, video]
+    summary_zh: 在水印攻防对抗领域极为活跃，涵盖图像/音频/视频水印的迁移移除攻击、黑盒规避、可证明鲁棒水印框架及 AudioMarkBench / VideoMarkBench 评测基准。
+    summary_en: Highly active in adversarial watermarking security, covering transfer/evasion attacks, certified robustness, attribution, AudioMarkBench, and VideoMarkBench.
+    homepage: https://people.duke.edu/~zg70/
+    scholar: https://scholar.google.com/citations?user=t6uCsYoAAAAJ&hl=en
+    keywords: ["Neil Zhenqiang Gong", "Zhengyuan Jiang", "WEvade", "AudioMarkBench"]
+    publications:
+      - title: "Watermark-based Attribution of AI-Generated Content"
+        venue: ICLR
+        year: 2026
+        arxiv: "2404.04254"
+      - title: "VideoMarkBench: Benchmarking Robustness of Video Watermarking"
+        venue: arXiv
+        year: 2025
+        arxiv: "2505.21620"
+      - title: "A Transfer Attack to Image Watermarks"
+        venue: ICLR
+        year: 2025
+        arxiv: "2403.15365"
+      - title: "AudioMarkBench: Benchmarking Robustness of Audio Watermarking"
+        venue: NeurIPS
+        year: 2024
+        arxiv: "2406.06979"
+      - title: "Certifiably Robust Image Watermark"
+        venue: ECCV
+        year: 2024
+        arxiv: "2407.04086"
+      - title: "AI-Generated Image Detection: Passive or Watermark?"
+        venue: arXiv
+        year: 2024
+        arxiv: "2411.13553"
+      - title: "Securing the Future of GenAI: Policy and Technology"
+        venue: arXiv
+        year: 2024
+        arxiv: "2407.12999"
+      - title: "Stable Signature is Unstable: Removing Image Watermark from Diffusion Models"
+        venue: arXiv
+        year: 2024
+        arxiv: "2405.07145"
+      - title: "WEvade: Evading Watermark based Detection of AI-Generated Content"
+        venue: ACM CCS
+        year: 2023
+        arxiv: "2305.03807"
+      - title: "IPCert: Certified Intellectual Property Protection"
+        venue: ICCV Workshop
+        year: 2023
+
+  - id: deepmind-synthid
+    region: intl
+    kind: industry
+    org_zh: Google DeepMind
+    org_en: Google DeepMind
+    name_zh: SynthID 全模态水印团队
+    name_en: SynthID Multi-Modal Watermarking Team
+    leaders_zh: Sumanth Dathathri, Pushmeet Kohli, Sven Gowal 等
+    leaders_en: Sumanth Dathathri, Pushmeet Kohli, Sven Gowal, et al.
+    focus: [llm_text, image, generative, audio, video]
+    summary_zh: 工业界率先实现全模态（文本、图像、音频、视频）大规模生产部署的水印团队，其 SynthID-Text（Nature 2024）已开源并集成至 HuggingFace Transformers。
+    summary_en: First industrial team to deploy watermarking at scale across text, image, audio, and video; open-sourced SynthID-Text (Nature 2024), integrated into HuggingFace Transformers.
+    homepage: https://deepmind.google/models/synthid/
+    scholar: https://scholar.google.com/citations?user=7wclGnQAAAAJ&hl=en
+    github: https://github.com/google-deepmind/synthid-text
+    keywords: ["SynthID", "google-deepmind", "Sumanth Dathathri"]
+    publications:
+      - title: "SynthID-Image: Internet-Scale Image Watermarking"
+        venue: arXiv
+        year: 2025
+        arxiv: "2510.09263"
+      - title: "On the Difficulty of Constructing a Robust and Publicly-Detectable Watermark"
+        venue: AISTATS
+        year: 2025
+        arxiv: "2502.04901"
+      - title: "Scalable Watermarking for Identifying Large Language Model Outputs (SynthID-Text)"
+        venue: Nature
+        year: 2024
+        url: https://www.nature.com/articles/s41586-024-08025-4
+        code: https://github.com/google-deepmind/synthid-text
+
+  - id: eth-sri
+    region: intl
+    kind: academic
+    org_zh: 苏黎世联邦理工学院（ETH Zurich）
+    org_en: ETH Zurich (SRI Lab)
+    name_zh: Secure, Reliable, and Intelligent Systems Lab
+    name_en: Secure, Reliable, and Intelligent Systems Lab
+    leaders_zh: Martin Vechev, Nikola Jovanović 等
+    leaders_en: Martin Vechev, Nikola Jovanović, et al.
+    focus: [llm_text, generative, model_data]
+    summary_zh: 专注大模型水印窃取/伪造攻击（Watermark Stealing）、黑盒检测、扩散语言模型水印、自回归图像生成水印与开源模型抗合并水印，理论严谨且代码高质量开源。
+    summary_en: "Known for rigorous security analyses of generative watermarking: Watermark Stealing, Black-Box Detection, Ward, diffusion LM watermarking, and autoregressive image watermarking."
+    homepage: https://www.sri.inf.ethz.ch/research/watermarks
+    scholar: https://scholar.google.com/citations?user=aZ1Rh50AAAAJ&hl=en
+    github: https://github.com/eth-sri/watermark-stealing
+    keywords: ["Martin Vechev", "eth-sri", "Watermark Stealing", "Ward"]
+    publications:
+      - title: "Making Open-Source Text LLM Watermarks Durable Against Model Merging"
+        venue: NeurIPS
+        year: 2026
+        arxiv: "2607.20435"
+      - title: "Every Bit, Everywhere, All at Once: Multi-Bit Watermarking"
+        venue: NeurIPS
+        year: 2026
+        arxiv: "2605.11653"
+      - title: "AutoMark: Automated Watermarking"
+        venue: arXiv
+        year: 2026
+        arxiv: "2609.37310"
+      - title: "Watermarking Diffusion Language Models"
+        venue: ICLR
+        year: 2026
+        arxiv: "2509.24368"
+      - title: "LLM Fingerprinting via Semantically Conditioned Watermarks"
+        venue: ICLR (Oral)
+        year: 2026
+        arxiv: "2505.16723"
+      - title: "Geometric Image Synchronization for Watermarking"
+        venue: ICASSP
+        year: 2026
+      - title: "Watermarking Autoregressive Image Generation"
+        venue: NeurIPS
+        year: 2025
+        arxiv: "2506.16349"
+      - title: "Transferable Black-Box One-Shot Forging of Watermarks"
+        venue: NeurIPS (Spotlight)
+        year: 2025
+      - title: "Discovering Spoofing Attempts in LLM Watermarking"
+        venue: ICML
+        year: 2025
+        arxiv: "2410.02693"
+        code: https://github.com/eth-sri/watermark-spoofing-detection
+      - title: "Ward: Provable RAG Dataset Inference via LLM Watermarks"
+        venue: ICLR
+        year: 2025
+        arxiv: "2410.03537"
+        code: https://github.com/eth-sri/ward
+      - title: "Black-Box Detection of Language Model Watermarks"
+        venue: ICLR
+        year: 2025
+        arxiv: "2405.20777"
+        code: https://github.com/eth-sri/watermark-detection
+      - title: "Towards Watermarking of Open-Source LLMs"
+        venue: WMARK@ICLR
+        year: 2025
+        arxiv: "2502.10525"
+      - title: "Watermark Stealing in Large Language Models"
+        venue: ICML
+        year: 2024
+        arxiv: "2402.19361"
+        code: https://github.com/eth-sri/watermark-stealing
+
+  - id: siena-barni
+    region: intl
+    kind: academic
+    org_zh: 锡耶纳大学（University of Siena）
+    org_en: University of Siena
+    name_zh: Visual Information Processing & Protection Lab (VIPP)
+    name_en: Visual Information Processing & Protection Lab (VIPP)
+    leaders_zh: Mauro Barni, Benedetta Tondi 等
+    leaders_en: Mauro Barni, Benedetta Tondi, et al.
+    focus: [image, model_data, audio, video]
+    summary_zh: 国际数字水印与多媒体取证领域的老牌权威团队，IEEE Signal Processing 重要奠基者，研究贯穿经典信号处理水印、对抗取证与深度神经网络/GAN 水印。
+    summary_en: Renowned European group in multimedia forensics and watermarking, bridging classical signal-processing watermarking theory with adversarial forensics and DNN/GAN watermarking.
+    homepage: https://clem.dii.unisi.it/~vipp/
+    scholar: https://scholar.google.com/citations?user=ntRScY8AAAAJ&hl=it
+    keywords: ["Mauro Barni", "Benedetta Tondi"]
+    publications:
+      - title: "VocaLock: Proactive Voice Protection via Watermarking"
+        venue: IEEE TIFS
+        year: 2026
+      - title: "A CycleGAN Watermarking Method for Image-to-Image Translation"
+        venue: IEEE TDSC
+        year: 2025
+      - title: "Robust and Large-Payload Deep Neural Network Watermarking"
+        venue: IEEE TDSC
+        year: 2025
+        arxiv: "2208.10973"
+      - title: "BOSC: Backdoor-based Ownership Verification"
+        venue: IEEE TIFS
+        year: 2025
+      - title: "Wide Flat Minimum Watermarking for Generative Adversarial Networks"
+        venue: IEEE TIFS
+        year: 2024
+        arxiv: "2310.16919"
+
+  - id: binghamton-fridrich
+    region: intl
+    kind: academic
+    org_zh: 宾厄姆顿大学（Binghamton University）
+    org_en: Binghamton University (SUNY)
+    name_zh: Digital Data Embedding Laboratory (DDE Lab)
+    name_en: Digital Data Embedding Laboratory (DDE Lab)
+    leaders_zh: Jessica Fridrich 等
+    leaders_en: Jessica Fridrich, et al.
+    focus: [image, other]
+    summary_zh: 数字隐写术、隐写分析（Syndrome-Trellis Codes）与相机指纹取证（PRNU）领域的泰斗级实验室，为信息隐藏的统计学与信息论基础奠定了坚实基石。
+    summary_en: Foundational lab in steganography (STC), steganalysis, and PRNU forensic fingerprinting, establishing core statistical and information-theoretic principles of data hiding.
+    homepage: http://dde.binghamton.edu/fridrich/index.php
+    keywords: ["Jessica Fridrich"]
+    publications:
+      - title: "Minimizing Additive Distortion in Steganography Using Syndrome-Trellis Codes"
+        venue: IEEE TIFS
+        year: 2011
+        url: http://dde.binghamton.edu/filler/pdf/Fill10tifs-stc.pdf
+      - title: "Statistically Undetectable JPEG Steganography: Dead Ends, Challenges, and Opportunities"
+        venue: ACM MM&Sec
+        year: 2007
+        url: http://dde.binghamton.edu/kodovsky/pdf/Fri07-ACM.pdf
+
+  - id: utaustin-aaronson
+    region: intl
+    kind: academic
+    org_zh: 得克萨斯大学奥斯汀分校（UT Austin）
+    org_en: University of Texas at Austin
+    name_zh: 量子计算与密码学文本水印理论
+    name_en: Cryptographic & Distortion-Free Text Watermarking Theory
+    leaders_zh: Scott Aaronson 等
+    leaders_en: Scott Aaronson, et al.
+    focus: [llm_text]
+    summary_zh: 提出基于 Gumbel-max / 伪随机采样的无失真（Distortion-Free）大模型文本水印理论原型，直接启发了 EXP-edit、SynthID-Text 等一代生产级文本水印。
+    summary_en: Proposed the foundational cryptographic distortion-free LLM watermarking scheme using pseudo-random sampling, inspiring EXP-edit and SynthID-Text.
+    keywords: ["Scott Aaronson"]
+    publications:
+      - title: "Watermarking GPT Outputs (Cryptographic Distortion-Free Sampling Prototype)"
+        venue: Technical Lecture / Working Paper
+        year: 2023

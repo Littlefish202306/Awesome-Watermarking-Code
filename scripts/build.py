@@ -306,6 +306,73 @@ def render_roadmap(rm: dict, lang: str) -> str:
     return "\n".join(out)
 
 
+def load_labs(papers: list[dict], meta: dict) -> tuple[list[dict], list[dict]]:
+    f = ROOT / "data" / "labs.yaml"
+    if not f.exists():
+        return [], []
+    import yaml
+    doc = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+    entries = doc.get("entries") or []
+    raw_scholars = doc.get("scholars") or []
+    seen, out = set(), []
+    haystacks = []
+    for p in papers:
+        slug = github_slug(p["code"]) or ""
+        authors = meta.get("arxiv", {}).get(p.get("arxiv") or "", {}).get("authors", [])
+        haystacks.append(" ".join([p["title"], slug, *authors]).lower())
+    for lab in entries:
+        lid = lab.get("id")
+        if not lid or lid in seen:
+            raise SystemExit(f"invalid or duplicate lab id: {lid}")
+        seen.add(lid)
+        for r in ("region", "kind", "org_zh", "org_en", "name_zh", "name_en", "leaders_zh", "leaders_en"):
+            if not lab.get(r):
+                raise SystemExit(f"lab {lid} missing '{r}'")
+        kws = [k.lower() for k in (lab.get("keywords") or [])]
+        matched = sum(1 for h in haystacks if any(k in h for k in kws)) if kws else 0
+        best_kw = ""
+        if kws:
+            best_kw = max((lab.get("keywords") or []), key=lambda k: sum(1 for h in haystacks if k.lower() in h))
+            if sum(1 for h in haystacks if best_kw.lower() in h) == 0:
+                best_kw = ""
+        out.append({**lab, "paper_count": matched, "match_query": best_kw})
+    scholars = []
+    seen_s = set()
+    for sc in raw_scholars:
+        sid = sc.get("id")
+        if not sid or sid in seen_s:
+            raise SystemExit(f"invalid or duplicate scholar id: {sid}")
+        seen_s.add(sid)
+        kws = [k.lower() for k in (sc.get("keywords") or [])]
+        matched = sum(1 for h in haystacks if any(k in h for k in kws)) if kws else 0
+        best_kw = ""
+        if kws:
+            best_kw = max((sc.get("keywords") or []), key=lambda k: sum(1 for h in haystacks if k.lower() in h))
+            if sum(1 for h in haystacks if best_kw.lower() in h) == 0:
+                best_kw = ""
+        scholars.append({**sc, "paper_count": matched, "match_query": best_kw})
+    return out, scholars
+
+
+def load_reports() -> list[dict]:
+    f = ROOT / "data" / "reports.yaml"
+    if not f.exists():
+        return []
+    import yaml
+    entries = (yaml.safe_load(f.read_text(encoding="utf-8")) or {}).get("entries") or []
+    seen, out = set(), []
+    for r in entries:
+        rid = r.get("id")
+        if not rid or rid in seen:
+            raise SystemExit(f"invalid or duplicate report id: {rid}")
+        seen.add(rid)
+        for req in ("region", "kind", "binding", "date", "issuer_zh", "issuer_en", "title_zh", "title_en", "url"):
+            if not r.get(req):
+                raise SystemExit(f"report {rid} missing '{req}'")
+        out.append(r)
+    return sorted(out, key=lambda x: str(x.get("effective") or x.get("date") or ""), reverse=True)
+
+
 def main() -> None:
     cfg = load_config()
     papers = load_papers()
@@ -318,6 +385,8 @@ def main() -> None:
     site = cfg.get("site_url") or f"https://{repo.split('/')[0].lower()}.github.io/{repo.split('/')[1]}/"
     latest_n = int(cfg.get("readme_latest", 30))
     videos = load_videos()
+    labs, scholars = load_labs(papers, meta)
+    reports = load_reports()
 
     # ---- generated images for README ----
     (ASSETS / "videos").mkdir(parents=True, exist_ok=True)
@@ -381,9 +450,13 @@ def main() -> None:
         "updated": today(), "videos": videos}, ensure_ascii=False, indent=0), encoding="utf-8")
     (DOCS_DATA / "conferences.json").write_text(json.dumps(conf, ensure_ascii=False, indent=0), encoding="utf-8")
     (DOCS_DATA / "roadmap.json").write_text(json.dumps(roadmap, ensure_ascii=False, indent=0), encoding="utf-8")
+    (DOCS_DATA / "labs.json").write_text(json.dumps({
+        "updated": today(), "labs": labs, "scholars": scholars}, ensure_ascii=False, indent=0), encoding="utf-8")
+    (DOCS_DATA / "reports.json").write_text(json.dumps({
+        "updated": today(), "reports": reports}, ensure_ascii=False, indent=0), encoding="utf-8")
 
     by_cat = Counter(p["category"] for p in papers)
-    print(f"built: {len(papers)} curated papers, {len(tracked)} tracked | " +
+    print(f"built: {len(papers)} curated papers, {len(tracked)} tracked, {len(labs)} labs, {len(scholars)} scholars, {len(reports)} reports | " +
           ", ".join(f"{k}={v}" for k, v in by_cat.items()))
 
 

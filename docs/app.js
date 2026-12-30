@@ -14,8 +14,12 @@ const T = {
     startE: 'Start here', startT: 'Reproduce faster with unified codebases', startD: "Don't re-implement baselines. These toolkits already cover most published methods.",
     landE: 'Landscape', landT: 'Eight modalities, one map', landD: 'Hover to reveal the hidden watermark; click a modality to explore its papers.',
     trendT: 'Papers with code per year', trendS: 'curated + auto-tracked', topT: 'Most-starred repositories',
-    labE: 'Watermark Lab', labT: 'Feel how a watermark works', labD: 'Two classic ideas, running entirely in your browser. Nothing is uploaded.',
-    labText: 'LLM text · green/red list', labImage: 'Image · spread spectrum',
+    labE: 'Watermark Lab', labT: 'Feel how a watermark works', labD: 'Classic demos & a binomial significance calculator, running entirely in your browser. Nothing is uploaded.',
+    labText: 'LLM text · green/red list', labImage: 'Image · spread spectrum', labStats: 'p-value / FPR calculator',
+    stParams: 'Multi-bit watermark parameters', stLen: 'Message length L', stMatched: 'Matched k', stFpr: 'Target FPR', stTrials: 'Null trials N',
+    stHow: 'Under H0 (random unmarked content, bit match prob = 0.5), the exact one-sided p-value follows the binomial tail. Use this to compute exact detection thresholds τ for papers and experiments.',
+    stResult: 'Exact binomial significance', stPval: 'One-sided p-value', stThr: 'Threshold τ (bits)', stMinAcc: 'Min bit acc (τ/L)', stCurAcc: 'Observed acc (k/L)', stCopyTex: 'Copy LaTeX formula',
+    citeAdd: 'Compare', citeAdded: 'Selected', trayCount: n => `${n} selected`, trayBib: 'Copy all BibTeX', trayCmp: 'Compare table', trayClear: 'Clear', trayMd: 'Copy Markdown table', mdCopied: 'Markdown table copied', activeLbl: 'active',
     txtInput: 'Text — edit me', txtEmbed: 'Embed watermark', txtAttack: 'Paraphrase attack (30%)', txtReset: 'Reset', txtDetect: 'Detector view',
     txtHow: 'The previous word + a secret key seed a hash that splits the vocabulary into a green list (fraction γ) and a red list. Watermarking prefers green words (a synonym swap with strength δ stands in for the logit bias of KGW). The detector recomputes the lists and runs a one-proportion z-test — no model needed.',
     imgOrig: 'Original', imgWm: 'Watermarked', imgDiff: 'Difference × 25', imgAtt: 'After attack', imgUpload: 'Use my image', imgAttacks: 'Attacks',
@@ -47,8 +51,12 @@ const T = {
     startE: '快速开始', startT: '用统一代码库，更快复现', startD: '不要重复造轮子 —— 这些工具包已覆盖大多数已发表方法。',
     landE: '研究全景', landT: '八大模态，一图尽览', landD: '鼠标悬停可显出隐藏水印；点击模态查看对应论文。',
     trendT: '每年带代码的论文数', trendS: '精选 + 自动追踪', topT: 'Star 最多的代码仓库',
-    labE: '水印实验室', labT: '亲手感受水印如何工作', labD: '两个经典思想，完全在浏览器本地运行，不上传任何数据。',
-    labText: '大模型文本 · 红绿表', labImage: '图像 · 扩频水印',
+    labE: '水印实验室', labT: '亲手感受水印如何工作', labD: '经典水印交互演示 + 统计显著性计算器，完全在浏览器本地运行，不上传任何数据。',
+    labText: '大模型文本 · 红绿表', labImage: '图像 · 扩频水印', labStats: 'p-value / FPR 计算器',
+    stParams: '多比特水印参数设置', stLen: '消息比特数 L', stMatched: '匹配比特数 k', stFpr: '目标 FPR', stTrials: '零假设测试次数 N',
+    stHow: '在零假设 H0（无水印随机内容，单比特匹配概率 0.5）下，单侧 p-value 服从精确二项分布尾概率。可用于直接计算论文实验所需的检测阈值 τ 与最低比特准确率。',
+    stResult: '精确二项显著性结果', stPval: '单侧 p-value', stThr: '判定阈值 τ (bits)', stMinAcc: '最低比特准确率 (τ/L)', stCurAcc: '当前准确率 (k/L)', stCopyTex: '复制 LaTeX 公式',
+    citeAdd: '对比/引用', citeAdded: '已选', trayCount: n => `已选 ${n} 篇`, trayBib: '批量复制 BibTeX', trayCmp: '横向对比表', trayClear: '清空', trayMd: '复制 Markdown 表格', mdCopied: '已复制 Markdown 表格', activeLbl: '活跃',
     txtInput: '文本 —— 可编辑', txtEmbed: '嵌入水印', txtAttack: '改写攻击（30%）', txtReset: '重置', txtDetect: '检测器视角',
     txtHow: '用「前一个词 + 密钥」做哈希，把词表划分为绿表（比例 γ）和红表。嵌入时偏向选择绿色词（本演示用强度 δ 的同义词替换模拟 KGW 的 logit 偏置）。检测时重算红绿表并做单比例 z 检验 —— 无需访问模型。',
     imgOrig: '原图', imgWm: '含水印', imgDiff: '差异 × 25', imgAtt: '攻击后', imgUpload: '使用我的图片', imgAttacks: '攻击',
@@ -198,23 +206,60 @@ function bibtex(p) {
   return [`@${conf ? 'inproceedings' : 'article'}{${last}${p.year}${word},`, `  title={${p.title}},`, `  author={${authors.join(' and ')}${more ? ' and others' : ''}},`,
     conf ? `  booktitle={${p.venue}},` : `  journal={arXiv preprint arXiv:${p.arxiv || ''}},`, `  year={${p.year}}`, '}'].join('\n');
 }
+const SELECTED = new Map();
+const paperKey = p => p.arxiv || p.code || p.title;
+function isRecent(iso) { if (!iso) return false; return (Date.now() - Date.parse(iso)) < 540 * 864e5; }
+function renderTray() {
+  const el = $('#tray'); if (!el) return;
+  const n = SELECTED.size;
+  el.classList.toggle('hidden', n === 0);
+  if (!n) return;
+  el.innerHTML = `<span class="tray-n">${t('trayCount')(n)}</span>` +
+    `<button class="btn sm" id="tr-bib">${ic('quote')}<span>${t('trayBib')}</span></button>` +
+    `<button class="btn sm ghost" id="tr-cmp">${ic('paper')}<span>${t('trayCmp')}</span></button>` +
+    `<button class="btn sm ghost" id="tr-clr">${t('trayClear')}</button>`;
+  $('#tr-bib').onclick = () => {
+    const all = [...SELECTED.values()].map(bibtex).join('\n\n');
+    navigator.clipboard?.writeText(all).then(() => toast('✓ ' + t('copied')), () => {});
+    openModal(`<pre>${esc(all)}</pre>`);
+  };
+  $('#tr-cmp').onclick = () => {
+    const rows = [...SELECTED.values()];
+    const zh = S.lang === 'zh';
+    const hdr = zh ? ['论文', '会议/年份', '模态', '方法类型', '框架 / 开源状态', 'Stars'] : ['Paper', 'Venue / Year', 'Modality', 'Method', 'Framework / Repro', 'Stars'];
+    const trs = rows.map(p => {
+      const repro = [p.framework, p.official === false ? t('unofficial') : (zh ? '官方' : 'Official'), p.weights ? t('weights') : '', p.license && p.license !== 'NOASSERTION' ? p.license : ''].filter(Boolean).join(' · ');
+      return `<tr><td><a href="${esc(p.paper || p.code)}" target="_blank" rel="noopener">${esc(p.title)}</a></td><td>${esc(p.venue || 'arXiv')} ${p.year}</td><td>${esc(catLabel(p.category))}</td><td>${esc(p.type || '–')}</td><td>${esc(repro || '–')}</td><td>${p.stars != null ? fmt(p.stars) : '–'}</td></tr>`;
+    }).join('');
+    const md = `| ${hdr.join(' | ')} |\n|${hdr.map(() => '---').join('|')}|\n` + rows.map(p => `| [${p.title}](${p.paper || p.code}) | ${p.venue || 'arXiv'} ${p.year} | ${catLabel(p.category)} | ${p.type || '-'} | ${[p.framework, p.license && p.license !== 'NOASSERTION' ? p.license : ''].filter(Boolean).join(' / ') || '-'} | ${p.stars ?? '-'} |`).join('\n');
+    openModal(`<div class="cmp-wrap"><table class="cmp-tbl"><thead><tr>${hdr.map(h => `<th>${h}</th>`).join('')}</tr></thead><tbody>${trs}</tbody></table></div><div class="row" style="margin-top:14px"><button class="btn sm" id="cmp-md">${ic('quote')}<span>${t('trayMd')}</span></button></div>`);
+    $('#cmp-md').onclick = () => navigator.clipboard?.writeText(md).then(() => toast('✓ ' + t('mdCopied')), () => {});
+  };
+  $('#tr-clr').onclick = () => { SELECTED.clear(); renderList(); renderTray(); };
+}
 function card(p, i) {
   const authors = Array.isArray(p.authors) ? (p.authors.slice(0, 3).join(', ') + (p.authors.length > 3 ? ' et al.' : '')) : (p.authors || '');
   const paperUrl = p.paper || (p.arxiv ? `https://arxiv.org/abs/${p.arxiv}` : '');
   const tags = (p.tags || []).slice(0, 5).map(x => `<span class="tag" data-tag="${esc(x)}">#${esc(x)}</span>`).join('');
-  return `<article class="card spot" style="--cc:${PALETTE[p.category]}">
+  const lic = p.license && !/^(NOASSERTION|Other)$/i.test(p.license) ? p.license : '';
+  const pushed = p.pushed_at ? String(p.pushed_at).slice(0, 7) : '';
+  const sel = SELECTED.has(paperKey(p));
+  return `<article class="card spot ${sel ? 'selected' : ''}" style="--cc:${PALETTE[p.category]}">
     <div class="head"><span class="cat-l">${ic(p.category)}${esc(catLabel(p.category))}</span>${starHtml(p.stars)}</div>
     <h3>${paperUrl ? `<a href="${esc(paperUrl)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>
     <div class="meta">${p.venue ? `<span class="venue">${esc(p.venue)} ${p.year}</span> · ` : `${esc(p.date || p.year)} · `}${esc(authors)}</div>
     <div class="badges">${p.type ? `<span class="badge">${esc(p.type)}</span>` : ''}${p.fresh ? `<span class="badge new">${t('fresh')}</span>` : ''}
       ${p.official === false ? `<span class="badge warn">${t('unofficial')}</span>` : ''}${p.archived ? `<span class="badge warn">${t('archived')}</span>` : ''}
-      ${p.framework ? `<span class="badge">${esc(p.framework)}</span>` : ''}</div>
+      ${p.framework ? `<span class="badge">${esc(p.framework)}</span>` : ''}
+      ${lic ? `<span class="badge repro">${esc(lic)}</span>` : ''}
+      ${pushed ? `<span class="badge repro ${isRecent(p.pushed_at) ? 'live' : ''}">${t('activeLbl')} ${esc(pushed)}</span>` : ''}</div>
     ${tags ? `<div class="tags">${tags}</div>` : ''}
     ${p.note ? `<div class="note">${esc(p.note)}</div>` : ''}
     <div class="actions"><a class="code" href="${esc(p.code)}" target="_blank" rel="noopener" title="${esc(p.repo || '')}">${ic('github')}<span>${esc(p.repo || t('code'))}</span></a>
       ${paperUrl ? `<a href="${esc(paperUrl)}" target="_blank" rel="noopener">${ic('paper')}${t('paper')}</a>` : ''}
       ${p.weights ? `<a href="${esc(p.weights)}" target="_blank" rel="noopener">${ic('weights')}${t('weights')}</a>` : ''}
-      <button data-bib="${i}">${ic('quote')}${t('bib')}</button></div>
+      <button data-bib="${i}">${ic('quote')}${t('bib')}</button>
+      <button class="sel-btn ${sel ? 'on' : ''}" data-sel="${i}">${ic('check')}${sel ? t('citeAdded') : t('citeAdd')}</button></div>
   </article>`;
 }
 let LAST = [];
@@ -228,6 +273,11 @@ function renderList() {
   document.querySelectorAll('[data-bib]').forEach(e => e.onclick = () => {
     const b = bibtex(LAST[+e.dataset.bib]); navigator.clipboard?.writeText(b).then(() => toast('✓ ' + t('copied')), () => {});
     openModal(`<pre>${esc(b)}</pre>`);
+  });
+  document.querySelectorAll('[data-sel]').forEach(e => e.onclick = () => {
+    const p = LAST[+e.dataset.sel], k = paperKey(p);
+    if (SELECTED.has(k)) SELECTED.delete(k); else SELECTED.set(k, p);
+    renderList(); renderTray();
   });
   const c = $('#clear-tag'); if (c) c.onclick = () => { S.tag = ''; renderList(); };
 }
@@ -266,9 +316,9 @@ function observeReveal() {
   document.querySelectorAll('.reveal:not(.in)').forEach(el => IO.observe(el));
 }
 function renderAll(first) {
-  renderI18n(); renderCounters(first); renderToolkits(); renderCats(); renderTrend(); renderTop(); renderVideos(); update(); observeReveal();
+  renderI18n(); renderCounters(first); renderToolkits(); renderCats(); renderTrend(); renderTop(); renderVideos(); update(); renderTray(); observeReveal();
   window.renderExtras && window.renderExtras();
-  if (window.WMLab && document.getElementById('t-out').innerHTML) WMLab.detect();
+  if (window.WMLab && document.getElementById('t-out').innerHTML) { WMLab.detect(); WMLab.updateStats && WMLab.updateStats(); }
 }
 
 async function init() {

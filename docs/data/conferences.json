@@ -1233,7 +1233,7 @@
 ]
 }
 ],
-"wm_count": 4,
+"wm_count": 5,
 "wm_examples": [
 {
 "title": "HiDDeN: Hiding Data With Deep Networks",
@@ -1417,7 +1417,7 @@
 ]
 }
 ],
-"wm_count": 3,
+"wm_count": 4,
 "wm_examples": [
 {
 "title": "UnMarker: A Universal Attack on Defensive Image Watermarking",
@@ -1487,7 +1487,7 @@
 "timeline": []
 }
 ],
-"wm_count": 3,
+"wm_count": 4,
 "wm_examples": [
 {
 "title": "MBRS: Enhancing Robustness of DNN-based Watermarking by Mini-Batch of Real and Simulated JPEG Compression",

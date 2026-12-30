@@ -215,15 +215,111 @@ window.WMLab = (() => {
     embedImg();
   }
 
+  // ---------- 3. p-value / FPR binomial significance calculator ----------
+  function lgamma(z) {
+    const g = 7, c = [0.99999999999980993, 676.5203681218851, -1259.1392167224028, 771.32342877765313,
+      -176.61502916214059, 12.507343278686905, -0.13857109526572012, 9.9843695780195716e-6, 1.5056327351493116e-7];
+    if (z < 0.5) return Math.log(Math.PI / Math.sin(Math.PI * z)) - lgamma(1 - z);
+    z -= 1; let x = c[0];
+    for (let i = 1; i < g + 2; i++) x += c[i] / (z + i);
+    const t = z + g + 0.5;
+    return 0.5 * Math.log(2 * Math.PI) + (z + 0.5) * Math.log(t) - t + Math.log(x);
+  }
+  function binomTail(L, k) {
+    if (k <= 0) return 1;
+    if (k > L) return 0;
+    const lgL = lgamma(L + 1) - L * Math.LN2;
+    let maxLog = -Infinity;
+    const logs = [];
+    for (let i = k; i <= L; i++) {
+      const lp = lgL - lgamma(i + 1) - lgamma(L - i + 1);
+      logs.push(lp);
+      if (lp > maxLog) maxLog = lp;
+    }
+    let sum = 0;
+    for (let i = 0; i < logs.length; i++) sum += Math.exp(logs[i] - maxLog);
+    return Math.min(1, Math.exp(maxLog + Math.log(sum)));
+  }
+  function findThreshold(L, alpha) {
+    for (let tau = Math.ceil(L / 2); tau <= L; tau++) {
+      if (binomTail(L, tau) <= alpha) return tau;
+    }
+    return L + 1;
+  }
+  function fmtP(p) {
+    if (p === 0) return '< 1e-300';
+    if (p >= 0.01) return p.toFixed(4);
+    return p.toExponential(2);
+  }
+  function updateStats() {
+    const elL = $('s-L'); if (!elL) return;
+    let L = Math.max(8, Math.min(1024, Math.round(+elL.value || 32)));
+    const elK = $('s-k');
+    elK.max = L;
+    let k = Math.max(0, Math.min(L, Math.round(+elK.value)));
+    $('s-k-v').textContent = `${k}/${L}`;
+    const targetFpr = +$('s-fpr').value || 1e-4;
+    const N = Math.max(1, Math.round(+$('s-N').value || 1));
+    const effAlpha = targetFpr / N;
+    const p = binomTail(L, k);
+    const tau = findThreshold(L, effAlpha);
+    const exactAtTau = tau <= L ? binomTail(L, tau) : 0;
+    const zh = document.documentElement.lang.startsWith('zh');
+    $('s-p').textContent = fmtP(p);
+    $('s-tau').textContent = tau <= L ? `${tau} / ${L}` : (zh ? '超出范围' : 'N/A');
+    $('s-minacc').textContent = tau <= L ? `${(tau / L * 100).toFixed(1)}%` : '–';
+    $('s-curacc').textContent = `${(k / L * 100).toFixed(1)}%`;
+    $('s-bar').style.width = `${(k / L * 100).toFixed(1)}%`;
+    $('s-thr-mark').style.left = `${Math.min(100, (tau / L * 100)).toFixed(1)}%`;
+    const pass = tau <= L && k >= tau;
+    $('s-exact-fpr').textContent = tau <= L
+      ? (zh ? `阈值 τ=${tau} 对应精确 FPR = ${fmtP(exactAtTau)}${N > 1 ? `（Bonferroni N=${N}）` : ''}`
+            : `Exact FPR at τ=${tau}: ${fmtP(exactAtTau)}${N > 1 ? ` (Bonferroni N=${N})` : ''}`)
+      : (zh ? 'L 过短，无法达到该目标 FPR' : 'L is too short for this target FPR');
+    $('s-verdict').className = pass ? 'verdict-ok' : 'verdict-no';
+    $('s-verdict').textContent = pass
+      ? (zh ? '✅ 显著通过 (p ≤ α)' : '✅ Significant (p ≤ α)')
+      : (zh ? '— 未达显著阈值' : '— Below threshold');
+    document.querySelectorAll('[data-sl]').forEach(b => b.classList.toggle('on', +b.dataset.sl === L));
+  }
+  function initStats() {
+    if (!$('s-L')) return;
+    $('s-L').addEventListener('input', () => {
+      const L = Math.max(8, Math.min(1024, Math.round(+$('s-L').value || 32)));
+      const kEl = $('s-k');
+      kEl.max = L;
+      if (+kEl.value > L) kEl.value = L;
+      updateStats();
+    });
+    ['s-k', 's-fpr', 's-N'].forEach(id => $(id).addEventListener('input', updateStats));
+    document.querySelectorAll('[data-sl]').forEach(b => b.onclick = () => {
+      const L = +b.dataset.sl;
+      $('s-L').value = L;
+      $('s-k').max = L;
+      $('s-k').value = findThreshold(L, (+$('s-fpr').value || 1e-4) / Math.max(1, +$('s-N').value || 1));
+      updateStats();
+    });
+    $('s-copy-tex').onclick = () => {
+      const L = Math.max(8, Math.min(1024, Math.round(+$('s-L').value || 32)));
+      const k = Math.max(0, Math.min(L, Math.round(+$('s-k').value)));
+      const tex = `p = \\sum_{i=${k}}^{${L}} \\binom{${L}}{i} 0.5^{${L}} = ${fmtP(binomTail(L, k))}`;
+      navigator.clipboard?.writeText(tex).then(() => window.toast && window.toast('✓ ' + (document.documentElement.lang.startsWith('zh') ? '已复制 LaTeX 公式' : 'LaTeX formula copied')), () => {});
+    };
+    updateStats();
+  }
+
   function init() {
     initText();
+    initStats();
     let imgReady = false;
     document.querySelectorAll('.lab-tabs button').forEach(b => b.onclick = () => {
       document.querySelectorAll('.lab-tabs button').forEach(x => x.classList.toggle('active', x === b));
       $('lab-text').classList.toggle('hidden', b.dataset.lab !== 'text');
       $('lab-image').classList.toggle('hidden', b.dataset.lab !== 'image');
+      $('lab-stats').classList.toggle('hidden', b.dataset.lab !== 'stats');
       if (b.dataset.lab === 'image' && !imgReady) { imgReady = true; initImage(); }
+      if (b.dataset.lab === 'stats') updateStats();
     });
   }
-  return { init, detect };
+  return { init, detect, updateStats };
 })();

@@ -9,8 +9,8 @@
 [![Deadlines](https://img.shields.io/badge/⏰_Deadlines-live_countdown-f59e0b?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar)
 [![Videos](https://img.shields.io/badge/🎬_Videos-26-e879f9?style=for-the-badge)](#-videos-talks-explainers--shorts)
 
-![papers](https://img.shields.io/badge/curated_papers-116-22d3ee)
-![repos](https://img.shields.io/badge/code_repos-114-818cf8)
+![papers](https://img.shields.io/badge/curated_papers-120-22d3ee)
+![repos](https://img.shields.io/badge/code_repos-118-818cf8)
 ![stars](https://img.shields.io/badge/stars_indexed-32k-fbbf24)
 ![tracked](https://img.shields.io/badge/auto--tracked-157-e879f9)
 [![Track arXiv](https://github.com/Littlefish202306/Awesome-Watermarking-Code/actions/workflows/track.yml/badge.svg)](https://github.com/Littlefish202306/Awesome-Watermarking-Code/actions/workflows/track.yml)
@@ -19,7 +19,7 @@
 
 **English** | [简体中文](README_zh.md)
 
-**116** curated papers with code (**114** repositories) · **157** auto-tracked recent papers · last updated 2026-12-30
+**120** curated papers with code (**118** repositories) · **157** auto-tracked recent papers · last updated 2026-12-30
 
 </div>
 
@@ -308,12 +308,12 @@ mindmap
 
 ## 📚 Contents
 
-- [LLM / Text Watermarking](#-llm--text-watermarking) (37)
-- [Image Watermarking (Post-hoc)](#-image-watermarking-post-hoc) (17)
+- [LLM / Text Watermarking](#-llm--text-watermarking) (38)
+- [Image Watermarking (Post-hoc)](#-image-watermarking-post-hoc) (19)
 - [Diffusion / Generative Model Watermarking](#-diffusion--generative-model-watermarking) (17)
 - [Audio & Speech Watermarking](#-audio--speech-watermarking) (5)
 - [Video Watermarking](#-video-watermarking) (3)
-- [Model / Dataset Watermarking & Fingerprinting](#-model--dataset-watermarking--fingerprinting) (14)
+- [Model / Dataset Watermarking & Fingerprinting](#-model--dataset-watermarking--fingerprinting) (15)
 - [3D Watermarking (NeRF / 3DGS / Mesh)](#-3d-watermarking-nerf--3dgs--mesh) (21)
 - [Traditional & Other](#-traditional--other) (2)
 
@@ -401,6 +401,12 @@ mindmap
 | 2024 | ICLR | [On the Learnability of Watermarks for Language Models](https://arxiv.org/abs/2312.04469)<br><sub>Gu et al.</sub> | [chenchenygu/watermark-learnability](https://github.com/chenchenygu/watermark-learnability) | ![stars](https://img.shields.io/github/stars/chenchenygu/watermark-learnability?style=social&label=) | PyTorch | distillation, learnability |
 | 2024 | NeurIPS | [Watermarking Makes Language Models Radioactive](https://arxiv.org/abs/2402.14904)<br><sub>Sander et al.</sub> | [facebookresearch/radioactive-watermark](https://github.com/facebookresearch/radioactive-watermark) | ![stars](https://img.shields.io/github/stars/facebookresearch/radioactive-watermark?style=social&label=) | PyTorch | radioactivity, contamination |
 
+### Prompt watermark
+
+| Year | Venue | Paper | Code | Stars | Framework | Notes |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2024 | IEEE S&P | [PromptCARE: Prompt Copyright Protection by Watermark Injection and Verification](https://arxiv.org/abs/2308.02816) | [grasses/PromptCARE](https://github.com/grasses/PromptCARE) | ![stars](https://img.shields.io/github/stars/grasses/PromptCARE?style=social&label=) | PyTorch | PromptCARE, prompt copyright, 隐者联盟 |
+
 ### Attack
 
 | Year | Venue | Paper | Code | Stars | Framework | Notes |
@@ -440,7 +446,9 @@ mindmap
 | Year | Venue | Paper | Code | Stars | Framework | Notes |
 |:---:|:---:|---|---|:---:|:---:|---|
 | 2024 | CVPR | [EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection](https://arxiv.org/abs/2312.08883)<br><sub>Zhang et al.</sub> | [xuanyuzhang21/EditGuard](https://github.com/xuanyuzhang21/EditGuard) | ![stars](https://img.shields.io/github/stars/xuanyuzhang21/EditGuard?style=social&label=) | PyTorch | tamper localization |
+| 2024 | ACM MM | [LampMark: Proactive Deepfake Detection via Training-Free Landmark Perceptual Watermarks](https://arxiv.org/abs/2411.17209) | [wangty1/LampMark](https://github.com/wangty1/LampMark) | ![stars](https://img.shields.io/github/stars/wangty1/LampMark?style=social&label=) | PyTorch | deepfake, training-free, landmark, 隐者联盟 |
 | 2023 | ACM MM | [SepMark: Deep Separable Watermarking for Unified Source Tracing and Deepfake Detection](https://arxiv.org/abs/2305.06321)<br><sub>Wu et al.</sub> | [sh1newu/SepMark](https://github.com/sh1newu/SepMark) | ![stars](https://img.shields.io/github/stars/sh1newu/SepMark?style=social&label=) | PyTorch | deepfake, semi-fragile |
+| 2022 | ECCV | [Watermark Vaccine: Adversarial Attacks to Prevent Watermark Removal](https://arxiv.org/abs/2207.08178) | [thinwayliu/Watermark-Vaccine](https://github.com/thinwayliu/Watermark-Vaccine) | ![stars](https://img.shields.io/github/stars/thinwayliu/Watermark-Vaccine?style=social&label=) | PyTorch | watermark protection, adversarial, 隐者联盟 |
 
 ### Attack
 
@@ -567,6 +575,7 @@ mindmap
 | Year | Venue | Paper | Code | Stars | Framework | Notes |
 |:---:|:---:|---|---|:---:|:---:|---|
 | 2023 | ACL | [Are You Copying My Model? Protecting the Copyright of Large Language Models for EaaS via Backdoor Watermark](https://arxiv.org/abs/2305.10036)<br><sub>Peng et al.</sub> | [yjw1029/EmbMarker](https://github.com/yjw1029/EmbMarker) | ![stars](https://img.shields.io/github/stars/yjw1029/EmbMarker?style=social&label=) | PyTorch | EmbMarker, embedding-as-a-service |
+| 2023 | IEEE TNNLS | [Unambiguous and High-Fidelity Backdoor Watermarking for Deep Neural Networks](https://doi.org/10.1109/TNNLS.2023.3250210) | [ghua-ac/DNN_Watermark](https://github.com/ghua-ac/DNN_Watermark) | ![stars](https://img.shields.io/github/stars/ghua-ac/DNN_Watermark?style=social&label=) | PyTorch | backdoor, unambiguous, 隐者联盟 |
 | 2021 | USENIX Security | [Entangled Watermarks as a Defense against Model Extraction](https://arxiv.org/abs/2002.12200)<br><sub>Jia et al.</sub> | [cleverhans-lab/entangled-watermark](https://github.com/cleverhans-lab/entangled-watermark) | ![stars](https://img.shields.io/github/stars/cleverhans-lab/entangled-watermark?style=social&label=) | TensorFlow | EWE, model extraction |
 | 2018 | USENIX Security | [Turning Your Weakness Into a Strength: Watermarking Deep Neural Networks by Backdooring](https://arxiv.org/abs/1802.04633)<br><sub>Adi et al.</sub> | [adiyoss/WatermarkNN](https://github.com/adiyoss/WatermarkNN) | ![stars](https://img.shields.io/github/stars/adiyoss/WatermarkNN?style=social&label=) | PyTorch | backdoor, trigger set |
 

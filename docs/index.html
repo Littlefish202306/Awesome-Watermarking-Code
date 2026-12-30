@@ -40,6 +40,10 @@
   <symbol id="i-map" viewBox="0 0 24 24"><path d="M9 4.5L3.5 6.5v13l5.5-2 6 2 5.5-2v-13l-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/></symbol>
   <symbol id="i-radar" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="3.5"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a3.5 3.5 0 0 1 0 6.75"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3.5v5.5c0 4.8-3.2 8.2-7.5 9.5-4.3-1.3-7.5-4.7-7.5-9.5V6.5z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2.5"/><path d="M8 7.5h8M8 12h2M14 12h2M8 16h2M14 16h2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 </svg>
 
 <nav class="topnav">
@@ -53,6 +57,8 @@
       <a href="#lab" data-i18n="navLab">Live Lab</a>
       <a href="#papers" data-i18n="navPapers">Papers</a>
       <a href="#videos" data-i18n="navVideos">Videos</a>
+      <a href="#labs" data-i18n="navLabs">Groups</a>
+      <a href="#reports" data-i18n="navReports">Reports</a>
     </div>
     <div class="nav-actions">
       <button id="lang" class="btn ghost sm">中文</button>
@@ -157,6 +163,7 @@
       <div class="seg lab-tabs">
         <button class="active" data-lab="text"><svg class="i"><use href="#i-llm_text"/></svg><span data-i18n="labText">LLM text · green/red list</span></button>
         <button data-lab="image"><svg class="i"><use href="#i-image"/></svg><span data-i18n="labImage">Image · spread spectrum</span></button>
+        <button data-lab="stats"><svg class="i"><use href="#i-calc"/></svg><span data-i18n="labStats">p-value / FPR calculator</span></button>
       </div>
 
       <div class="panel lab" id="lab-text">
@@ -221,6 +228,55 @@
           </div>
         </div>
       </div>
+
+      <div class="panel lab hidden" id="lab-stats">
+        <div class="lab-grid">
+          <div>
+            <label class="lbl" data-i18n="stParams">Multi-bit watermark parameters</label>
+            <div class="row">
+              <label class="lbl inline"><span data-i18n="stLen">Message length L</span> <input id="s-L" type="number" value="32" min="8" max="1024"></label>
+              <div class="presets" id="s-L-pre">
+                <button class="fchip" data-sl="32">32b</button>
+                <button class="fchip" data-sl="48">48b</button>
+                <button class="fchip" data-sl="64">64b</button>
+                <button class="fchip" data-sl="128">128b</button>
+              </div>
+            </div>
+            <div class="att" style="margin:14px 0">
+              <label><span data-i18n="stMatched">Matched k</span> <input id="s-k" type="range" min="0" max="32" value="27"><span id="s-k-v">27</span></label>
+            </div>
+            <div class="row">
+              <label class="lbl inline"><span data-i18n="stFpr">Target FPR</span>
+                <select id="s-fpr">
+                  <option value="0.01">1e-2 (1%)</option>
+                  <option value="0.001">1e-3 (0.1%)</option>
+                  <option value="0.0001" selected>1e-4 (0.01%)</option>
+                  <option value="0.000001">1e-6</option>
+                  <option value="0.00000001">1e-8</option>
+                </select>
+              </label>
+              <label class="lbl inline"><span data-i18n="stTrials">Null trials N</span> <input id="s-N" type="number" value="1" min="1" max="10000000"></label>
+            </div>
+            <p class="small" data-i18n="stHow">Under H0 (random unmarked content, bit match prob = 0.5), the exact one-sided p-value follows the binomial tail. Use this to compute exact detection thresholds τ for papers and experiments.</p>
+          </div>
+          <div>
+            <label class="lbl" data-i18n="stResult">Exact binomial significance</label>
+            <div class="kv kv-stats">
+              <div><span data-i18n="stPval">One-sided p-value</span><b id="s-p">–</b></div>
+              <div><span data-i18n="stThr">Threshold τ (bits)</span><b id="s-tau">–</b></div>
+              <div><span data-i18n="stMinAcc">Min bit acc (τ/L)</span><b id="s-minacc">–</b></div>
+              <div><span data-i18n="stCurAcc">Observed acc (k/L)</span><b id="s-curacc">–</b></div>
+            </div>
+            <div class="meter">
+              <div class="meter-bar"><div id="s-bar"></div><span class="thr" id="s-thr-mark"></span></div>
+              <div class="meter-lbl"><span id="s-exact-fpr">–</span><span id="s-verdict"></span></div>
+            </div>
+            <div class="row" style="margin-top:16px">
+              <button class="btn sm ghost" id="s-copy-tex"><svg class="i"><use href="#i-quote"/></svg><span data-i18n="stCopyTex">Copy LaTeX formula</span></button>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -274,8 +330,61 @@
       <p class="small center" data-i18n-html="vSubmit">Made a video about watermarking? Add it to <code>data/videos.yaml</code> and open a PR.</p>
     </div>
   </section>
+
+  <section class="section" id="labs" data-wm="HALL OF FAME">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>08</i><span data-i18n="labsE">Hall of Fame & Groups</span></span>
+        <h2 data-i18n="labsT">Watermarking Hall of Fame & Research Groups</h2>
+        <p data-i18n="labsD">Renowned watermarking scholars (with personal homepages & Google Scholar profiles) and leading research groups with representative top-venue papers.</p>
+      </div>
+      <div class="toolbar radar-bar">
+        <div class="seg" id="l-view">
+          <button data-lv="scholars" class="active" data-i18n="lvScholars">Hall of Fame</button>
+          <button data-lv="groups" data-i18n="lvGroups">Research Groups</button>
+        </div>
+        <div class="seg" id="l-reg">
+          <button data-lr="all" class="active" data-i18n="lAll">All</button>
+          <button data-lr="cn" data-i18n="lCN">China</button>
+          <button data-lr="intl" data-i18n="lIntl">International</button>
+          <button data-lr="academic" data-i18n="lAcad">Academic</button>
+          <button data-lr="industry" data-i18n="lInd">Industry</button>
+        </div>
+        <div class="filters" id="l-mods"></div>
+      </div>
+      <div class="grid labs-grid" id="labs-list"></div>
+      <p class="small center" style="margin-top:20px" data-i18n-html="lSubmit">Edit <code>data/labs.yaml</code> and open a PR.</p>
+    </div>
+  </section>
+
+  <section class="section" id="reports" data-wm="POLICY">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow"><i>09</i><span data-i18n="repE">Policy & reports</span></span>
+        <h2 data-i18n="repT">Regulations, standards & technical reports</h2>
+        <p data-i18n="repD">Authoritative domestic and international governance frameworks, mandatory standards, and technical reports.</p>
+      </div>
+      <div class="toolbar radar-bar">
+        <div class="seg" id="r-reg">
+          <button data-rr="all" class="active" data-i18n="repAll">All</button>
+          <button data-rr="cn" data-i18n="repCN">China</button>
+          <button data-rr="eu" data-i18n="repEU">EU</button>
+          <button data-rr="us" data-i18n="repUS">US</button>
+          <button data-rr="global" data-i18n="repGlobal">Global</button>
+        </div>
+        <div class="filters">
+          <button class="fchip" data-rk="mandatory" data-i18n="repMand">Mandatory</button>
+          <button class="fchip" data-rk="standard" data-i18n="repVol">Standard</button>
+          <button class="fchip" data-rk="report" data-i18n="repTech">Technical report</button>
+        </div>
+      </div>
+      <div class="grid reports-grid" id="reports-list"></div>
+      <p class="small center" style="margin-top:20px" data-i18n-html="repSubmit">Add to <code>data/reports.yaml</code> and open a PR.</p>
+    </div>
+  </section>
 </main>
 
+<div class="tray hidden" id="tray"></div>
 <div class="modal hidden" id="modal"><div class="modal-in"><button class="close" id="modal-close" aria-label="close">✕</button><div id="modal-body"></div></div></div>
 <div class="toast hidden" id="toast"></div>
 
@@ -299,5 +408,6 @@
 <script src="lab.js"></script>
 <script src="app.js"></script>
 <script src="radar.js"></script>
+<script src="community.js"></script>
 </body>
 </html>
