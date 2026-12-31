@@ -73,7 +73,7 @@ GitHub Action 每周扫描 **arXiv + Hugging Face Papers**，自动把带代码�
 ## ⏰ 近期截稿会议
 
 > 水印论文常投的会议（依据本站收录论文的会议整理，并补充国内重要会议）。
-> 每周自动同步自 [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · 最近同步 2026-12-30 · 剩余天数按构建时计算。
+> 每周自动同步自 [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · 最近同步 2026-12-31 · 剩余天数按构建时计算。
 > **实时倒计时、CCF 筛选与日历导出见 [网站](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar)。** 投稿前请以官方征稿页为准。
 
 | 会议 | CCF | 领域 | 截止 (AoE) | 北京时间 | 剩余天数 | 会议时间 / 地点 | 本站收录 |
