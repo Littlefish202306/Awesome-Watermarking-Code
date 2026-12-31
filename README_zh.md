@@ -78,18 +78,18 @@ GitHub Action 每周扫描 **arXiv + Hugging Face Papers**，自动把带代码�
 
 | 会议 | CCF | 领域 | 截止 (AoE) | 北京时间 | 剩余天数 | 会议时间 / 地点 | 本站收录 |
 |---|:-:|:-:|:-:|:-:|:-:|---|:-:|
-| [**ACL 2027**](https://2027.aclweb.org/) | A | 自然语言处理 | 2027-01-04 23:59 (全文) | 2027-01-05 19:59 | **5** | August 20-22, 2027 · Kyoto, Japan | 9 |
-| [**IJCAI 2027**](https://2027.ijcai.org/) | B | 机器学习 / AI | 2027-01-04 23:59 (摘要) | 2027-01-05 19:59 | **5** | August 7-13, 2027 · Kyoto, Japan | – |
-| [**ICME 2027**](https://2027.ieeeicme.org/) | B | 多媒体 / 信号 | 2027-01-10 23:59 (全文) | 2027-01-11 19:59 | **11** | July 13-17, 2027 · Xiamen, China | – |
-| [**CCS 2027**](https://www.sigsac.org/ccs/CCS2027/) | A | 安全 | 2027-01-11 23:59 (摘要) | 2027-01-12 19:59 | **12** | October 11-15, 2027 · Atlanta, USA | – |
-| [**ICML 2027**](https://icml.cc/Conferences/2027) | A | 机器学习 / AI | 2027-01-14 23:59 (摘要) | 2027-01-15 19:59 | **15** | August 2-4, 2027 · Riocentro, Rio de Janeiro, Brazil | 9 |
-| [**USENIX Security 2027**](https://www.usenix.org/conference/usenixsecurity27) | A | 安全 | 2027-01-19 23:59 (摘要) | 2027-01-20 19:59 | **20** | August 11-13, 2027 · Denver, CO, USA | 3 |
-| [**ICMR 2027**](https://www.icmr2027.org/) | B | 多媒体 / 信号 | 2027-01-31 23:59 (全文) | 2027-02-01 19:59 | **32** | June 7-10, 2027 · Singapore | 1 |
-| [**InterSpeech 2027**](https://interspeech2027.org/) | B | 多媒体 / 信号 | 2027-02-09 23:59 (全文) | 2027-02-10 19:59 | **41** | August 29 - September 2, 2027 · São Paulo, Brazil | 1 |
-| [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027) | A | 计算机视觉 | 2027-03-04 23:59 (摘要) | 2027-03-05 19:59 | **64** | October 5-7, 2027 · Hong Kong, China | 5 |
-| [**ICIP 2027**](https://2027.ieeeicip.org/) | C | 多媒体 / 信号 | 2027-03-31 23:59 (全文) | 2027-04-01 19:59 | **91** | November 29-December 3, 2027 · Singapore | – |
-| [**EMNLP 2027**](https://2027.emnlp.org/) | B | 自然语言处理 | 2027-04-05 23:59 (全文) | 2027-04-06 19:59 | **96** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 5 |
-| [**PRCV 2027**](https://www.prcv.cn/) 🇨🇳 | C | 计算机视觉 | 2027-06-10 03:59 (全文) | 2027-06-10 23:59 | **161** | October 15-17, 2027 · Dunhuang, China | – |
+| [**ACL 2027**](https://2027.aclweb.org/) | A | 自然语言处理 | 2027-01-04 23:59 (全文) | 2027-01-05 19:59 | **4** | August 20-22, 2027 · Kyoto, Japan | 9 |
+| [**IJCAI 2027**](https://2027.ijcai.org/) | B | 机器学习 / AI | 2027-01-04 23:59 (摘要) | 2027-01-05 19:59 | **4** | August 7-13, 2027 · Kyoto, Japan | – |
+| [**ICME 2027**](https://2027.ieeeicme.org/) | B | 多媒体 / 信号 | 2027-01-10 23:59 (全文) | 2027-01-11 19:59 | **10** | July 13-17, 2027 · Xiamen, China | – |
+| [**CCS 2027**](https://www.sigsac.org/ccs/CCS2027/) | A | 安全 | 2027-01-11 23:59 (摘要) | 2027-01-12 19:59 | **11** | October 11-15, 2027 · Atlanta, USA | – |
+| [**ICML 2027**](https://icml.cc/Conferences/2027) | A | 机器学习 / AI | 2027-01-14 23:59 (摘要) | 2027-01-15 19:59 | **14** | August 2-4, 2027 · Riocentro, Rio de Janeiro, Brazil | 9 |
+| [**USENIX Security 2027**](https://www.usenix.org/conference/usenixsecurity27) | A | 安全 | 2027-01-19 23:59 (摘要) | 2027-01-20 19:59 | **19** | August 11-13, 2027 · Denver, CO, USA | 3 |
+| [**ICMR 2027**](https://www.icmr2027.org/) | B | 多媒体 / 信号 | 2027-01-31 23:59 (全文) | 2027-02-01 19:59 | **31** | June 7-10, 2027 · Singapore | 1 |
+| [**InterSpeech 2027**](https://interspeech2027.org/) | B | 多媒体 / 信号 | 2027-02-09 23:59 (全文) | 2027-02-10 19:59 | **40** | August 29 - September 2, 2027 · São Paulo, Brazil | 1 |
+| [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027) | A | 计算机视觉 | 2027-03-04 23:59 (摘要) | 2027-03-05 19:59 | **63** | October 5-7, 2027 · Hong Kong, China | 5 |
+| [**ICIP 2027**](https://2027.ieeeicip.org/) | C | 多媒体 / 信号 | 2027-03-31 23:59 (全文) | 2027-04-01 19:59 | **90** | November 29-December 3, 2027 · Singapore | – |
+| [**EMNLP 2027**](https://2027.emnlp.org/) | B | 自然语言处理 | 2027-04-05 23:59 (全文) | 2027-04-06 19:59 | **95** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 5 |
+| [**PRCV 2027**](https://www.prcv.cn/) 🇨🇳 | C | 计算机视觉 | 2027-06-10 03:59 (全文) | 2027-06-10 23:59 | **160** | October 15-17, 2027 · Dunhuang, China | – |
 
 ## 🧭 入门路线图
 
