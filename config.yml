@@ -7,3 +7,24 @@ tracker:
   days: 14            # weekly job looks back this many days (overlap is deduplicated)
   max_results: 1000   # max arXiv results per run
   max_entries: 1500   # cap of data/tracked.yaml
+
+auto_update:
+  # Weekly module-by-module discovery (latest papers + past high-quality papers with code)
+  modules:
+    - llm_text
+    - image
+    - generative
+    - audio
+    - video
+    - model_data
+    - 3d
+    - other
+  latest_days: 14           # lookback window for latest papers per module
+  per_module_latest: 80     # max arXiv items scanned per module per weekly run
+  per_module_classics: 3    # max past high-quality papers with code added per module per week
+  min_stars_default: 20     # minimum GitHub stars for major modules (llm_text, image, generative, model_data)
+  min_stars_niche: 10       # minimum GitHub stars for specialized modules (audio, video, 3d, other)
+  min_citations: 20         # alternative quality bar via OpenAlex citations (with live GitHub code)
+  auto_promote: true        # auto-curate high-confidence classics directly into data/papers/<module>.yaml
+  promote_min_stars: 35     # minimum stars to auto-promote without a detected top venue
+  promote_venue_stars: 15   # minimum stars to auto-promote when a top venue is detected

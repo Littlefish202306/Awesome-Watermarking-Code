@@ -238,6 +238,7 @@ input[type=range] { accent-color: var(--c2); width: 110px; }
 .badge { font-size: 11.5px; padding: 2px 8px; border-radius: 6px; background: rgba(255,255,255,.05); border: 1px solid var(--line); color: var(--fg2); white-space: nowrap; }
 .badge.warn { border-color: rgba(251,191,36,.4); color: var(--warn); }
 .badge.new { border-color: rgba(232,121,249,.45); color: #f5d0fe; background: rgba(232,121,249,.1); }
+.badge.classic { border-color: rgba(251,191,36,.45); color: #fde68a; background: rgba(251,191,36,.12); }
 .tags { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
 .tag { font-size: 12px; color: var(--muted); cursor: pointer; } .tag:hover { color: var(--c1); }
 .note { font-size: 12.5px; color: var(--fg2); margin-top: 10px; padding: 8px 10px; border-left: 2px solid var(--c2); background: rgba(129,140,248,.06); border-radius: 0 8px 8px 0; }

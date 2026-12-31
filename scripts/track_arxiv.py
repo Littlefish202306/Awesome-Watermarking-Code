@@ -1,32 +1,35 @@
-"""Track newly released watermarking papers that come with code.
+"""Track newly released watermarking papers that come with code, globally and by website module.
 
 Pipeline
-  1. Query the arXiv API for recent papers mentioning watermark(ing)/fingerprint(ing)
-     in title/abstract within relevant CS/EESS categories.
+  1. Query the arXiv API globally and/or per website module (llm_text, image, generative,
+     audio, video, model_data, 3d, other) for recent papers mentioning watermark(ing)/fingerprint(ing).
   2. Find a code link: GitHub URL in abstract / comments, otherwise the
      Hugging Face Papers API (``githubRepo`` field).
-  3. Drop papers already curated in data/papers/*.yaml, guess the category,
-     and merge into data/tracked.yaml (newest first).
+  3. Deduplicate against curated papers (data/papers/*.yaml by arXiv ID and GitHub slug)
+     and existing tracked entries, classify the module, and merge into data/tracked.yaml.
 
 Usage:
-    python scripts/track_arxiv.py --days 14
+    python scripts/track_arxiv.py --days 14 --by-module
+    python scripts/track_arxiv.py --days 14 --by-module --modules 3d,audio,image
     python scripts/track_arxiv.py --days 365 --max-results 3000   # backfill
 """
 from __future__ import annotations
 
 import argparse
+import json
 import os
 import re
 import sys
 import time
 import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import datetime, timedelta, timezone
 
 import requests
 
 sys.path.insert(0, os.path.dirname(__file__))
-from common import (github_slug, known_arxiv_ids, load_config, load_papers,  # noqa: E402
-                    load_tracked, save_tracked)
+from common import (CATEGORIES, DATA_DIR, github_slug, known_arxiv_ids,  # noqa: E402
+                    load_config, load_papers, load_tracked, save_tracked)
 
 ATOM = "{http://www.w3.org/2005/Atom}"
 ARXIV_NS = "{http://arxiv.org/schemas/atom}"
@@ -34,6 +37,36 @@ UA = {"User-Agent": "awesome-watermarking-code-bot"}
 URL_RE = re.compile(r"https?://github\.com/[\w.-]+/[\w.-]+", re.I)
 CATS = ["cs.CR", "cs.CL", "cs.CV", "cs.LG", "cs.AI", "cs.MM", "cs.SD", "eess.AS", "eess.IV",
         "cs.GR", "eess.SP", "cs.IR"]
+
+# Targeted arXiv queries per website module so niche modalities (3D, audio, video, model_data)
+# are never drowned out by high-volume LLM/diffusion submissions.
+MODULE_ARXIV_QUERIES: dict[str, str] = {
+    "llm_text": '(ti:watermark OR ti:watermarking OR ti:fingerprint) AND '
+                '(abs:"language model" OR abs:LLM OR abs:text OR abs:token OR abs:"code generation") AND '
+                '(cat:cs.CL OR cat:cs.CR OR cat:cs.LG OR cat:cs.AI)',
+    "image": '(ti:watermark OR ti:watermarking) AND '
+             '(abs:image OR abs:photo OR abs:deepfake OR abs:tamper OR abs:forensic) AND '
+             '(cat:cs.CV OR cat:cs.CR OR cat:cs.MM OR cat:eess.IV)',
+    "generative": '(ti:watermark OR ti:watermarking) AND '
+                  '(abs:diffusion OR abs:"text-to-image" OR abs:generative OR abs:"autoregressive image" OR abs:"flow matching") AND '
+                  '(cat:cs.CV OR cat:cs.CR OR cat:cs.LG)',
+    "audio": '(ti:watermark OR ti:watermarking OR abs:watermarking) AND '
+             '(ti:audio OR ti:speech OR ti:voice OR ti:music OR abs:"audio watermark" OR abs:"speech watermark") AND '
+             '(cat:cs.SD OR cat:eess.AS OR cat:cs.CR OR cat:cs.LG)',
+    "video": '(ti:watermark OR ti:watermarking OR abs:watermarking) AND '
+             '(ti:video OR abs:"video watermark" OR abs:"video diffusion") AND '
+             '(cat:cs.CV OR cat:cs.MM OR cat:cs.CR)',
+    "model_data": '(ti:watermark OR ti:watermarking OR ti:fingerprint OR ti:fingerprinting) AND '
+                  '(abs:"ownership verification" OR abs:"dataset ownership" OR abs:"model ownership" OR '
+                  'abs:backdoor OR abs:"intellectual property" OR abs:federated OR abs:"model stealing") AND '
+                  '(cat:cs.CR OR cat:cs.LG OR cat:cs.AI OR cat:cs.CV)',
+    "3d": '(ti:watermark OR ti:watermarking OR abs:watermarking) AND '
+          '(ti:3D OR ti:NeRF OR ti:mesh OR ti:Gaussian OR abs:"3D Gaussian" OR abs:3DGS OR abs:"radiance field" OR abs:"point cloud") AND '
+          '(cat:cs.CV OR cat:cs.GR OR cat:cs.CR OR cat:cs.MM)',
+    "other": '(ti:watermark OR ti:watermarking) AND '
+             '(abs:DCT OR abs:DWT OR abs:frequency OR abs:tabular OR abs:graph OR abs:steganography) AND '
+             '(cat:cs.CR OR cat:eess.SP OR cat:eess.IV OR cat:cs.MM)',
+}
 
 # keyword rules -> category (first match wins, evaluated on lower-cased title + abstract)
 RULES = [
@@ -44,7 +77,7 @@ RULES = [
     ("model_data", r"dataset (ownership|copyright|protection)|ownership verification|model (ownership|stealing|extraction|fingerprint)|"
                    r"(llm|model) fingerprint|fingerprinting (of )?(large )?(language )?models?|backdoor[- ]based watermark|"
                    r"intellectual property|federated|embedding[- ]as[- ]a[- ]service|\beaas\b|dataset inference|membership"),
-    ("generative", r"diffusion|text-to-image|latent (space|noise)|generative (image|model)|autoregressive image|tree-ring|gan\b|stable diffusion"),
+    ("generative", r"diffusion|text-to-image|latent (space|noise)|generative (image|model)|autoregressive image|tree-ring|gan\b|stable diffusion|flow matching"),
     ("llm_text", r"language model|\bllms?\b|\btext\b|token|code generation|coding agent|llm agent|machine-generated text|ai-generated text|\bnlp\b"),
     ("image", r"\bimage|photo|visual|picture"),
     ("other", r"."),
@@ -64,32 +97,32 @@ def guess_category(title: str, abstract: str) -> str:
     return "other"
 
 
-def arxiv_search(days: int, max_results: int) -> list[dict]:
-    q_terms = "(ti:watermark OR ti:watermarking OR ti:watermarks OR abs:watermarking OR abs:watermark " \
-              "OR ti:fingerprinting OR ti:fingerprint)"
-    q_cats = "(" + " OR ".join(f"cat:{c}" for c in CATS) + ")"
-    query = f"{q_terms} AND {q_cats}"
+def _query_arxiv_feed(query: str, days: int, max_results: int, label: str = "global") -> list[dict]:
     cutoff = datetime.now(timezone.utc) - timedelta(days=days)
-    out, start, page = [], 0, 200
+    out, start, page = [], 0, min(200, max_results)
     while start < max_results:
         for attempt in range(5):
             try:
                 r = requests.get("https://export.arxiv.org/api/query", headers=UA, timeout=90, params={
                     "search_query": query, "sortBy": "submittedDate", "sortOrder": "descending",
-                    "start": start, "max_results": page})
-                if r.status_code == 200 and "<entry>" in r.text:
+                    "start": start, "max_results": min(page, max_results - start)})
+                if r.status_code == 200 and "<feed" in r.text:
                     break
             except requests.RequestException:
                 pass
             time.sleep(5 * (attempt + 1))
         else:
-            print(f"  arXiv returned nothing at start={start}; stopping")
+            print(f"  [{label}] arXiv returned nothing at start={start}; stopping")
             break
         root = ET.fromstring(r.text)
         entries = root.findall(f"{ATOM}entry")
+        if not entries:
+            break
         stop = False
         for e in entries:
             published = e.findtext(f"{ATOM}published") or ""
+            if not published:
+                continue
             dt = datetime.fromisoformat(published.replace("Z", "+00:00"))
             if dt < cutoff:
                 stop = True
@@ -105,7 +138,7 @@ def arxiv_search(days: int, max_results: int) -> list[dict]:
                 "primary": (e.find(f"{ARXIV_NS}primary_category").get("term")
                             if e.find(f"{ARXIV_NS}primary_category") is not None else ""),
             })
-        print(f"  fetched {start + len(entries)} (kept {len(out)})")
+        print(f"  [{label}] fetched {start + len(entries)} (kept {len(out)})")
         if stop or len(entries) < page:
             break
         start += page
@@ -113,9 +146,33 @@ def arxiv_search(days: int, max_results: int) -> list[dict]:
     return out
 
 
+def arxiv_search(days: int, max_results: int) -> list[dict]:
+    q_terms = "(ti:watermark OR ti:watermarking OR ti:watermarks OR abs:watermarking OR abs:watermark " \
+              "OR ti:fingerprinting OR ti:fingerprint)"
+    q_cats = "(" + " OR ".join(f"cat:{c}" for c in CATS) + ")"
+    query = f"{q_terms} AND {q_cats}"
+    return _query_arxiv_feed(query, days=days, max_results=max_results, label="global")
+
+
+def arxiv_search_by_module(days: int, modules: list[str], per_module_max: int) -> list[dict]:
+    by_id: dict[str, dict] = {}
+    for mod in modules:
+        q = MODULE_ARXIV_QUERIES.get(mod)
+        if not q:
+            continue
+        print(f"[track:{mod}] querying arXiv for last {days} days ...")
+        items = _query_arxiv_feed(q, days=days, max_results=per_module_max, label=mod)
+        for it in items:
+            if it["arxiv"] not in by_id:
+                it["_hint_module"] = mod
+                by_id[it["arxiv"]] = it
+        time.sleep(3)
+    return list(by_id.values())
+
+
 def find_code(item: dict, use_hf: bool) -> tuple[str | None, str | None]:
     for field in ("abstract", "comment"):
-        for u in URL_RE.findall(item[field]):
+        for u in URL_RE.findall(item.get(field, "")):
             u = u.rstrip(".,;)")
             if s := github_slug(u):
                 return f"https://github.com/{s}", field
@@ -186,13 +243,35 @@ def refilter() -> int:
     return 0
 
 
+def update_weekly_report(latest_added: list[dict]) -> None:
+    report_path = DATA_DIR / "weekly_report.json"
+    report = {}
+    if report_path.exists():
+        try:
+            report = json.loads(report_path.read_text(encoding="utf-8"))
+        except ValueError:
+            report = {}
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    if report.get("date") != today:
+        report = {"date": today, "latest": [], "classics_promoted": [], "classics_tracked": []}
+    report["latest"] = latest_added
+    report_path.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
 def main() -> int:
-    cfg = load_config().get("tracker", {})
+    full_cfg = load_config()
+    cfg = full_cfg.get("tracker", {})
+    auto_cfg = full_cfg.get("auto_update", {})
     ap = argparse.ArgumentParser()
-    ap.add_argument("--days", type=int, default=cfg.get("days", 14))
+    ap.add_argument("--days", type=int, default=auto_cfg.get("latest_days", cfg.get("days", 14)))
     ap.add_argument("--max-results", type=int, default=cfg.get("max_results", 1000))
+    ap.add_argument("--per-module-max", type=int, default=auto_cfg.get("per_module_latest", 80))
+    ap.add_argument("--by-module", action="store_true",
+                    help="run targeted arXiv queries per website module in addition to global search")
+    ap.add_argument("--modules", default="all",
+                    help="comma-separated module keys (default: all)")
     ap.add_argument("--no-hf", action="store_true", help="skip Hugging Face Papers lookup")
-    ap.add_argument("--max-entries", type=int, default=cfg.get("max_entries", 1000))
+    ap.add_argument("--max-entries", type=int, default=cfg.get("max_entries", 1500))
     ap.add_argument("--refilter", action="store_true",
                     help="re-check relevance of existing tracked entries (re-fetches abstracts) and exit")
     args = ap.parse_args()
@@ -200,14 +279,30 @@ def main() -> int:
     if args.refilter:
         return refilter()
 
-    curated = known_arxiv_ids(load_papers())
+    papers = load_papers()
+    curated_ids = known_arxiv_ids(papers)
+    curated_slugs = {s.lower() for p in papers if (s := github_slug(p.get("code")))}
     tracked = {t["arxiv"]: t for t in load_tracked()}
-    print(f"[track] searching arXiv for the last {args.days} days ...")
-    items = arxiv_search(args.days, args.max_results)
 
-    new = 0
-    for it in items:
-        if it["arxiv"] in curated or not is_relevant(it):
+    all_mods = list(auto_cfg.get("modules") or CATEGORIES.keys())
+    selected_mods = all_mods if args.modules.strip().lower() == "all" else [
+        m.strip() for m in args.modules.split(",") if m.strip() in CATEGORIES
+    ]
+
+    by_id: dict[str, dict] = {}
+    if args.by_module:
+        for it in arxiv_search_by_module(args.days, selected_mods, args.per_module_max):
+            by_id[it["arxiv"]] = it
+    # Always run global catch-all when searching all modules (or when --by-module is not set)
+    if not args.by_module or args.modules.strip().lower() == "all":
+        print(f"[track:global] searching arXiv for the last {args.days} days ...")
+        for it in arxiv_search(args.days, args.max_results):
+            by_id.setdefault(it["arxiv"], it)
+
+    new_items: list[dict] = []
+    by_cat_new: Counter = Counter()
+    for it in by_id.values():
+        if it["arxiv"] in curated_ids or not is_relevant(it):
             continue
         prev = tracked.get(it["arxiv"])
         if prev and prev.get("code"):
@@ -215,30 +310,44 @@ def main() -> int:
         code, src = find_code(it, use_hf=not args.no_hf)
         if not code:
             continue
+        slug = github_slug(code)
+        if slug and slug.lower() in curated_slugs:
+            continue
+        cat = guess_category(it["title"], it["abstract"])
+        if args.modules.strip().lower() != "all" and cat not in selected_mods:
+            continue
         n = len(it["authors"])
-        tracked[it["arxiv"]] = {
+        entry = {
             "arxiv": it["arxiv"],
             "title": it["title"],
             "authors": ", ".join(it["authors"][:3]) + (" et al." if n > 3 else ""),
             "date": it["date"],
             "code": code,
             "code_source": src,
-            "category": guess_category(it["title"], it["abstract"]),
+            "category": cat,
             "primary": it["primary"],
+            "discovery": "latest",
         }
+        tracked[it["arxiv"]] = entry
         if not prev:
-            new += 1
-            print(f"  + [{tracked[it['arxiv']]['category']}] {it['title'][:90]}")
+            new_items.append({"arxiv": entry["arxiv"], "title": entry["title"],
+                              "category": cat, "code": code, "date": entry["date"]})
+            by_cat_new[cat] += 1
+            print(f"  + [{cat}] {it['title'][:90]}")
 
     # drop anything that has since been curated
-    entries = [t for a, t in tracked.items() if a not in curated]
+    entries = [t for a, t in tracked.items() if a not in curated_ids]
     entries.sort(key=lambda t: (t["date"], t["arxiv"]), reverse=True)
     save_tracked(entries[: args.max_entries])
-    print(f"[track] {new} new paper(s) with code; {len(entries)} tracked in total")
+    update_weekly_report(new_items)
+
+    breakdown = ", ".join(f"{k}={v}" for k, v in by_cat_new.items()) or "none"
+    print(f"[track] {len(new_items)} new latest paper(s) with code ({breakdown}); {len(entries)} tracked in total")
     gh_out = os.environ.get("GITHUB_OUTPUT")
     if gh_out:
         with open(gh_out, "a") as f:
-            f.write(f"new_papers={new}\n")
+            f.write(f"new_papers={len(new_items)}\n")
+            f.write(f"latest_breakdown={breakdown}\n")
     return 0
 
 

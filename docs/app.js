@@ -33,7 +33,7 @@ const T = {
     officialOnly: 'Official code only', allCat: 'All', allType: 'All method types', allYear: 'All years',
     search: 'Search title, author, tag, repo…', results: n => `${n} papers`, more: 'Show more',
     unofficial: 'unofficial', archived: 'archived', code: 'Code', paper: 'Paper', bib: 'BibTeX', weights: 'Weights', copied: 'BibTeX copied',
-    pending: 'auto-discovered, category guessed', fresh: 'new',
+    pending: 'auto-discovered, category guessed', fresh: 'new', classic: 'Classic',
     videosE: 'Videos', videosT: 'Talks, explainers & shorts', videosD: 'Learn the field in minutes — and share them to spread the word about watermarking.',
     vAll: 'All', vZh: '中文', vEn: 'English', vShort: 'Shorts', vTalk: 'Talks & papers',
     kind: { talk: 'Talk', explainer: 'Explainer', short: 'Short', paper: 'Paper reading', podcast: 'Podcast' },
@@ -73,7 +73,7 @@ const T = {
     officialOnly: '仅官方代码', allCat: '全部', allType: '全部方法类型', allYear: '全部年份',
     search: '搜索标题、作者、标签、仓库…', results: n => `共 ${n} 篇`, more: '加载更多',
     unofficial: '非官方', archived: '已归档', code: '代码', paper: '论文', bib: 'BibTeX', weights: '权重', copied: '已复制 BibTeX',
-    pending: '自动发现，类别为推断', fresh: '新',
+    pending: '自动发现，类别为推断', fresh: '新', classic: '经典补录',
     videosE: '视频', videosT: '讲座、科普与短视频', videosD: '几分钟入门水印领域 —— 也欢迎转发，让更多人了解水印技术。',
     vAll: '全部', vZh: '中文', vEn: 'English', vShort: '短视频', vTalk: '讲座与论文解读',
     kind: { talk: '学术报告', explainer: '科普讲解', short: '短视频', paper: '论文解读', podcast: '播客' },
@@ -300,7 +300,7 @@ function card(p, i) {
     <div class="head"><span class="cat-l">${ic(p.category)}${esc(catLabel(p.category))}</span>${starHtml(p.stars)}</div>
     <h3>${paperUrl ? `<a href="${esc(paperUrl)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title)}</h3>
     <div class="meta">${venueHtml}${esc(authors)}</div>
-    <div class="badges">${p.type ? `<span class="badge">${esc(p.type)}</span>` : ''}${p.fresh ? `<span class="badge new">${t('fresh')}</span>` : ''}
+    <div class="badges">${p.type ? `<span class="badge">${esc(p.type)}</span>` : ''}${p.fresh ? (p.discovery === 'classic' ? `<span class="badge classic">${t('classic')}</span>` : `<span class="badge new">${t('fresh')}</span>`) : ''}
       ${p.official === false ? `<span class="badge warn">${t('unofficial')}</span>` : ''}${p.archived ? `<span class="badge warn">${t('archived')}</span>` : ''}
       ${p.framework ? `<span class="badge">${esc(p.framework)}</span>` : ''}
       ${lic ? `<span class="badge repro">${esc(lic)}</span>` : ''}
