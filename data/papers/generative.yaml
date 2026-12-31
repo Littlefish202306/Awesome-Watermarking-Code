@@ -7,7 +7,9 @@ entries:
   code: https://github.com/ningyu1991/ArtificialGANFingerprints
   framework: PyTorch
   type: Training-data watermark
-  tags: [GAN, fingerprint]
+  tags:
+  - GAN
+  - fingerprint
 - title: Responsible Disclosure of Generative Models Using Scalable Fingerprinting
   arxiv: '2012.08726'
   venue: ICLR
@@ -15,7 +17,9 @@ entries:
   code: https://github.com/ningyu1991/ScalableGANFingerprints
   framework: PyTorch
   type: Model fine-tuning
-  tags: [GAN, scalable fingerprint]
+  tags:
+  - GAN
+  - scalable fingerprint
 - title: 'The Stable Signature: Rooting Watermarks in Latent Diffusion Models'
   arxiv: '2303.15435'
   venue: ICCV
@@ -23,7 +27,9 @@ entries:
   code: https://github.com/facebookresearch/stable_signature
   framework: PyTorch
   type: Model fine-tuning
-  tags: [VAE decoder fine-tuning, LDM]
+  tags:
+  - VAE decoder fine-tuning
+  - LDM
 - title: A Recipe for Watermarking Diffusion Models
   arxiv: '2303.10137'
   venue: arXiv
@@ -31,7 +37,9 @@ entries:
   code: https://github.com/yunqing-me/WatermarkDM
   framework: PyTorch
   type: Model fine-tuning
-  tags: [unconditional, text-to-image]
+  tags:
+  - unconditional
+  - text-to-image
 - title: 'Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust'
   arxiv: '2305.20030'
   venue: NeurIPS
@@ -39,7 +47,10 @@ entries:
   code: https://github.com/YuxinWenRick/tree-ring-watermark
   framework: PyTorch
   type: Initial-noise (semantic)
-  tags: [Fourier, DDIM inversion, training-free]
+  tags:
+  - Fourier
+  - DDIM inversion
+  - training-free
 - title: 'Gaussian Shading: Provable Performance-Lossless Image Watermarking for Diffusion Models'
   arxiv: '2404.04956'
   venue: CVPR
@@ -47,7 +58,9 @@ entries:
   code: https://github.com/bsmhmmlf/Gaussian-Shading
   framework: PyTorch
   type: Initial-noise (semantic)
-  tags: [lossless, training-free]
+  tags:
+  - lossless
+  - training-free
 - title: 'RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification'
   arxiv: '2404.14055'
   venue: ECCV
@@ -55,7 +68,9 @@ entries:
   code: https://github.com/showlab/RingID
   framework: PyTorch
   type: Initial-noise (semantic)
-  tags: [multi-key, Tree-Ring]
+  tags:
+  - multi-key
+  - Tree-Ring
 - title: An Undetectable Watermark for Generative Image Models
   arxiv: '2410.07369'
   venue: ICLR
@@ -63,7 +78,10 @@ entries:
   code: https://github.com/XuandongZhao/PRC-Watermark
   framework: PyTorch
   type: Initial-noise (semantic)
-  tags: [PRC, pseudorandom code, undetectable]
+  tags:
+  - PRC
+  - pseudorandom code
+  - undetectable
 - title: 'ROBIN: Robust and Invisible Watermarks for Diffusion Models with Adversarial Optimization'
   arxiv: '2411.03862'
   venue: NeurIPS
@@ -71,7 +89,8 @@ entries:
   code: https://github.com/Hannah1102/ROBIN
   framework: PyTorch
   type: Initial-noise (semantic)
-  tags: [adversarial optimization]
+  tags:
+  - adversarial optimization
 - title: 'WOUAF: Weight Modulation for User Attribution and Fingerprinting in Text-to-Image Diffusion Models'
   arxiv: '2306.04744'
   venue: CVPR
@@ -79,7 +98,8 @@ entries:
   code: https://github.com/kylemin/WOUAF
   framework: PyTorch
   type: Model fine-tuning
-  tags: [user attribution]
+  tags:
+  - user attribution
 - title: 'AquaLoRA: Toward White-box Protection for Customized Stable Diffusion Models via Watermark LoRA'
   arxiv: '2405.11135'
   venue: ICML
@@ -87,7 +107,9 @@ entries:
   code: https://github.com/Georgefwt/AquaLoRA
   framework: PyTorch
   type: Model fine-tuning
-  tags: [LoRA, white-box]
+  tags:
+  - LoRA
+  - white-box
 - title: Attack-Resilient Image Watermarking Using Stable Diffusion
   arxiv: '2401.04247'
   venue: NeurIPS
@@ -95,7 +117,9 @@ entries:
   code: https://github.com/zhanglijun95/ZoDiac
   framework: PyTorch
   type: Encoder-decoder (post-hoc)
-  tags: [ZoDiac, latent optimization]
+  tags:
+  - ZoDiac
+  - latent optimization
 - title: A Watermark-Conditioned Diffusion Model for IP Protection
   arxiv: '2403.10893'
   venue: ECCV
@@ -103,7 +127,9 @@ entries:
   code: https://github.com/rmin2000/WaDiff
   framework: PyTorch
   type: Model fine-tuning
-  tags: [WaDiff, user identification]
+  tags:
+  - WaDiff
+  - user identification
 - title: 'Latent Watermark: Inject and Detect Watermarks in Latent Diffusion Space'
   arxiv: '2404.00230'
   venue: arXiv
@@ -111,7 +137,8 @@ entries:
   code: https://github.com/RichardSunnyMeng/LatentWatermark-official-codes
   framework: PyTorch
   type: Latent-space
-  tags: [latent space]
+  tags:
+  - latent space
 - title: Watermarking Autoregressive Image Generation
   arxiv: '2506.16349'
   venue: arXiv
@@ -119,7 +146,9 @@ entries:
   code: https://github.com/facebookresearch/wmar
   framework: PyTorch
   type: Autoregressive (token-level)
-  tags: [autoregressive, token watermark]
+  tags:
+  - autoregressive
+  - token watermark
 - title: Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models
   arxiv: '2412.03283'
   venue: CVPR
@@ -127,7 +156,10 @@ entries:
   code: https://github.com/and-mill/semantic-forgery
   framework: PyTorch
   type: Attack
-  tags: [forgery, Tree-Ring, Gaussian Shading]
+  tags:
+  - forgery
+  - Tree-Ring
+  - Gaussian Shading
 - title: 'MarkDiffusion: An Open-Source Toolkit for Generative Watermarking of Latent Diffusion Models'
   arxiv: '2509.10569'
   venue: arXiv
@@ -135,5 +167,31 @@ entries:
   code: https://github.com/THU-BPM/MarkDiffusion
   framework: PyTorch
   type: Toolkit / benchmark
-  tags: [toolkit, Tree-Ring, Gaussian Shading, ROBIN, PRC, ...]
+  tags:
+  - toolkit
+  - Tree-Ring
+  - Gaussian Shading
+  - ROBIN
+  - PRC
+  - '...'
   note: Unified implementations of diffusion watermarks (image and video) with evaluation pipelines.
+- title: 'SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-image Diffusion Models'
+  arxiv: '2412.04852'
+  venue: CVPR
+  year: 2024
+  code: https://github.com/taco-group/SleeperMark
+  type: Fine-tuning / in-generation
+  tags:
+  - auto-curated
+  added: '2026-12-31'
+  framework: PyTorch
+- title: Mirror Diffusion Models for Constrained and Watermarked Generation
+  arxiv: '2310.01236'
+  venue: NeurIPS
+  year: 2023
+  code: https://github.com/ghliu/mdm
+  type: Diffusion / generative
+  tags:
+  - auto-curated
+  added: '2026-12-31'
+  framework: PyTorch

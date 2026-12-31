@@ -514,6 +514,17 @@
    "published": "2023-09-29",
    "title": "Robustness of AI-Image Detectors: Fundamental Limits and Practical Attacks"
   },
+  "2310.01236": {
+   "authors": [
+    "Guan-Horng Liu",
+    "Tianrong Chen",
+    "Evangelos A. Theodorou",
+    "Molei Tao"
+   ],
+   "n_authors": 4,
+   "published": "2023-10-02",
+   "title": "Mirror Diffusion Models for Constrained and Watermarked Generation"
+  },
   "2310.03991": {
    "authors": [
     "Abe Bohan Hou",
@@ -847,6 +858,17 @@
    "published": "2024-03-20",
    "title": "An Entropy-based Text Watermarking Detection Method"
   },
+  "2403.17983": {
+   "authors": [
+    "Tarun Suresh",
+    "Shubham Ugare",
+    "Gagandeep Singh",
+    "Sasa Misailovic"
+   ],
+   "n_authors": 4,
+   "published": "2024-03-24",
+   "title": "Is The Watermarking Of LLM-Generated Code Robust?"
+  },
   "2404.00230": {
    "authors": [
     "Zheling Meng",
@@ -1050,6 +1072,17 @@
    "published": "2024-09-20",
    "title": "3D-GSW: 3D Gaussian Splatting for Robust Watermarking"
   },
+  "2409.19627": {
+   "authors": [
+    "Pengcheng Li",
+    "Xulong Zhang",
+    "Jing Xiao",
+    "Jianzong Wang"
+   ],
+   "n_authors": 4,
+   "published": "2024-09-29",
+   "title": "IDEAW: Robust Neural Audio Watermarking with Invertible Dual-Embedding"
+  },
   "2410.03537": {
    "authors": [
     "Nikola Jovanović",
@@ -1167,6 +1200,19 @@
    "n_authors": 5,
    "published": "2024-12-04",
    "title": "Black-Box Forgery Attacks on Semantic Watermarks for Diffusion Models"
+  },
+  "2412.04852": {
+   "authors": [
+    "Zilan Wang",
+    "Junfeng Guo",
+    "Jiacheng Zhu",
+    "Yiming Li",
+    "Heng Huang",
+    "Muhao Chen"
+   ],
+   "n_authors": 7,
+   "published": "2024-12-06",
+   "title": "SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-image Diffusion Models"
   },
   "2412.09492": {
    "authors": [
@@ -1357,7 +1403,7 @@
  "repos": {
   "0xD009/FARI": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "0xD009/FARI",
    "language": "Python",
    "license": "MIT",
@@ -1367,7 +1413,7 @@
   },
   "0xD009/T2SMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "0xD009/T2SMark",
    "language": "Python",
    "license": "Apache-2.0",
@@ -1377,7 +1423,7 @@
   },
   "920927/ONRW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "920927/ONRW",
    "language": "Python",
    "license": null,
@@ -1387,7 +1433,7 @@
   },
   "AIResearch-Group/NeuralMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "AIResearch-Group/NeuralMark",
    "language": "Python",
    "license": null,
@@ -1397,7 +1443,7 @@
   },
   "Alphawarheads/Watermark_Spoofing": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Alphawarheads/Watermark_Spoofing",
    "language": "Python",
    "license": "MIT",
@@ -1407,7 +1453,7 @@
   },
   "Asatheesh6561/CAT": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Asatheesh6561/CAT",
    "language": "Python",
    "license": "MIT",
@@ -1417,7 +1463,7 @@
   },
   "BaichengDanny/RMCW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "BaichengDanny/RMCW",
    "language": null,
    "license": null,
@@ -1427,7 +1473,7 @@
   },
   "Batorskq/CertMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Batorskq/CertMark",
    "language": "Python",
    "license": "MIT",
@@ -1437,7 +1483,7 @@
   },
   "Batorskq/PinIt": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Batorskq/PinIt",
    "language": "Python",
    "license": "MIT",
@@ -1447,7 +1493,7 @@
   },
   "BigBang019/Deep3DMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "BigBang019/Deep3DMark",
    "language": "Python",
    "license": null,
@@ -1457,7 +1503,7 @@
   },
   "Carol-Long/CC_Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Carol-Long/CC_Watermark",
    "language": "Python",
    "license": null,
@@ -1467,7 +1513,7 @@
   },
   "Carol-gutianle/IE": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Carol-gutianle/IE",
    "language": "Python",
    "license": null,
@@ -1477,7 +1523,7 @@
   },
   "D-Diaa/SwordStamp": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "D-Diaa/SwordStamp",
    "language": "Python",
    "license": "MIT",
@@ -1487,7 +1533,7 @@
   },
   "DAI-Lab/RivaGAN": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "DAI-Lab/RivaGAN",
    "language": "Python",
    "license": "MIT",
@@ -1497,7 +1543,7 @@
   },
   "DavidC1212/craw": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "DavidC1212/craw",
    "language": "Python",
    "license": "GPL-3.0",
@@ -1507,7 +1553,7 @@
   },
   "DorTsur/HeavyWater_SimplexWater": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "DorTsur/HeavyWater_SimplexWater",
    "language": "Python",
    "license": "MIT",
@@ -1517,7 +1563,7 @@
   },
   "DrankXs/AdaptiveStealingWatermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "DrankXs/AdaptiveStealingWatermark",
    "language": "Jupyter Notebook",
    "license": null,
@@ -1527,7 +1573,7 @@
   },
   "DrankXs/BalancedWatermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "DrankXs/BalancedWatermark",
    "language": "Python",
    "license": null,
@@ -1537,7 +1583,7 @@
   },
   "Dshm212/CHIP": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Dshm212/CHIP",
    "language": "Python",
    "license": null,
@@ -1547,7 +1593,7 @@
   },
   "Ezharjan/SteganoPrompt": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Ezharjan/SteganoPrompt",
    "language": "HTML",
    "license": "MIT",
@@ -1557,7 +1603,7 @@
   },
   "Georgefwt/AquaLoRA": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Georgefwt/AquaLoRA",
    "language": "Python",
    "license": null,
@@ -1567,7 +1613,7 @@
   },
   "GurvanR/FLIPS-LLM-Instance-Fingerprinting": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "GurvanR/FLIPS-LLM-Instance-Fingerprinting",
    "language": "Python",
    "license": "MIT",
@@ -1577,7 +1623,7 @@
   },
   "Hannah1102/ROBIN": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Hannah1102/ROBIN",
    "language": "Python",
    "license": null,
@@ -1586,13 +1632,13 @@
    "stars": 47
   },
   "JagadeeshAI/BackFlush": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "ok": false,
    "status": 404
   },
   "JiiahaoXU/MajorMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "JiiahaoXU/MajorMark",
    "language": null,
    "license": null,
@@ -1602,7 +1648,7 @@
   },
   "JiiahaoXU/TraMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "JiiahaoXU/TraMark",
    "language": "Python",
    "license": null,
@@ -1612,7 +1658,7 @@
   },
   "JiiahaoXU/XMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "JiiahaoXU/XMark",
    "language": "Python",
    "license": null,
@@ -1622,7 +1668,7 @@
   },
   "Jozenn/ArtistAuditor": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Jozenn/ArtistAuditor",
    "language": "Python",
    "license": null,
@@ -1632,7 +1678,7 @@
   },
   "JunfengGo/Domain-Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "JunfengGo/Domain-Watermark",
    "language": "Python",
    "license": null,
@@ -1642,7 +1688,7 @@
   },
   "KAHIMWONG/FontGuard": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "KahimWong/FontGuard",
    "language": "Python",
    "license": "MIT",
@@ -1652,7 +1698,7 @@
   },
   "KR-0822/TCD": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "KR-0822/TCD",
    "language": "Python",
    "license": null,
@@ -1662,7 +1708,7 @@
   },
   "KYRIE-LI11/VideoMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "KYRIE-LI11/VideoMark",
    "language": "Python",
    "license": null,
@@ -1672,7 +1718,7 @@
   },
   "KahimWong/E2E-LLM-Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "KahimWong/E2EMark",
    "language": "Python",
    "license": "MIT",
@@ -1682,7 +1728,7 @@
   },
   "Kasraarabi/SEAL": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Kasraarabi/SEAL",
    "language": "Python",
    "license": "MIT",
@@ -1692,7 +1738,7 @@
   },
   "Kunhao18/WASH": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Kunhao18/WASH",
    "language": "JavaScript",
    "license": "Apache-2.0",
@@ -1702,7 +1748,7 @@
   },
   "LUMIA-Group/AWM": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "LUMIA-Group/AWM",
    "language": "Python",
    "license": null,
@@ -1712,7 +1758,7 @@
   },
   "LUMIA-Group/HuRef": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "LUMIA-Group/HuRef",
    "language": "Python",
    "license": null,
@@ -1722,7 +1768,7 @@
   },
   "LabRAI/GraphIP-Bench": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "LabRAI/GraphIP-Bench",
    "language": "Python",
    "license": "MIT",
@@ -1732,7 +1778,7 @@
   },
   "Leyi-Qi/Cert-LAS": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Leyi-Qi/Cert-LAS",
    "language": "Python",
    "license": "Apache-2.0",
@@ -1742,7 +1788,7 @@
   },
   "LingXiang2023/IBRSteG": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "LingXiang2023/IBRSteG",
    "language": "Python",
    "license": "NOASSERTION",
@@ -1752,7 +1798,7 @@
   },
   "Loche2/GREW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Loche2/GREW",
    "language": "Python",
    "license": null,
@@ -1762,7 +1808,7 @@
   },
   "Map1eWu/SelfAuthDiffusion": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Map1eWu/SelfAuthDiffusion",
    "language": "Python",
    "license": "MIT",
@@ -1772,7 +1818,7 @@
   },
   "MrCrims/I2VWM-Robust-Watermarking-for-Image-to-Video-Generation": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "MrCrims/LoT-Pass-Long-term-robust-Image-Watermarking-for-Image-to-Video-Generation",
    "language": "Python",
    "license": "MIT",
@@ -1782,7 +1828,7 @@
   },
   "NarcissusEx/GuardSplat": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "NarcissusEx/GuardSplat",
    "language": "Python",
    "license": null,
@@ -1792,7 +1838,7 @@
   },
   "NcepuQiaoTing/CertDW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "NcepuQiaoTing/CertDW",
    "language": "Python",
    "license": null,
@@ -1802,7 +1848,7 @@
   },
   "NcepuQiaoTing/DSSmoothing": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "NcepuQiaoTing/DSSmoothing",
    "language": null,
    "license": null,
@@ -1812,7 +1858,7 @@
   },
   "NusIoraPrivacy/TRACE": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "NusIoraPrivacy/TRACE",
    "language": null,
    "license": null,
@@ -1821,13 +1867,13 @@
    "stars": 0
   },
   "OTT0-OTO/RLCracker": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "ok": false,
    "status": 404
   },
   "Original-Pictures/soft-bindings-benchmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Original-Pictures/soft-bindings-benchmark",
    "language": "TeX",
    "license": "Apache-2.0",
@@ -1837,7 +1883,7 @@
   },
   "PMark-repo/PMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Z1zs/PMark",
    "language": "Python",
    "license": null,
@@ -1845,9 +1891,19 @@
    "pushed_at": "2025-12-10",
    "stars": 5
   },
+  "PecholaL/IDEAW": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "PecholaL/IDEAW",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "ok": true,
+   "pushed_at": "2024-11-11",
+   "stars": 32
+  },
   "PorUna-byte/Gumbelsoft": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "PorUna-byte/Gumbelsoft",
    "language": "Python",
    "license": null,
@@ -1857,7 +1913,7 @@
   },
   "Pragati-Meshram/DAWN": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Pragati-Meshram/DAWN",
    "language": "Python",
    "license": null,
@@ -1867,7 +1923,7 @@
   },
   "Prog-Jacob/watermarking-eeg-models": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Prog-Jacob/watermarking-eeg-models",
    "language": "Python",
    "license": "GPL-3.0",
@@ -1877,7 +1933,7 @@
   },
   "PunkyKnife/SAC-Copula": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "PunkyKnife/SAC-Copula",
    "language": "Python",
    "license": null,
@@ -1887,7 +1943,7 @@
   },
   "QingyuLiu/PAI": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "QingyuLiu/PAI",
    "language": "Python",
    "license": null,
@@ -1897,7 +1953,7 @@
   },
   "Qinkaiyu/StealthMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Qinkaiyu/StealthMark",
    "language": "Python",
    "license": null,
@@ -1907,7 +1963,7 @@
   },
   "Radiant0726/CBW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Radiant0726/CBW",
    "language": null,
    "license": null,
@@ -1917,7 +1973,7 @@
   },
   "Rambo-Yi/Gaussian-Shannon": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Rambo-Yi/Gaussian-Shannon",
    "language": "Python",
    "license": "MIT",
@@ -1926,9 +1982,14 @@
    "stars": 4
   },
   "Reckl4ss/RenderMark": {
-   "checked": "2026-12-29",
-   "ok": false,
-   "status": 404
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "Reckl4ss/RenderMark",
+   "language": "Python",
+   "license": "MIT",
+   "ok": true,
+   "pushed_at": "2026-12-30",
+   "stars": 1
   },
   "RichardSunnyMeng/LatentWatermark": {
    "checked": "2026-12-29",
@@ -1938,7 +1999,7 @@
   },
   "RichardSunnyMeng/LatentWatermark-official-codes": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "RichardSunnyMeng/LatentWatermark-official-codes",
    "language": "Python",
    "license": null,
@@ -1948,7 +2009,7 @@
   },
   "S-Abdelnabi/awt": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "S-Abdelnabi/awt",
    "language": "Jupyter Notebook",
    "license": null,
@@ -1958,7 +2019,7 @@
   },
   "SPIN-UMass/VidStamp": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "SPIN-UMass/VidStamp",
    "language": "Python",
    "license": "MIT",
@@ -1968,7 +2029,7 @@
   },
   "ShiFangming0823/AuthenLoRA": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ShiFangming0823/AuthenLoRA",
    "language": "Python",
    "license": null,
@@ -1978,17 +2039,17 @@
   },
   "ShieldMnt/invisible-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ShieldMnt/invisible-watermark",
    "language": "Python",
    "license": "MIT",
    "ok": true,
    "pushed_at": "2023-09-23",
-   "stars": 1995
+   "stars": 1994
   },
   "Shilin-LU/VINE": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Shilin-LU/VINE",
    "language": "Python",
    "license": "NOASSERTION",
@@ -1998,7 +2059,7 @@
   },
   "Shinwoo-Park/WaterMod": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Shinwoo-Park/WaterMod",
    "language": "Python",
    "license": null,
@@ -2008,7 +2069,7 @@
   },
   "Shinwoo-Park/luna_watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Shinwoo-Park/luna_watermark",
    "language": "Python",
    "license": null,
@@ -2018,7 +2079,7 @@
   },
   "Shinwoo-Park/stela_watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Shinwoo-Park/stela_watermark",
    "language": "Python",
    "license": null,
@@ -2028,7 +2089,7 @@
   },
   "ShuchanWang/flow-matching-dynamics-watermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ShuchanWang/flow-matching-dynamics-watermarking",
    "language": "Python",
    "license": "MIT",
@@ -2038,7 +2099,7 @@
   },
   "Silwan5z/neural-audio-watermark-collusion-attack": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Silwan5z/neural-audio-watermark-collusion-attack",
    "language": "Python",
    "license": "MIT",
@@ -2048,7 +2109,7 @@
   },
   "Suchenl/TAG-WM": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Suchenl/TAG-WM",
    "language": "Python",
    "license": "MIT",
@@ -2058,7 +2119,7 @@
   },
   "Sugewud/Safe-Sora": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Zihan-Su/Safe-Sora",
    "language": "Python",
    "license": null,
@@ -2068,7 +2129,7 @@
   },
   "THU-BPM/CHORD": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-BPM/CHORD",
    "language": "Python",
    "license": "MIT",
@@ -2078,7 +2139,7 @@
   },
   "THU-BPM/MarkDiffusion": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-BPM/MarkDiffusion",
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
@@ -2088,7 +2149,7 @@
   },
   "THU-BPM/MarkLLM": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-BPM/MarkLLM",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2098,7 +2159,7 @@
   },
   "THU-BPM/Robust_Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-BPM/Robust_Watermark",
    "language": "Python",
    "license": null,
@@ -2108,7 +2169,7 @@
   },
   "THU-BPM/WaterSeeker": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-BPM/WaterSeeker",
    "language": "Python",
    "license": null,
@@ -2118,7 +2179,7 @@
   },
   "THU-BPM/Watermark-Radioactivity-Attack": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-BPM/Watermark-Radioactivity-Attack",
    "language": "Python",
    "license": null,
@@ -2128,7 +2189,7 @@
   },
   "THU-BPM/unforgeable_watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-BPM/unforgeable_watermark",
    "language": "Python",
    "license": null,
@@ -2138,7 +2199,7 @@
   },
   "THU-KEG/WaterBench": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THU-KEG/WaterBench",
    "language": "Python",
    "license": "MIT",
@@ -2148,7 +2209,7 @@
   },
   "THUYimingLi/DVBW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THUYimingLi/DVBW",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2158,7 +2219,7 @@
   },
   "THUYimingLi/MOVE": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THUYimingLi/MOVE",
    "language": null,
    "license": "Apache-2.0",
@@ -2168,7 +2229,7 @@
   },
   "THUYimingLi/Untargeted_Backdoor_Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "THUYimingLi/Untargeted_Backdoor_Watermark",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2178,7 +2239,7 @@
   },
   "TheLovesOfLadyPurple/RAIN-lightweight-NN-for-one-step-semantic-watermark-extraction": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "TheLovesOfLadyPurple/RAIN-lightweight-NN-for-one-step-semantic-watermark-extraction",
    "language": "Python",
    "license": "AGPL-3.0",
@@ -2188,7 +2249,7 @@
   },
   "TianhaoMa5/DenoMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "TianhaoMa5/DenMark",
    "language": "Python",
    "license": "MIT",
@@ -2198,7 +2259,7 @@
   },
   "TimbreWatermarking/TimbreWatermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "TimbreWatermarking/TimbreWatermarking",
    "language": "Python",
    "license": "GPL-3.0",
@@ -2208,7 +2269,7 @@
   },
   "TimeLovercc/CodeTracer": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "TimeLovercc/CodeTracer",
    "language": "Python",
    "license": null,
@@ -2218,7 +2279,7 @@
   },
   "Tongzhou0101/MetaSeal": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Tongzhou0101/MetaSeal",
    "language": "Python",
    "license": null,
@@ -2228,17 +2289,17 @@
   },
   "Tooooa/AgentMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Tooooa/AgentMark",
    "language": "Python",
    "license": "MIT",
    "ok": true,
    "pushed_at": "2026-04-08",
-   "stars": 103
+   "stars": 104
   },
   "TuBui/RoSteALS": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "TuBui/RoSteALS",
    "language": "Python",
    "license": "NOASSERTION",
@@ -2248,7 +2309,7 @@
   },
   "Twilight92z/Quantize-Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Twilight92z/Quantize-Watermark",
    "language": "Python",
    "license": null,
@@ -2258,7 +2319,7 @@
   },
   "UCF-ML-Research/SIF-VLM-Fingerprint": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "loopleap-lab/SIF-VLM-Fingerprint",
    "language": "Python",
    "license": "MIT",
@@ -2268,7 +2329,7 @@
   },
   "UCSB-NLP-Chang/RL-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "UCSB-NLP-Chang/RL-watermark",
    "language": "Python",
    "license": null,
@@ -2278,7 +2339,7 @@
   },
   "UCSB-NLP-Chang/contrastive-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "UCSB-NLP-Chang/contrastive-watermark",
    "language": "Python",
    "license": null,
@@ -2288,7 +2349,7 @@
   },
   "WhatAboutMyStar/LLM_ACTIVATION": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "WhatAboutMyStar/LLM_ACTIVATION",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -2298,7 +2359,7 @@
   },
   "XuShuwenn/RedAct": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "XuShuwenn/RedAct",
    "language": "Python",
    "license": "MIT",
@@ -2308,7 +2369,7 @@
   },
   "XuandongZhao/PRC-Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "XuandongZhao/PRC-Watermark",
    "language": "Python",
    "license": "MIT",
@@ -2318,7 +2379,7 @@
   },
   "XuandongZhao/Unigram-Watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "XuandongZhao/Unigram-Watermark",
    "language": "Python",
    "license": "MIT",
@@ -2328,7 +2389,7 @@
   },
   "XuandongZhao/WatermarkAttacker": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "XuandongZhao/WatermarkAttacker",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -2338,7 +2399,7 @@
   },
   "Xuzhenhua55/EverTracer": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Xuzhenhua55/EverTracer",
    "language": "Python",
    "license": null,
@@ -2348,7 +2409,7 @@
   },
   "Xuzhenhua55/ForgetMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Xuzhenhua55/ForgetMark",
    "language": "Python",
    "license": null,
@@ -2358,7 +2419,7 @@
   },
   "Xuzhenhua55/awesome-llm-copyright-protection": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Xuzhenhua55/awesome-llm-copyright-protection",
    "language": "Python",
    "license": "NOASSERTION",
@@ -2368,7 +2429,7 @@
   },
   "YYKKCC-kevin/watermark-prevalence": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "YYKKCC-kevin/watermark-prevalence",
    "language": "Python",
    "license": null,
@@ -2378,7 +2439,7 @@
   },
   "Yeah21/ReversibleUnlearnableExamples": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Yeah21/ReversibleUnlearnableExamples",
    "language": "Python",
    "license": null,
@@ -2388,7 +2449,7 @@
   },
   "Yukang-Lin/WaterSearch": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Yukang-Lin/WaterSearch",
    "language": "Python",
    "license": null,
@@ -2398,7 +2459,7 @@
   },
   "YuxinWenRick/tree-ring-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "YuxinWenRick/tree-ring-watermark",
    "language": "Python",
    "license": "MIT",
@@ -2408,7 +2469,7 @@
   },
   "Z1zs/SAMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "Z1zs/SAMark",
    "language": "Python",
    "license": null,
@@ -2418,7 +2479,7 @@
   },
   "ZConJugaTe/GAMW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ZConJugaTe/GAMW",
    "language": "Python",
    "license": null,
@@ -2428,7 +2489,7 @@
   },
   "ZengQYuan/GMEA": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ZengQYuan/GMEA",
    "language": "Python",
    "license": null,
@@ -2438,7 +2499,7 @@
   },
   "ZhongliangGuo/solo-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ZhongliangGuo/solo-watermark",
    "language": "Python",
    "license": "MIT",
@@ -2448,7 +2509,7 @@
   },
   "aaFrostnova/Tailor": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "aaFrostnova/Tailor",
    "language": "Python",
    "license": "MIT",
@@ -2458,7 +2519,7 @@
   },
   "abehou/SemStamp": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "abehou/SemStamp",
    "language": "Python",
    "license": null,
@@ -2468,7 +2529,7 @@
   },
   "adiyoss/WatermarkNN": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "adiyoss/WatermarkNN",
    "language": "Python",
    "license": "MIT",
@@ -2478,17 +2539,17 @@
   },
   "adobe/trustmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "adobe/trustmark",
    "language": "JavaScript",
    "license": "NOASSERTION",
    "ok": true,
    "pushed_at": "2026-11-11",
-   "stars": 209
+   "stars": 208
   },
   "aiiu-lab/BackdoorImageEditing": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "aiiu-lab/BackdoorImageEditing",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2498,7 +2559,7 @@
   },
   "aiiu-lab/DeepRobustWatermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "aiiu-lab/DeepRobustWatermark",
    "language": "Python",
    "license": null,
@@ -2508,7 +2569,7 @@
   },
   "and-mill/semantic-forgery": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "and-mill/semantic-forgery",
    "language": "Python",
    "license": "NOASSERTION",
@@ -2518,7 +2579,7 @@
   },
   "ando-khachatryan/HiDDeN": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ando-khachatryan/HiDDeN",
    "language": "Python",
    "license": "MIT",
@@ -2528,17 +2589,17 @@
   },
   "andrekassis/ai-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "andrekassis/ai-watermark",
    "language": "Python",
    "license": "NOASSERTION",
    "ok": true,
    "pushed_at": "2025-12-29",
-   "stars": 322
+   "stars": 323
   },
   "aoi3142/Waterfall": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "aoi3142/Waterfall",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2548,7 +2609,7 @@
   },
   "asimzz/steam": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "asimzz/steam",
    "language": "Python",
    "license": null,
@@ -2558,7 +2619,7 @@
   },
   "avivyossef/distortion-free-semantic-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "avivyossef/distortion-free-semantic-watermark",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2568,7 +2629,7 @@
   },
   "bangawayoo/mb-lm-watermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "bangawayoo/mb-lm-watermarking",
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
@@ -2578,7 +2639,7 @@
   },
   "bangawayoo/nlp-watermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "bangawayoo/nlp-watermarking",
    "language": "Python",
    "license": null,
@@ -2588,7 +2649,7 @@
   },
   "bli1/steganography": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "bli1/steganography",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2598,7 +2659,7 @@
   },
   "bsmhmmlf/Gaussian-Shading": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "bsmhmmlf/Gaussian-Shading",
    "language": "Python",
    "license": "MIT",
@@ -2608,7 +2669,7 @@
   },
   "charles335cs/WaterMargin": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "charles335cs/WaterMargin",
    "language": null,
    "license": null,
@@ -2618,7 +2679,7 @@
   },
   "chenchenygu/watermark-learnability": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "chenchenygu/watermark-learnability",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2628,7 +2689,7 @@
   },
   "chenhsiu48/DeepFreqMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "chenhsiu48/DeepFreqMark",
    "language": "Python",
    "license": null,
@@ -2638,7 +2699,7 @@
   },
   "chenxinli001/StegaNeRF": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "chenxinli001/StegaNeRF",
    "language": "Python",
    "license": "BSD-2-Clause",
@@ -2648,7 +2709,7 @@
   },
   "cleverhans-lab/dataset-inference": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "cleverhans-lab/dataset-inference",
    "language": "Jupyter Notebook",
    "license": null,
@@ -2658,7 +2719,7 @@
   },
   "cleverhans-lab/entangled-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "cleverhans-lab/entangled-watermark",
    "language": "Python",
    "license": null,
@@ -2668,7 +2729,7 @@
   },
   "cnut1648/Model-Fingerprint": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "cnut1648/Model-Fingerprint",
    "language": "Python",
    "license": "MIT",
@@ -2678,7 +2739,7 @@
   },
   "codeboy5/stamp": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "codeboy5/stamp",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2688,7 +2749,7 @@
   },
   "csyufei/CEAT2I": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zhuyf456/CEAT2I",
    "language": null,
    "license": null,
@@ -2698,7 +2759,7 @@
   },
   "dapurv5/alignmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "dapurv5/alignmark",
    "language": "Python",
    "license": "MIT",
@@ -2708,7 +2769,7 @@
   },
   "declare-lab/SemField": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "declare-lab/SemField",
    "language": "Python",
    "license": "MIT",
@@ -2718,7 +2779,7 @@
   },
   "dnn-security/Watermark-Robustness-Toolbox": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "dnn-security/Watermark-Robustness-Toolbox",
    "language": "Python",
    "license": "GPL-3.0",
@@ -2728,7 +2789,7 @@
   },
   "dsgiitr/flux-watermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "dsgiitr/flux-watermarking",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -2738,7 +2799,7 @@
   },
   "eer000/Multiplexing-Neural-Audio-Watermarks-with-Adaptive-Routing": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "eer000/Multiplexing-Neural-Audio-Watermarks-with-Adaptive-Routing",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2748,7 +2809,7 @@
   },
   "eth-sri/automark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "eth-sri/automark",
    "language": "Python",
    "license": "MIT",
@@ -2758,7 +2819,7 @@
   },
   "eth-sri/ward": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "eth-sri/ward",
    "language": "Python",
    "license": "MIT",
@@ -2768,7 +2829,7 @@
   },
   "eth-sri/watermark-detection": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "eth-sri/watermark-detection",
    "language": "Python",
    "license": null,
@@ -2778,7 +2839,7 @@
   },
   "eth-sri/watermark-stealing": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "eth-sri/watermark-stealing",
    "language": "Python",
    "license": "MIT",
@@ -2788,7 +2849,7 @@
   },
   "eyalgerman/LexiMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "eyalgerman/LexiMark",
    "language": "Python",
    "license": "MIT",
@@ -2798,17 +2859,17 @@
   },
   "facebookresearch/audioseal": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/audioseal",
    "language": "Python",
    "license": "MIT",
    "ok": true,
-   "pushed_at": "2026-12-29",
-   "stars": 820
+   "pushed_at": "2026-12-30",
+   "stars": 822
   },
   "facebookresearch/distseal": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/distseal",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -2818,7 +2879,7 @@
   },
   "facebookresearch/radioactive-watermark": {
    "archived": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/radioactive-watermark",
    "language": "Python",
    "license": "NOASSERTION",
@@ -2828,7 +2889,7 @@
   },
   "facebookresearch/radioactive_data": {
    "archived": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/radioactive_data",
    "language": "Python",
    "license": "NOASSERTION",
@@ -2838,7 +2899,7 @@
   },
   "facebookresearch/ssl_watermarking": {
    "archived": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/ssl_watermarking",
    "language": "Python",
    "license": "NOASSERTION",
@@ -2848,7 +2909,7 @@
   },
   "facebookresearch/stable_signature": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/stable_signature",
    "language": "Jupyter Notebook",
    "license": "NOASSERTION",
@@ -2858,7 +2919,7 @@
   },
   "facebookresearch/textseal": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/textseal",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2868,7 +2929,7 @@
   },
   "facebookresearch/three_bricks": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/three_bricks",
    "language": "Python",
    "license": "NOASSERTION",
@@ -2878,17 +2939,17 @@
   },
   "facebookresearch/videoseal": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/videoseal",
    "language": "Jupyter Notebook",
    "license": "MIT",
    "ok": true,
    "pushed_at": "2026-11-10",
-   "stars": 842
+   "stars": 844
   },
   "facebookresearch/watermark-anything": {
    "archived": true,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/watermark-anything",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -2898,7 +2959,7 @@
   },
   "facebookresearch/wmar": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "facebookresearch/wmar",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -2907,13 +2968,13 @@
    "stars": 71
   },
   "fangliancheng/MUSE": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "ok": false,
    "status": 404
   },
   "fattyray/learning-to-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "fattyray/learning-to-watermark",
    "language": "Jupyter Notebook",
    "license": null,
@@ -2923,7 +2984,7 @@
   },
   "fuxi-ailabs/SkillMarker": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "fuxi-ailabs/SkillMarker",
    "language": "HTML",
    "license": null,
@@ -2931,9 +2992,29 @@
    "pushed_at": "2026-11-29",
    "stars": 13
   },
+  "ghliu/mdm": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "ghliu/mdm",
+   "language": "Jupyter Notebook",
+   "license": "Apache-2.0",
+   "ok": true,
+   "pushed_at": "2023-12-01",
+   "stars": 32
+  },
+  "ghua-ac/DNN_Watermark": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "ghua-ac/DNN_Watermark",
+   "language": "Python",
+   "license": "MIT",
+   "ok": true,
+   "pushed_at": "2023-07-27",
+   "stars": 19
+  },
   "githshine/SynGuard": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "githshine/SynGuard",
    "language": "Python",
    "license": "Apache-2.0",
@@ -2943,27 +3024,37 @@
   },
   "google-deepmind/synthid-text": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "google-deepmind/synthid-text",
    "language": "Python",
    "license": "Apache-2.0",
    "ok": true,
    "pushed_at": "2026-12-12",
-   "stars": 1288
+   "stars": 1289
+  },
+  "grasses/PromptCARE": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "grasses/PromptCARE",
+   "language": "Python",
+   "license": "MIT",
+   "ok": true,
+   "pushed_at": "2024-08-10",
+   "stars": 36
   },
   "guofei9987/blind_watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "guofei9987/blind_watermark",
    "language": "Python",
    "license": "MIT",
    "ok": true,
    "pushed_at": "2026-03-25",
-   "stars": 14943
+   "stars": 14945
   },
   "hardenyu21/Video-Signature": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hardenyu21/Video-Signature",
    "language": "Python",
    "license": null,
@@ -2973,7 +3064,7 @@
   },
   "hifi-hyp/ACL-LLMPrint": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hifi-hyp/ACL-LLMPrint",
    "language": "Python",
    "license": null,
@@ -2983,7 +3074,7 @@
   },
   "hko920920/PP-Mark_NeurIPS2026": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hko920920/PP-Mark_NeurIPS2026",
    "language": "Python",
    "license": "MIT",
@@ -2993,7 +3084,7 @@
   },
   "hlzhang109/impossibility-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hlzhang109/impossibility-watermark",
    "language": "Python",
    "license": "MIT",
@@ -3003,7 +3094,7 @@
   },
   "holdrain/W-I-R": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "holdrain/W-I-R",
    "language": "Python",
    "license": null,
@@ -3013,7 +3104,7 @@
   },
   "hongcheki/sweet-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hongcheki/sweet-watermark",
    "language": "Python",
    "license": null,
@@ -3023,7 +3114,7 @@
   },
   "hsannn/ditto": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hsannn/ditto",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3033,7 +3124,7 @@
   },
   "hurunyi/VideoShield": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hurunyi/VideoShield",
    "language": "Python",
    "license": "MIT",
@@ -3043,7 +3134,7 @@
   },
   "hurunyi/maskmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hurunyi/MaskWM",
    "language": "Python",
    "license": "MIT",
@@ -3053,7 +3144,7 @@
   },
   "hyojuun/lfbb": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hyojuun/lfbb",
    "language": "Python",
    "license": "MIT",
@@ -3063,7 +3154,7 @@
   },
   "hyundong98/GTCW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "hyundong98/GTCW",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3073,7 +3164,7 @@
   },
   "illusionhi/ProbingPrivacy": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "illusionhi/ProbingPrivacy",
    "language": "Python",
    "license": null,
@@ -3083,7 +3174,7 @@
   },
   "inistory/STONE-watermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "inistory/STONE-watermarking",
    "language": "Python",
    "license": null,
@@ -3093,7 +3184,7 @@
   },
   "insightlab-CG-3DV/GSPure": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "insightlab-CG-3DV/GSPure",
    "language": "Python",
    "license": null,
@@ -3103,7 +3194,7 @@
   },
   "inzamamulDU/SpecGuard_ICCV_2025": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "inzamamulDU/SpecGuard_ICCV_2025",
    "language": null,
    "license": "MIT",
@@ -3113,7 +3204,7 @@
   },
   "ispras/wibe": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ispras/wibe",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3123,7 +3214,7 @@
   },
   "jaroslawjanas/llmw-codebook": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "jaroslawjanas/llmw-codebook",
    "language": "Python",
    "license": null,
@@ -3133,7 +3224,7 @@
   },
   "jaroslawjanas/llmw-lagrange": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "jaroslawjanas/llmw-lagrange",
    "language": "Python",
    "license": "MIT",
@@ -3143,7 +3234,7 @@
   },
   "jiang-wenxiang/StegoNGP": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "jiang-wenxiang/StegoNGP",
    "language": null,
    "license": null,
@@ -3153,7 +3244,7 @@
   },
   "jthickstun/watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "jthickstun/watermark",
    "language": "Python",
    "license": null,
@@ -3163,7 +3254,7 @@
   },
   "jwkirchenbauer/lm-watermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "jwkirchenbauer/lm-watermarking",
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
@@ -3173,7 +3264,7 @@
   },
   "jzyustc/MBRS": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "jzyustc/MBRS",
    "language": "Python",
    "license": null,
@@ -3183,7 +3274,7 @@
   },
   "kaikaiyao/SmudgedFingerprints": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kaikaiyao/SmudgedFingerprints",
    "language": "Python",
    "license": null,
@@ -3193,7 +3284,7 @@
   },
   "kamwoh/DeepIPR": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kamwoh/DeepIPR",
    "language": "Python",
    "license": null,
@@ -3203,7 +3294,7 @@
   },
   "kevinhuangxf/GaussianMarker": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kevinhuangxf/GaussianMarker",
    "language": "Python",
    "license": null,
@@ -3213,7 +3304,7 @@
   },
   "kevinhuangxf/GeometrySticker": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kevinhuangxf/GeometrySticker",
    "language": "Python",
    "license": null,
@@ -3223,7 +3314,7 @@
   },
   "kevinhuangxf/marksplatter": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kevinhuangxf/marksplatter",
    "language": "Python",
    "license": null,
@@ -3233,7 +3324,7 @@
   },
   "kirudang/LDP_Stealing_Attack": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kirudang/LDP_Stealing_Attack",
    "language": "Python",
    "license": null,
@@ -3243,7 +3334,7 @@
   },
   "kuai-lab/cvpr25_3D-GSW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kuai-lab/cvpr25_3D-GSW",
    "language": "Python",
    "license": "NOASSERTION",
@@ -3253,7 +3344,7 @@
   },
   "kuai-lab/iclr26_CompMarkGS": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kuai-lab/iclr26_CompMarkGS",
    "language": "C++",
    "license": "NOASSERTION",
@@ -3263,7 +3354,7 @@
   },
   "kylemin/WOUAF": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "kylemin/WOUAF",
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
@@ -3273,7 +3364,7 @@
   },
   "lancopku/codable-watermarking-for-llm": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "lancopku/codable-watermarking-for-llm",
    "language": "Python",
    "license": null,
@@ -3283,7 +3374,7 @@
   },
   "lilakk/PostMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "lilakk/PostMark",
    "language": "Python",
    "license": null,
@@ -3293,7 +3384,7 @@
   },
   "lululu008/WaterDrum": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "realXinyangLu/WaterDrum",
    "language": "Jupyter Notebook",
    "license": null,
@@ -3313,7 +3404,7 @@
   },
   "luo-ziyuan/CopyRNeRF-code": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "luo-ziyuan/CopyRNeRF-code",
    "language": "Python",
    "license": null,
@@ -3323,7 +3414,7 @@
   },
   "luo-ziyuan/ImageSentinel": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "luo-ziyuan/ImageSentinel",
    "language": "Python",
    "license": null,
@@ -3333,7 +3424,7 @@
   },
   "luo-ziyuan/NeRF_Signature": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "luo-ziyuan/NeRF_Signature",
    "language": "Python",
    "license": null,
@@ -3343,7 +3434,7 @@
   },
   "luyijian3/EWD": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "luyijian3/EWD",
    "language": "Python",
    "license": null,
@@ -3353,7 +3444,7 @@
   },
   "maifoundations/IndexMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "maifoundations/IndexMark",
    "language": "Python",
    "license": "MIT",
@@ -3363,7 +3454,7 @@
   },
   "martiansideofthemoon/ai-detection-paraphrases": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "martiansideofthemoon/ai-detection-paraphrases",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3373,7 +3464,7 @@
   },
   "mehrdadsaberi/watermark_robustness": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "mehrdadsaberi/watermark_robustness",
    "language": "Jupyter Notebook",
    "license": "NOASSERTION",
@@ -3383,7 +3474,7 @@
   },
   "microsoft/InvisMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "microsoft/InvisMark",
    "language": "Jupyter Notebook",
    "license": "MIT",
@@ -3393,7 +3484,7 @@
   },
   "mignonjia/TS_watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "mignonjia/TS_watermark",
    "language": "Python",
    "license": null,
@@ -3403,7 +3494,7 @@
   },
   "mileskuo42/AudioMarkBench": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "mileskuo42/AudioMarkBench",
    "language": "Python",
    "license": "MPL-2.0",
@@ -3413,13 +3504,13 @@
   },
   "ml-postech/LLM-Watermark-Evasion-via-Bias-Inversion": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ml-postech/Bias-Inversion-Rewriting-Attack",
    "language": "Python",
    "license": "Apache-2.0",
    "ok": true,
    "pushed_at": "2026-05-27",
-   "stars": 22
+   "stars": 23
   },
   "moyangkuo/AudioMarkBench": {
    "checked": "2026-12-29",
@@ -3429,7 +3520,7 @@
   },
   "multimodal-ai-lab/PLW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "multimodal-ai-lab/PLW",
    "language": "Python",
    "license": null,
@@ -3439,7 +3530,7 @@
   },
   "ningyu1991/ArtificialGANFingerprints": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ningyu1991/ArtificialGANFingerprints",
    "language": "Python",
    "license": "NOASSERTION",
@@ -3449,7 +3540,7 @@
   },
   "ningyu1991/ScalableGANFingerprints": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ningyu1991/ScalableGANFingerprints",
    "language": "Python",
    "license": "NOASSERTION",
@@ -3459,7 +3550,7 @@
   },
   "nirgoren/NoisePrints": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "nirgoren/NoisePrints",
    "language": "Rust",
    "license": null,
@@ -3469,7 +3560,7 @@
   },
   "nurlanov-zh/VectorMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "nurlanov-zh/VectorMark",
    "language": null,
    "license": "MIT",
@@ -3479,7 +3570,7 @@
   },
   "omerlux/TIDEmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "omerlux/TIDEmark",
    "language": "Python",
    "license": "NOASSERTION",
@@ -3489,7 +3580,7 @@
   },
   "pakapaka333/PUPPET": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "pakapaka333/PUPPET",
    "language": "Jupyter Notebook",
    "license": "Apache-2.0",
@@ -3499,7 +3590,7 @@
   },
   "phrara/kgmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "phrara/kgmark",
    "language": "Python",
    "license": null,
@@ -3509,7 +3600,7 @@
   },
   "plll4zzx/CharacterRemoval4WM": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "plll4zzx/CharacterRemoval4WM",
    "language": "Python",
    "license": "MIT",
@@ -3519,7 +3610,7 @@
   },
   "redwyd/SymMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "redwyd/SymMark",
    "language": "Python",
    "license": null,
@@ -3529,7 +3620,7 @@
   },
   "rmin2000/WaDiff": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "rmin2000/WaDiff",
    "language": "Jupyter Notebook",
    "license": null,
@@ -3539,7 +3630,7 @@
   },
   "rmpku/CIN": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "rmpku/CIN",
    "language": "Python",
    "license": null,
@@ -3549,7 +3640,7 @@
   },
   "ruisizhang123/REMARK-LLM": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ruisizhang123/REMARK-LLM",
    "language": "Python",
    "license": null,
@@ -3559,7 +3650,7 @@
   },
   "sh1newu/SepMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "sh1newu/SepMark",
    "language": "Python",
    "license": null,
@@ -3569,7 +3660,7 @@
   },
   "shisyy/SemGuard": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "shisyy/SemGuard",
    "language": "Python",
    "license": null,
@@ -3579,7 +3670,7 @@
   },
   "showlab/RingID": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "showlab/RingID",
    "language": "Python",
    "license": null,
@@ -3589,7 +3680,7 @@
   },
   "sony/silentcipher": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "sony/silentcipher",
    "language": "Python",
    "license": "MIT",
@@ -3599,7 +3690,7 @@
   },
   "sonyresearch/raw_bench": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "SonyResearch/raw_bench",
    "language": "Python",
    "license": "MIT",
@@ -3609,7 +3700,7 @@
   },
   "sprintml/BitMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "sprintml/BitMark",
    "language": "Python",
    "license": "MIT",
@@ -3619,7 +3710,7 @@
   },
   "sr-tamim/watermark-forgery-research": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "sr-tamim/watermark-forgery-research",
    "language": "Jupyter Notebook",
    "license": "NOASSERTION",
@@ -3629,7 +3720,7 @@
   },
   "suhanmen/SEW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "suhanmen/SEW",
    "language": "Python",
    "license": "MIT",
@@ -3639,7 +3730,7 @@
   },
   "swesterfeld/audiowmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "swesterfeld/audiowmark",
    "language": "C++",
    "license": "GPL-3.0",
@@ -3647,9 +3738,19 @@
    "pushed_at": "2026-09-23",
    "stars": 608
   },
+  "taco-group/SleeperMark": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "taco-group/SleeperMark",
+   "language": "Python",
+   "license": "Apache-2.0",
+   "ok": true,
+   "pushed_at": "2025-05-26",
+   "stars": 39
+  },
   "tameemalaa/collaborative-threshold-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "tameemalaa/collaborative-threshold-watermark",
    "language": "Python",
    "license": null,
@@ -3659,7 +3760,7 @@
   },
   "tancik/StegaStamp": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "tancik/StegaStamp",
    "language": "Python",
    "license": "MIT",
@@ -3667,9 +3768,19 @@
    "pushed_at": "2023-12-08",
    "stars": 894
   },
+  "thinwayliu/Watermark-Vaccine": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "thinwayliu/Watermark-Vaccine",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2022-10-01",
+   "stars": 45
+  },
   "thomas11809/SFWMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "thomas11809/SFWMark",
    "language": "Python",
    "license": "NOASSERTION",
@@ -3678,18 +3789,23 @@
    "stars": 14
   },
   "ttthhl/Protecting_Your_Video_Content": {
+   "checked": "2026-12-31",
+   "ok": false,
+   "status": 404
+  },
+  "uiuc-arc/llm-code-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
-   "full_name": "ttthhl/Protecting_Your_Video_Content",
-   "language": "Python",
-   "license": "BSD-3-Clause",
+   "checked": "2026-12-31",
+   "full_name": "uiuc-arc/llm-code-watermark",
+   "language": "Jupyter Notebook",
+   "license": null,
    "ok": true,
-   "pushed_at": "2025-06-15",
-   "stars": 2
+   "pushed_at": "2024-04-19",
+   "stars": 20
   },
   "umd-huang-lab/WAVES": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "umd-huang-lab/WAVES",
    "language": "Python",
    "license": null,
@@ -3699,7 +3815,7 @@
   },
   "vbdi/3dviswatermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "vbdi/3dviswatermark",
    "language": "Python",
    "license": null,
@@ -3709,7 +3825,7 @@
   },
   "vcbsl/WaveVerify": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "vcbsl/WaveVerify",
    "language": "Python",
    "license": null,
@@ -3719,7 +3835,7 @@
   },
   "voilalab/SORD": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "voilalab/SORD",
    "language": "Python",
    "license": null,
@@ -3729,7 +3845,7 @@
   },
   "vpsg-research/DiffMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "vpsg-research/DiffMark",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3739,7 +3855,7 @@
   },
   "vpsg-research/GIFGuard": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "vpsg-research/GIFGuard",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3749,7 +3865,7 @@
   },
   "vpsg-research/LIDMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "vpsg-research/LIDMark",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3759,7 +3875,7 @@
   },
   "vpsg-research/WaveGuard": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "vpsg-research/WaveGuard",
    "language": "Python",
    "license": null,
@@ -3769,7 +3885,7 @@
   },
   "wagner-group/MarkMyWords": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "wagner-group/MarkMyWords",
    "language": "Python",
    "license": "Apache-2.0",
@@ -3777,19 +3893,29 @@
    "pushed_at": "2024-06-06",
    "stars": 32
   },
+  "wangty1/LampMark": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "wangty1/LampMark",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2026-03-30",
+   "stars": 15
+  },
   "wavmark/wavmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "wavmark/wavmark",
    "language": "Python",
    "license": "MIT",
    "ok": true,
    "pushed_at": "2024-01-07",
-   "stars": 324
+   "stars": 323
   },
   "weic0810/PointNCBW": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "weic0810/PointNCBW",
    "language": "Python",
    "license": "MIT",
@@ -3799,7 +3925,7 @@
   },
   "xhOwenMa/trace-rewriting": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "xhOwenMa/trace-rewriting",
    "language": "Python",
    "license": null,
@@ -3809,7 +3935,7 @@
   },
   "xiaoniu-578fa6bff964d005/UnbiasedWatermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "xiaoniu-578fa6bff964d005/UnbiasedWatermark",
    "language": "Jupyter Notebook",
    "license": "NOASSERTION",
@@ -3819,7 +3945,7 @@
   },
   "xiaoyuanpigo/DeCoMa": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "xiaoyuanpigo/DeCoMa",
    "language": "Python",
    "license": null,
@@ -3829,7 +3955,7 @@
   },
   "xiaoyulics/wmtrace": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "xiaoyulics/wmtrace",
    "language": "Python",
    "license": "MIT",
@@ -3839,7 +3965,7 @@
   },
   "xuanyuzhang21/EditGuard": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "xuanyuzhang21/EditGuard",
    "language": "Python",
    "license": null,
@@ -3849,7 +3975,7 @@
   },
   "xuanyuzhang21/GS-Hider": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "xuanyuzhang21/GS-Hider",
    "language": "Python",
    "license": null,
@@ -3859,7 +3985,7 @@
   },
   "xuyangc03/hero-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "xuyangc03/hero-watermark",
    "language": "Python",
    "license": null,
@@ -3869,7 +3995,7 @@
   },
   "yash-research/MultiNeRF-code": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yash-research/MultiNeRF-code",
    "language": "Python",
    "license": "MIT",
@@ -3879,7 +4005,7 @@
   },
   "yepengliu/CtrlRegen": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yepengliu/CtrlRegen",
    "language": "Jupyter Notebook",
    "license": null,
@@ -3889,7 +4015,7 @@
   },
   "yepengliu/In-Context-Watermarks": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yepengliu/In-Context-Watermarks",
    "language": "Python",
    "license": null,
@@ -3899,7 +4025,7 @@
   },
   "yihwu/DiPmark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yihwu/DiPmark",
    "language": "Python",
    "license": null,
@@ -3909,7 +4035,7 @@
   },
   "yjw1029/EmbMarker": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yjw1029/EmbMarker",
    "language": "Python",
    "license": "MIT",
@@ -3919,7 +4045,7 @@
   },
   "yu4u/dnn-watermark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yu4u/dnn-watermark",
    "language": "Python",
    "license": null,
@@ -3929,7 +4055,7 @@
   },
   "yuliangyan0807/llm-fingerprint": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yuliangyan0807/llm-fingerprint",
    "language": "Python",
    "license": "MIT",
@@ -3939,17 +4065,27 @@
   },
   "yunqing-me/WatermarkDM": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "yunqing-me/WatermarkDM",
    "language": "Jupyter Notebook",
    "license": "MIT",
    "ok": true,
    "pushed_at": "2026-11-01",
-   "stars": 156
+   "stars": 155
+  },
+  "yunrissa/UniCoMark": {
+   "archived": false,
+   "checked": "2026-12-31",
+   "full_name": "yunrissa/UniCoMark",
+   "language": "Python",
+   "license": null,
+   "ok": true,
+   "pushed_at": "2026-12-27",
+   "stars": 0
   },
   "zeweid1221/LLM_Watermarkability": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zeweid1221/LLM_Watermarkability",
    "language": "Python",
    "license": "MIT",
@@ -3959,7 +4095,7 @@
   },
   "zhanglijun95/ZoDiac": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zhanglijun95/ZoDiac",
    "language": "Python",
    "license": null,
@@ -3969,7 +4105,7 @@
   },
   "zhengyuan-jiang/VideoMarkBench": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zhengyuan-jiang/VideoMarkBench",
    "language": "Python",
    "license": "MIT",
@@ -3979,7 +4115,7 @@
   },
   "zhyzmath/MarkTune-LLM-Watermarking": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zhyzmath/MarkTune-LLM-Watermarking",
    "language": "Python",
    "license": "MIT",
@@ -3989,7 +4125,7 @@
   },
   "ziqian0925/wm-ADD-robustness": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "ziqian0925/wm-ADD-robustness",
    "language": null,
    "license": null,
@@ -3999,7 +4135,7 @@
   },
   "zjhJOJO/3D-steganography-based-on-FPD": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zjhJOJO/3D-steganography-based-on-FPD",
    "language": "MATLAB",
    "license": "MIT",
@@ -4009,7 +4145,7 @@
   },
   "zwhe99/X-SIR": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zwhe99/X-SIR",
    "language": "Python",
    "license": null,
@@ -4019,7 +4155,7 @@
   },
   "zxk1212/ConcealGS": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zxk1212/ConcealGS",
    "language": "Python",
    "license": "NOASSERTION",
@@ -4029,7 +4165,7 @@
   },
   "zzzjunlin/QuantileMark": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zzzjunlin/QuantileMark",
    "language": "Python",
    "license": "Apache-2.0",
@@ -4039,7 +4175,7 @@
   },
   "zzzucf/Neural-Plagiarism": {
    "archived": false,
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "full_name": "zzzucf/Neural-Plagiarism",
    "language": "Python",
    "license": null,

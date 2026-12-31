@@ -7,7 +7,10 @@ entries:
   code: https://github.com/facebookresearch/audioseal
   framework: PyTorch
   type: Encoder-decoder (post-hoc)
-  tags: [AudioSeal, localized, pip package]
+  tags:
+  - AudioSeal
+  - localized
+  - pip package
 - title: 'WavMark: Watermarking for Audio Generation'
   arxiv: '2308.12770'
   venue: arXiv
@@ -15,7 +18,9 @@ entries:
   code: https://github.com/wavmark/wavmark
   framework: PyTorch
   type: Encoder-decoder (post-hoc)
-  tags: [invertible, pip package]
+  tags:
+  - invertible
+  - pip package
 - title: Detecting Voice Cloning Attacks via Timbre Watermarking
   arxiv: '2312.03410'
   venue: NDSS
@@ -23,7 +28,9 @@ entries:
   code: https://github.com/TimbreWatermarking/TimbreWatermarking
   framework: PyTorch
   type: Training-data watermark
-  tags: [voice cloning, timbre]
+  tags:
+  - voice cloning
+  - timbre
 - title: 'SilentCipher: Deep Audio Watermarking'
   arxiv: '2406.03822'
   venue: Interspeech
@@ -31,7 +38,9 @@ entries:
   code: https://github.com/sony/silentcipher
   framework: PyTorch
   type: Encoder-decoder (post-hoc)
-  tags: [Sony, psychoacoustic]
+  tags:
+  - Sony
+  - psychoacoustic
 - title: 'AudioMarkBench: Benchmarking Robustness of Audio Watermarking'
   arxiv: '2406.06979'
   venue: NeurIPS D&B
@@ -39,4 +48,15 @@ entries:
   code: https://github.com/mileskuo42/AudioMarkBench
   framework: PyTorch
   type: Toolkit / benchmark
-  tags: [benchmark]
+  tags:
+  - benchmark
+- title: 'IDEAW: Robust Neural Audio Watermarking with Invertible Dual-Embedding'
+  arxiv: '2409.19627'
+  venue: EMNLP
+  year: 2024
+  code: https://github.com/PecholaL/IDEAW
+  type: Audio watermarking
+  tags:
+  - auto-curated
+  added: '2026-12-31'
+  framework: PyTorch

@@ -9,8 +9,8 @@
 [![Deadlines](https://img.shields.io/badge/⏰_Deadlines-live_countdown-f59e0b?style=for-the-badge)](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar)
 [![Videos](https://img.shields.io/badge/🎬_Videos-26-e879f9?style=for-the-badge)](#-videos-talks-explainers--shorts)
 
-![papers](https://img.shields.io/badge/curated_papers-120-22d3ee)
-![repos](https://img.shields.io/badge/code_repos-118-818cf8)
+![papers](https://img.shields.io/badge/curated_papers-123-22d3ee)
+![repos](https://img.shields.io/badge/code_repos-121-818cf8)
 ![stars](https://img.shields.io/badge/stars_indexed-32k-fbbf24)
 ![tracked](https://img.shields.io/badge/auto--tracked-157-e879f9)
 [![Track arXiv](https://github.com/Littlefish202306/Awesome-Watermarking-Code/actions/workflows/track.yml/badge.svg)](https://github.com/Littlefish202306/Awesome-Watermarking-Code/actions/workflows/track.yml)
@@ -19,7 +19,7 @@
 
 **English** | [简体中文](README_zh.md)
 
-**120** curated papers with code (**118** repositories) · **157** auto-tracked recent papers · last updated 2026-12-31
+**123** curated papers with code (**121** repositories) · **157** auto-tracked recent papers · last updated 2026-12-31
 
 </div>
 
@@ -88,7 +88,7 @@ See [docs/REPRODUCTION.md](docs/REPRODUCTION.md) for environment tips and common
 | [**InterSpeech 2027**](https://interspeech2027.org/) | B | Multimedia & Signal | 2027-02-09 23:59 (paper) | 2027-02-10 19:59 | **41** | August 29 - September 2, 2027 · São Paulo, Brazil | 1 |
 | [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027) | A | Computer Vision | 2027-03-04 23:59 (abstract) | 2027-03-05 19:59 | **64** | October 5-7, 2027 · Hong Kong, China | 5 |
 | [**ICIP 2027**](https://2027.ieeeicip.org/) | C | Multimedia & Signal | 2027-03-31 23:59 (paper) | 2027-04-01 19:59 | **91** | November 29-December 3, 2027 · Singapore | – |
-| [**EMNLP 2027**](https://2027.emnlp.org/) | B | NLP | 2027-04-05 23:59 (paper) | 2027-04-06 19:59 | **96** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 4 |
+| [**EMNLP 2027**](https://2027.emnlp.org/) | B | NLP | 2027-04-05 23:59 (paper) | 2027-04-06 19:59 | **96** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 5 |
 | [**PRCV 2027**](https://www.prcv.cn/) 🇨🇳 | C | Computer Vision | 2027-06-10 03:59 (paper) | 2027-06-10 23:59 | **161** | October 15-17, 2027 · Dunhuang, China | – |
 
 ## 🧭 Reading roadmaps
@@ -231,6 +231,8 @@ mindmap
 
 | Date | Paper | Code | Category |
 |:---:|---|---|:---:|
+| 2026-12-30 | [UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling](https://arxiv.org/abs/2612.48677)<br><sub>Yunkai Zhao, Yanxue Jia, Binghui Wang</sub> | [yunrissa/UniCoMark](https://github.com/yunrissa/UniCoMark) | 📝 LLM / Text Watermarking |
+| 2026-12-28 | [RenderMark: Watermarking Provenance from LLM-Generated Code to Video](https://arxiv.org/abs/2612.44411)<br><sub>Zhenyu Liu, Zheng Gao, Xiaoyu Li et al.</sub> | [Reckl4ss/RenderMark](https://github.com/Reckl4ss/RenderMark) | 🎬 Video Watermarking |
 | 2026-12-24 | [Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents](https://arxiv.org/abs/2612.41014)<br><sub>Xiaoyu Li, Penghao Jiang, Bokang Zeng et al.</sub> | [xiaoyulics/wmtrace](https://github.com/xiaoyulics/wmtrace) | 📝 LLM / Text Watermarking |
 | 2026-12-22 | [Self-Authenticating Diffusion Watermarking for Provenance Verification and Tamper Localization](https://arxiv.org/abs/2612.37383)<br><sub>Xiaoxi Kong, Jiajie Wu, Qi Chang et al.</sub> | [Map1eWu/SelfAuthDiffusion](https://github.com/Map1eWu/SelfAuthDiffusion) | 🎨 Diffusion / Generative Model Watermarking |
 | 2026-12-17 | [What Makes a Watermark Survive? Understanding Robust Image Watermarking through Representation Margins](https://arxiv.org/abs/2612.27927)<br><sub>Chengguo Zhang, Ping Ping, Zhiying Zhu et al.</sub> | [charles335cs/WaterMargin](https://github.com/charles335cs/WaterMargin) | 🖼️ Image Watermarking (Post-hoc) |
@@ -259,8 +261,6 @@ mindmap
 | 2026-09-30 | [Made to Measure: Designing Image Watermarks to Specification](https://arxiv.org/abs/2610.00780)<br><sub>Mingzhe Li, Yuefeng Peng, Kejing Xia et al.</sub> | [aaFrostnova/Tailor](https://github.com/aaFrostnova/Tailor) | 🖼️ Image Watermarking (Post-hoc) |
 | 2026-09-30 | [WARP: A Unified Benchmark for Invisible Image Watermarking -- Robustness and Protection Against Attacks](https://arxiv.org/abs/2609.40031)<br><sub>Khaled Abud, Aleksey Yakushev, Aleksandr Akimenkov et al.</sub> | [ispras/wibe](https://github.com/ispras/wibe) | 🖼️ Image Watermarking (Post-hoc) |
 | 2026-09-30 | [SEW: Style-Encoded Watermarking of LLM-Generated Code](https://arxiv.org/abs/2609.39414)<br><sub>Soohan Lim, Hyundong Jin, Yo-Sub Han</sub> | [suhanmen/SEW](https://github.com/suhanmen/SEW) | 📝 LLM / Text Watermarking |
-| 2026-09-29 | [AutoMark: Enabling Autoresearch to Discover Better LLM Watermarks](https://arxiv.org/abs/2609.37310)<br><sub>Thibaud Gloaguen, Robin Staab, Martin Vechev</sub> | [eth-sri/automark](https://github.com/eth-sri/automark) | 📝 LLM / Text Watermarking |
-| 2026-09-27 | [CertMark: Distortion-Free Multi-Bit Watermarking with Certified Decoding](https://arxiv.org/abs/2609.33332)<br><sub>Paweł Batorski, Przemysław Spurek, Paul Swoboda</sub> | [Batorskq/CertMark](https://github.com/Batorskq/CertMark) | 📝 LLM / Text Watermarking |
 
 </details>
 
@@ -310,8 +310,8 @@ mindmap
 
 - [LLM / Text Watermarking](#-llm--text-watermarking) (38)
 - [Image Watermarking (Post-hoc)](#-image-watermarking-post-hoc) (19)
-- [Diffusion / Generative Model Watermarking](#-diffusion--generative-model-watermarking) (17)
-- [Audio & Speech Watermarking](#-audio--speech-watermarking) (5)
+- [Diffusion / Generative Model Watermarking](#-diffusion--generative-model-watermarking) (19)
+- [Audio & Speech Watermarking](#-audio--speech-watermarking) (6)
 - [Video Watermarking](#-video-watermarking) (3)
 - [Model / Dataset Watermarking & Fingerprinting](#-model--dataset-watermarking--fingerprinting) (15)
 - [3D Watermarking (NeRF / 3DGS / Mesh)](#-3d-watermarking-nerf--3dgs--mesh) (21)
@@ -512,6 +512,18 @@ mindmap
 |:---:|:---:|---|---|:---:|:---:|---|
 | 2025 | arXiv | [Watermarking Autoregressive Image Generation](https://arxiv.org/abs/2506.16349)<br><sub>Jovanović et al.</sub> | [facebookresearch/wmar](https://github.com/facebookresearch/wmar) | ![stars](https://img.shields.io/github/stars/facebookresearch/wmar?style=social&label=) | PyTorch | autoregressive, token watermark |
 
+### Fine-tuning / in-generation
+
+| Year | Venue | Paper | Code | Stars | Framework | Notes |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2024 | CVPR | [SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-image Diffusion Models](https://arxiv.org/abs/2412.04852)<br><sub>Wang et al.</sub> | [taco-group/SleeperMark](https://github.com/taco-group/SleeperMark) | ![stars](https://img.shields.io/github/stars/taco-group/SleeperMark?style=social&label=) | PyTorch | auto-curated |
+
+### Diffusion / generative
+
+| Year | Venue | Paper | Code | Stars | Framework | Notes |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2023 | NeurIPS | [Mirror Diffusion Models for Constrained and Watermarked Generation](https://arxiv.org/abs/2310.01236)<br><sub>Liu et al.</sub> | [ghliu/mdm](https://github.com/ghliu/mdm) | ![stars](https://img.shields.io/github/stars/ghliu/mdm?style=social&label=) | PyTorch | auto-curated |
+
 ### Attack
 
 | Year | Venue | Paper | Code | Stars | Framework | Notes |
@@ -539,6 +551,12 @@ mindmap
 | Year | Venue | Paper | Code | Stars | Framework | Notes |
 |:---:|:---:|---|---|:---:|:---:|---|
 | 2024 | NDSS | [Detecting Voice Cloning Attacks via Timbre Watermarking](https://arxiv.org/abs/2312.03410)<br><sub>Liu et al.</sub> | [TimbreWatermarking/TimbreWatermarking](https://github.com/TimbreWatermarking/TimbreWatermarking) | ![stars](https://img.shields.io/github/stars/TimbreWatermarking/TimbreWatermarking?style=social&label=) | PyTorch | voice cloning, timbre |
+
+### Audio watermarking
+
+| Year | Venue | Paper | Code | Stars | Framework | Notes |
+|:---:|:---:|---|---|:---:|:---:|---|
+| 2024 | EMNLP | [IDEAW: Robust Neural Audio Watermarking with Invertible Dual-Embedding](https://arxiv.org/abs/2409.19627)<br><sub>Li et al.</sub> | [PecholaL/IDEAW](https://github.com/PecholaL/IDEAW) | ![stars](https://img.shields.io/github/stars/PecholaL/IDEAW?style=social&label=) | PyTorch | auto-curated |
 
 ### Toolkit / benchmark
 

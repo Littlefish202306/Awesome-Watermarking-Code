@@ -938,7 +938,7 @@
 ]
 }
 ],
-"wm_count": 4,
+"wm_count": 5,
 "wm_examples": [
 {
 "title": "MarkLLM: An Open-Source Toolkit for LLM Watermarking",
@@ -947,16 +947,16 @@
 "code": "https://github.com/THU-BPM/MarkLLM"
 },
 {
+"title": "IDEAW: Robust Neural Audio Watermarking with Invertible Dual-Embedding",
+"year": 2024,
+"url": "https://arxiv.org/abs/2409.19627",
+"code": "https://github.com/PecholaL/IDEAW"
+},
+{
 "title": "PostMark: A Robust Blackbox Watermark for Large Language Models",
 "year": 2024,
 "url": "https://arxiv.org/abs/2406.14517",
 "code": "https://github.com/lilakk/PostMark"
-},
-{
-"title": "Watermarking LLMs with Weight Quantization",
-"year": 2023,
-"url": "https://arxiv.org/abs/2310.11237",
-"code": "https://github.com/Twilight92z/Quantize-Watermark"
 }
 ],
 "source": "ccf-deadlines",
@@ -1179,7 +1179,7 @@
 ]
 }
 ],
-"wm_count": 13,
+"wm_count": 14,
 "wm_examples": [
 {
 "title": "Tree-Ring Watermarks: Fingerprints for Diffusion Images that are Invisible and Robust",
@@ -1264,7 +1264,7 @@
 ]
 }
 ],
-"wm_count": 8,
+"wm_count": 9,
 "wm_examples": [
 {
 "title": "StegaStamp: Invisible Hyperlinks in Physical Photographs",
@@ -1354,16 +1354,16 @@
 "code": "https://github.com/ando-khachatryan/HiDDeN"
 },
 {
+"title": "Watermark Vaccine: Adversarial Attacks to Prevent Watermark Removal",
+"year": 2022,
+"url": "https://arxiv.org/abs/2207.08178",
+"code": "https://github.com/thinwayliu/Watermark-Vaccine"
+},
+{
 "title": "RingID: Rethinking Tree-Ring Watermarking for Enhanced Multi-Key Identification",
 "year": 2024,
 "url": "https://arxiv.org/abs/2404.14055",
 "code": "https://github.com/showlab/RingID"
-},
-{
-"title": "A Watermark-Conditioned Diffusion Model for IP Protection",
-"year": 2024,
-"url": "https://arxiv.org/abs/2403.10893",
-"code": "https://github.com/rmin2000/WaDiff"
 }
 ],
 "source": "ccf-deadlines",

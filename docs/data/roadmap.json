@@ -106,7 +106,7 @@
 "repo": "google-deepmind/synthid-text",
 "category": "llm_text",
 "stage": "advanced",
-"stars": 1288,
+"stars": 1289,
 "zh": "工业落地：SynthID-Text 在 Gemini 中的部署与锦标赛采样。",
 "en": "Production scale: SynthID-Text deployed in Gemini with tournament sampling."
 },
@@ -416,7 +416,7 @@
 "repo": "wavmark/wavmark",
 "category": "audio",
 "stage": "foundation",
-"stars": 324,
+"stars": 323,
 "zh": "可逆网络的音频水印，pip 即可用。",
 "en": "Invertible-network audio watermarking, pip-installable."
 },
@@ -429,7 +429,7 @@
 "repo": "facebookresearch/audioseal",
 "category": "audio",
 "stage": "core",
-"stars": 820,
+"stars": 822,
 "zh": "AudioSeal：样本级定位检测，抵御语音克隆。",
 "en": "AudioSeal: sample-level localised detection against voice cloning."
 },
@@ -481,7 +481,7 @@
 "repo": "facebookresearch/videoseal",
 "category": "video",
 "stage": "core",
-"stars": 842,
+"stars": 844,
 "zh": "Video Seal：开源训练代码的视频水印，含多种基线。",
 "en": "Video Seal: open training code for video watermarking, with baselines."
 },

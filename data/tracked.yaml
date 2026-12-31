@@ -2,6 +2,15 @@
 # that link to code. Entries here are NOT yet manually curated. To curate one,
 # move it into data/papers/<category>.yaml (see CONTRIBUTING.md).
 entries:
+- arxiv: '2612.48677'
+  title: 'UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling'
+  authors: Yunkai Zhao, Yanxue Jia, Binghui Wang
+  date: '2026-12-30'
+  code: https://github.com/yunrissa/UniCoMark
+  code_source: abstract
+  category: llm_text
+  primary: cs.CR
+  discovery: latest
 - arxiv: '2612.44411'
   title: 'RenderMark: Watermarking Provenance from LLM-Generated Code to Video'
   authors: Zhenyu Liu, Zheng Gao, Xiaoyu Li et al.
@@ -634,14 +643,6 @@ entries:
   code_source: abstract
   category: llm_text
   primary: cs.CL
-- arxiv: '2511.22262'
-  title: Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?
-  authors: Wenkai Huang, Yijia Guo, Gaolei Li et al.
-  date: '2025-11-27'
-  code: https://github.com/insightlab-CG-3DV/GSPure
-  code_source: abstract
-  category: 3d
-  primary: cs.CV
 - arxiv: '2511.21216'
   title: 'AuthenLoRA: Entangling Stylization with Imperceptible Watermarks for Copyright-Secure LoRA Adapters'
   authors: Fangming Shi, Li Li, Kejiang Chen et al.
@@ -1266,14 +1267,6 @@ entries:
   code_source: abstract
   category: model_data
   primary: cs.CR
-- arxiv: '2502.19125'
-  title: 'The NeRF Signature: Codebook-Aided Watermarking for Neural Radiance Fields'
-  authors: Ziyuan Luo, Anderson Rocha, Boxin Shi et al.
-  date: '2025-02-26'
-  code: https://github.com/luo-ziyuan/NeRF_Signature
-  code_source: abstract
-  category: 3d
-  primary: cs.CV
 - arxiv: '2502.18851'
   title: 'Marking Code Without Breaking It: Code Watermarking for Detecting LLM-Generated Code'
   authors: Jungin Kim, Shinwoo Park, Yo-Sub Han
@@ -1290,3 +1283,12 @@ entries:
   code_source: huggingface
   category: model_data
   primary: cs.LG
+- arxiv: '2403.17983'
+  title: Is The Watermarking Of LLM-Generated Code Robust?
+  authors: Tarun Suresh, Shubham Ugare, Gagandeep Singh et al.
+  date: '2024-03-24'
+  code: https://github.com/uiuc-arc/llm-code-watermark
+  code_source: arxiv_hist+abstract
+  category: llm_text
+  primary: cs.CR
+  discovery: classic

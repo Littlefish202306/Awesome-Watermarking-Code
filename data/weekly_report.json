@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-31",
+  "latest": [
+    {
+      "arxiv": "2612.48677",
+      "title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
+      "category": "llm_text",
+      "code": "https://github.com/yunrissa/UniCoMark",
+      "date": "2026-12-30"
+    }
+  ],
+  "classics_promoted": [
+    {
+      "arxiv": "2412.04852",
+      "title": "SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-image Diffusion Models",
+      "category": "generative",
+      "venue": "CVPR",
+      "year": 2024,
+      "stars": 39,
+      "code": "https://github.com/taco-group/SleeperMark"
+    },
+    {
+      "arxiv": "2310.01236",
+      "title": "Mirror Diffusion Models for Constrained and Watermarked Generation",
+      "category": "generative",
+      "venue": "NeurIPS",
+      "year": 2023,
+      "stars": 32,
+      "code": "https://github.com/ghliu/mdm"
+    },
+    {
+      "arxiv": "2409.19627",
+      "title": "IDEAW: Robust Neural Audio Watermarking with Invertible Dual-Embedding",
+      "category": "audio",
+      "venue": "EMNLP",
+      "year": 2024,
+      "stars": 32,
+      "code": "https://github.com/PecholaL/IDEAW"
+    }
+  ],
+  "classics_tracked": [
+    {
+      "arxiv": "2403.17983",
+      "title": "Is The Watermarking Of LLM-Generated Code Robust?",
+      "category": "llm_text",
+      "venue": "",
+      "date": "2024-03-24",
+      "stars": 20,
+      "code": "https://github.com/uiuc-arc/llm-code-watermark"
+    }
+  ]
+}

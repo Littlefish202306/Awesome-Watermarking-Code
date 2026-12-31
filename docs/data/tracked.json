@@ -2,6 +2,31 @@
 "updated": "2026-12-31",
 "papers": [
 {
+"arxiv": "2612.48677",
+"title": "UniCoMark: Unbiased and Robust Multi-bit LLM Watermarking via Co-design of Error-resilient Recovery and Sampling",
+"authors": "Yunkai Zhao, Yanxue Jia, Binghui Wang",
+"date": "2026-12-30",
+"code": "https://github.com/yunrissa/UniCoMark",
+"code_source": "abstract",
+"category": "llm_text",
+"primary": "cs.CR",
+"discovery": "latest",
+"repo": "yunrissa/UniCoMark",
+"stars": 0
+},
+{
+"arxiv": "2612.44411",
+"title": "RenderMark: Watermarking Provenance from LLM-Generated Code to Video",
+"authors": "Zhenyu Liu, Zheng Gao, Xiaoyu Li et al.",
+"date": "2026-12-28",
+"code": "https://github.com/Reckl4ss/RenderMark",
+"code_source": "comment",
+"category": "video",
+"primary": "cs.CR",
+"repo": "Reckl4ss/RenderMark",
+"stars": 1
+},
+{
 "arxiv": "2612.41014",
 "title": "Which Repairs Would Have Failed? Partial Identification of Watermark Effects in Coding Agents",
 "authors": "Xiaoyu Li, Penghao Jiang, Bokang Zeng et al.",
@@ -863,7 +888,7 @@
 "category": "llm_text",
 "primary": "cs.CR",
 "repo": "Tooooa/AgentMark",
-"stars": 103
+"stars": 104
 },
 {
 "arxiv": "2512.16904",
@@ -887,7 +912,7 @@
 "category": "video",
 "primary": "cs.CV",
 "repo": "facebookresearch/videoseal",
-"stars": 842
+"stars": 844
 },
 {
 "arxiv": "2512.11771",
@@ -923,18 +948,6 @@
 "category": "llm_text",
 "primary": "cs.CL",
 "repo": "Yukang-Lin/WaterSearch",
-"stars": 3
-},
-{
-"arxiv": "2511.22262",
-"title": "Can Protective Watermarking Safeguard the Copyright of 3D Gaussian Splatting?",
-"authors": "Wenkai Huang, Yijia Guo, Gaolei Li et al.",
-"date": "2025-11-27",
-"code": "https://github.com/insightlab-CG-3DV/GSPure",
-"code_source": "abstract",
-"category": "3d",
-"primary": "cs.CV",
-"repo": "insightlab-CG-3DV/GSPure",
 "stars": 3
 },
 {
@@ -1175,7 +1188,7 @@
 "category": "llm_text",
 "primary": "cs.CR",
 "repo": "ml-postech/LLM-Watermark-Evasion-via-Bias-Inversion",
-"stars": 22
+"stars": 23
 },
 {
 "arxiv": "2509.21057",
@@ -1778,18 +1791,6 @@
 "stars": 9
 },
 {
-"arxiv": "2503.21824",
-"title": "Protecting Your Video Content: Disrupting Automated Video-based LLM Annotations",
-"authors": "Haitong Liu, Kuofeng Gao, Yang Bai et al.",
-"date": "2025-03-26",
-"code": "https://github.com/ttthhl/Protecting_Your_Video_Content",
-"code_source": "abstract",
-"category": "video",
-"primary": "cs.CV",
-"repo": "ttthhl/Protecting_Your_Video_Content",
-"stars": 2
-},
-{
 "arxiv": "2503.20802",
 "title": "CEFW: A Comprehensive Evaluation Framework for Watermark in Large Language Models",
 "authors": "Shuhao Zhang, Bo Cheng, Jiale Han et al.",
@@ -1850,18 +1851,6 @@
 "stars": 0
 },
 {
-"arxiv": "2502.19125",
-"title": "The NeRF Signature: Codebook-Aided Watermarking for Neural Radiance Fields",
-"authors": "Ziyuan Luo, Anderson Rocha, Boxin Shi et al.",
-"date": "2025-02-26",
-"code": "https://github.com/luo-ziyuan/NeRF_Signature",
-"code_source": "abstract",
-"category": "3d",
-"primary": "cs.CV",
-"repo": "luo-ziyuan/NeRF_Signature",
-"stars": 19
-},
-{
 "arxiv": "2502.18851",
 "title": "Marking Code Without Breaking It: Code Watermarking for Detecting LLM-Generated Code",
 "authors": "Jungin Kim, Shinwoo Park, Yo-Sub Han",
@@ -1884,6 +1873,19 @@
 "primary": "cs.LG",
 "repo": "Prog-Jacob/watermarking-eeg-models",
 "stars": 3
+},
+{
+"arxiv": "2403.17983",
+"title": "Is The Watermarking Of LLM-Generated Code Robust?",
+"authors": "Tarun Suresh, Shubham Ugare, Gagandeep Singh et al.",
+"date": "2024-03-24",
+"code": "https://github.com/uiuc-arc/llm-code-watermark",
+"code_source": "arxiv_hist+abstract",
+"category": "llm_text",
+"primary": "cs.CR",
+"discovery": "classic",
+"repo": "uiuc-arc/llm-code-watermark",
+"stars": 20
 }
 ]
 }

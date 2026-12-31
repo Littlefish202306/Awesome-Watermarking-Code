@@ -857,7 +857,7 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": 1288,
+"stars": 1289,
 "pushed_at": "2026-12-12",
 "license": "Apache-2.0",
 "archived": false
@@ -1333,10 +1333,10 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": null,
-"pushed_at": null,
-"license": null,
-"archived": null
+"stars": 36,
+"pushed_at": "2024-08-10",
+"license": "MIT",
+"archived": false
 },
 {
 "title": "HiDDeN: Hiding Data With Deep Networks",
@@ -1597,7 +1597,7 @@
 "John Collomosse"
 ],
 "date": "2023-11-30",
-"stars": 209,
+"stars": 208,
 "pushed_at": "2026-11-11",
 "license": "NOASSERTION",
 "archived": false
@@ -1834,7 +1834,7 @@
 "Urs Hengartner"
 ],
 "date": "2024-05-14",
-"stars": 322,
+"stars": 323,
 "pushed_at": "2025-12-29",
 "license": "NOASSERTION",
 "archived": false
@@ -1933,10 +1933,10 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": null,
-"pushed_at": null,
+"stars": 15,
+"pushed_at": "2026-03-30",
 "license": null,
-"archived": null
+"archived": false
 },
 {
 "title": "Watermark Vaccine: Adversarial Attacks to Prevent Watermark Removal",
@@ -1962,10 +1962,10 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": null,
-"pushed_at": null,
+"stars": 45,
+"pushed_at": "2022-10-01",
 "license": null,
-"archived": null
+"archived": false
 },
 {
 "title": "Artificial Fingerprinting for Generative Models: Rooting Deepfake Attribution in Training Data",
@@ -2098,7 +2098,7 @@
 "Min Lin"
 ],
 "date": "2023-03-17",
-"stars": 156,
+"stars": 155,
 "pushed_at": "2026-11-01",
 "license": "MIT",
 "archived": false
@@ -2545,6 +2545,72 @@
 "archived": false
 },
 {
+"title": "SleeperMark: Towards Robust Watermark against Fine-Tuning Text-to-image Diffusion Models",
+"year": 2024,
+"venue": "CVPR",
+"category": "generative",
+"type": "Fine-tuning / in-generation",
+"paper": "https://arxiv.org/abs/2412.04852",
+"arxiv": "2412.04852",
+"code": "https://github.com/taco-group/SleeperMark",
+"repo": "taco-group/SleeperMark",
+"official": true,
+"framework": "PyTorch",
+"tags": [
+"auto-curated"
+],
+"note": "",
+"weights": null,
+"weights_cn": null,
+"demo": null,
+"repro": null,
+"authors": [
+"Zilan Wang",
+"Junfeng Guo",
+"Jiacheng Zhu",
+"Yiming Li",
+"Heng Huang",
+"Muhao Chen"
+],
+"date": "2024-12-06",
+"stars": 39,
+"pushed_at": "2025-05-26",
+"license": "Apache-2.0",
+"archived": false
+},
+{
+"title": "Mirror Diffusion Models for Constrained and Watermarked Generation",
+"year": 2023,
+"venue": "NeurIPS",
+"category": "generative",
+"type": "Diffusion / generative",
+"paper": "https://arxiv.org/abs/2310.01236",
+"arxiv": "2310.01236",
+"code": "https://github.com/ghliu/mdm",
+"repo": "ghliu/mdm",
+"official": true,
+"framework": "PyTorch",
+"tags": [
+"auto-curated"
+],
+"note": "",
+"weights": null,
+"weights_cn": null,
+"demo": null,
+"repro": null,
+"authors": [
+"Guan-Horng Liu",
+"Tianrong Chen",
+"Evangelos A. Theodorou",
+"Molei Tao"
+],
+"date": "2023-10-02",
+"stars": 32,
+"pushed_at": "2023-12-01",
+"license": "Apache-2.0",
+"archived": false
+},
+{
 "title": "Proactive Detection of Voice Cloning with Localized Watermarking",
 "year": 2024,
 "venue": "ICML",
@@ -2575,8 +2641,8 @@
 "Hady Elsahar"
 ],
 "date": "2024-01-30",
-"stars": 820,
-"pushed_at": "2026-12-29",
+"stars": 822,
+"pushed_at": "2026-12-30",
 "license": "MIT",
 "archived": false
 },
@@ -2610,7 +2676,7 @@
 "Furu Wei"
 ],
 "date": "2023-08-24",
-"stars": 324,
+"stars": 323,
 "pushed_at": "2024-01-07",
 "license": "MIT",
 "archived": false
@@ -2717,6 +2783,38 @@
 "archived": false
 },
 {
+"title": "IDEAW: Robust Neural Audio Watermarking with Invertible Dual-Embedding",
+"year": 2024,
+"venue": "EMNLP",
+"category": "audio",
+"type": "Audio watermarking",
+"paper": "https://arxiv.org/abs/2409.19627",
+"arxiv": "2409.19627",
+"code": "https://github.com/PecholaL/IDEAW",
+"repo": "PecholaL/IDEAW",
+"official": true,
+"framework": "PyTorch",
+"tags": [
+"auto-curated"
+],
+"note": "",
+"weights": null,
+"weights_cn": null,
+"demo": null,
+"repro": null,
+"authors": [
+"Pengcheng Li",
+"Xulong Zhang",
+"Jing Xiao",
+"Jianzong Wang"
+],
+"date": "2024-09-29",
+"stars": 32,
+"pushed_at": "2024-11-11",
+"license": "Apache-2.0",
+"archived": false
+},
+{
 "title": "Robust Invisible Video Watermarking with Attention",
 "year": 2019,
 "venue": "arXiv",
@@ -2778,7 +2876,7 @@
 "Alexandre Mourachko"
 ],
 "date": "2024-12-12",
-"stars": 842,
+"stars": 844,
 "pushed_at": "2026-11-10",
 "license": "MIT",
 "archived": false
@@ -3314,10 +3412,10 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": null,
-"pushed_at": null,
-"license": null,
-"archived": null
+"stars": 19,
+"pushed_at": "2023-07-27",
+"license": "MIT",
+"archived": false
 },
 {
 "title": "StegaNeRF: Embedding Invisible Information within Neural Radiance Fields",
@@ -4074,7 +4172,7 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": 1995,
+"stars": 1994,
 "pushed_at": "2023-09-23",
 "license": "MIT",
 "archived": false
@@ -4104,7 +4202,7 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": 14943,
+"stars": 14945,
 "pushed_at": "2026-03-25",
 "license": "MIT",
 "archived": false
