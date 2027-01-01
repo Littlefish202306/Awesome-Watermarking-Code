@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "repo": "Littlefish202306/Awesome-Watermarking-Code",
 "categories": {
 "llm_text": {
@@ -1331,8 +1331,13 @@
 "weights_cn": null,
 "demo": null,
 "repro": null,
-"authors": [],
-"date": "",
+"authors": [
+"Hongwei Yao",
+"Jian Lou",
+"Kui Ren",
+"Zhan Qin"
+],
+"date": "2023-08-05",
 "stars": 36,
 "pushed_at": "2024-08-10",
 "license": "MIT",
@@ -1398,7 +1403,7 @@
 "Ren Ng"
 ],
 "date": "2019-04-10",
-"stars": 894,
+"stars": 895,
 "pushed_at": "2023-12-08",
 "license": "MIT",
 "archived": false
@@ -1931,8 +1936,14 @@
 "weights_cn": null,
 "demo": null,
 "repro": null,
-"authors": [],
-"date": "",
+"authors": [
+"Tianyi Wang",
+"Mengxiao Huang",
+"Harry Cheng",
+"Xiao Zhang",
+"Zhiqi Shen"
+],
+"date": "2024-11-26",
 "stars": 15,
 "pushed_at": "2026-03-30",
 "license": null,
@@ -1960,8 +1971,15 @@
 "weights_cn": null,
 "demo": null,
 "repro": null,
-"authors": [],
-"date": "",
+"authors": [
+"Xinwei Liu",
+"Jian Liu",
+"Yang Bai",
+"Jindong Gu",
+"Tao Chen",
+"Xiaojun Jia"
+],
+"date": "2022-07-17",
 "stars": 45,
 "pushed_at": "2022-10-01",
 "license": null,
@@ -2676,7 +2694,7 @@
 "Furu Wei"
 ],
 "date": "2023-08-24",
-"stars": 323,
+"stars": 324,
 "pushed_at": "2024-01-07",
 "license": "MIT",
 "archived": false
@@ -3726,7 +3744,7 @@
 "Xiaohua Xie"
 ],
 "date": "2024-11-29",
-"stars": 56,
+"stars": 55,
 "pushed_at": "2025-08-01",
 "license": null,
 "archived": false
@@ -4172,7 +4190,7 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": 1994,
+"stars": 1995,
 "pushed_at": "2023-09-23",
 "license": "MIT",
 "archived": false
@@ -4202,7 +4220,7 @@
 "repro": null,
 "authors": [],
 "date": "",
-"stars": 14945,
+"stars": 14949,
 "pushed_at": "2026-03-25",
 "license": "MIT",
 "archived": false

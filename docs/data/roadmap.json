@@ -179,7 +179,7 @@
 "repo": "tancik/StegaStamp",
 "category": "image",
 "stage": "core",
-"stars": 894,
+"stars": 895,
 "zh": "走向物理世界：打印—拍摄鲁棒的隐写。",
 "en": "Into the physical world: print-and-photograph robust hiding."
 },
@@ -416,7 +416,7 @@
 "repo": "wavmark/wavmark",
 "category": "audio",
 "stage": "foundation",
-"stars": 323,
+"stars": 324,
 "zh": "可逆网络的音频水印，pip 即可用。",
 "en": "Invertible-network audio watermarking, pip-installable."
 },
@@ -580,7 +580,7 @@
 "repo": "NarcissusEx/GuardSplat",
 "category": "3d",
 "stage": "advanced",
-"stars": 56,
+"stars": 55,
 "zh": "高效鲁棒的 3DGS 水印，适合作为基线。",
 "en": "Efficient, robust 3DGS watermarking — a good baseline."
 },

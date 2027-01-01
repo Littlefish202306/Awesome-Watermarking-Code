@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-31",
+"updated": "2027-01-01",
 "papers": [
 {
 "arxiv": "2612.48677",
@@ -1812,7 +1812,7 @@
 "category": "audio",
 "primary": "cs.CR",
 "repo": "swesterfeld/audiowmark",
-"stars": 608
+"stars": 609
 },
 {
 "arxiv": "2503.12172",

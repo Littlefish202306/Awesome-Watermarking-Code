@@ -19,7 +19,7 @@
 
 **English** | [简体中文](README_zh.md)
 
-**123** curated papers with code (**121** repositories) · **157** auto-tracked recent papers · last updated 2026-12-31
+**123** curated papers with code (**121** repositories) · **157** auto-tracked recent papers · last updated 2027-01-01
 
 </div>
 
@@ -405,7 +405,7 @@ mindmap
 
 | Year | Venue | Paper | Code | Stars | Framework | Notes |
 |:---:|:---:|---|---|:---:|:---:|---|
-| 2024 | IEEE S&P | [PromptCARE: Prompt Copyright Protection by Watermark Injection and Verification](https://arxiv.org/abs/2308.02816) | [grasses/PromptCARE](https://github.com/grasses/PromptCARE) | ![stars](https://img.shields.io/github/stars/grasses/PromptCARE?style=social&label=) | PyTorch | PromptCARE, prompt copyright, 隐者联盟 |
+| 2024 | IEEE S&P | [PromptCARE: Prompt Copyright Protection by Watermark Injection and Verification](https://arxiv.org/abs/2308.02816)<br><sub>Yao et al.</sub> | [grasses/PromptCARE](https://github.com/grasses/PromptCARE) | ![stars](https://img.shields.io/github/stars/grasses/PromptCARE?style=social&label=) | PyTorch | PromptCARE, prompt copyright, 隐者联盟 |
 
 ### Attack
 
@@ -446,9 +446,9 @@ mindmap
 | Year | Venue | Paper | Code | Stars | Framework | Notes |
 |:---:|:---:|---|---|:---:|:---:|---|
 | 2024 | CVPR | [EditGuard: Versatile Image Watermarking for Tamper Localization and Copyright Protection](https://arxiv.org/abs/2312.08883)<br><sub>Zhang et al.</sub> | [xuanyuzhang21/EditGuard](https://github.com/xuanyuzhang21/EditGuard) | ![stars](https://img.shields.io/github/stars/xuanyuzhang21/EditGuard?style=social&label=) | PyTorch | tamper localization |
-| 2024 | ACM MM | [LampMark: Proactive Deepfake Detection via Training-Free Landmark Perceptual Watermarks](https://arxiv.org/abs/2411.17209) | [wangty1/LampMark](https://github.com/wangty1/LampMark) | ![stars](https://img.shields.io/github/stars/wangty1/LampMark?style=social&label=) | PyTorch | deepfake, training-free, landmark, 隐者联盟 |
+| 2024 | ACM MM | [LampMark: Proactive Deepfake Detection via Training-Free Landmark Perceptual Watermarks](https://arxiv.org/abs/2411.17209)<br><sub>Wang et al.</sub> | [wangty1/LampMark](https://github.com/wangty1/LampMark) | ![stars](https://img.shields.io/github/stars/wangty1/LampMark?style=social&label=) | PyTorch | deepfake, training-free, landmark, 隐者联盟 |
 | 2023 | ACM MM | [SepMark: Deep Separable Watermarking for Unified Source Tracing and Deepfake Detection](https://arxiv.org/abs/2305.06321)<br><sub>Wu et al.</sub> | [sh1newu/SepMark](https://github.com/sh1newu/SepMark) | ![stars](https://img.shields.io/github/stars/sh1newu/SepMark?style=social&label=) | PyTorch | deepfake, semi-fragile |
-| 2022 | ECCV | [Watermark Vaccine: Adversarial Attacks to Prevent Watermark Removal](https://arxiv.org/abs/2207.08178) | [thinwayliu/Watermark-Vaccine](https://github.com/thinwayliu/Watermark-Vaccine) | ![stars](https://img.shields.io/github/stars/thinwayliu/Watermark-Vaccine?style=social&label=) | PyTorch | watermark protection, adversarial, 隐者联盟 |
+| 2022 | ECCV | [Watermark Vaccine: Adversarial Attacks to Prevent Watermark Removal](https://arxiv.org/abs/2207.08178)<br><sub>Liu et al.</sub> | [thinwayliu/Watermark-Vaccine](https://github.com/thinwayliu/Watermark-Vaccine) | ![stars](https://img.shields.io/github/stars/thinwayliu/Watermark-Vaccine?style=social&label=) | PyTorch | watermark protection, adversarial, 隐者联盟 |
 
 ### Attack
 
