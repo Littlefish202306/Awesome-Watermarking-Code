@@ -73,7 +73,7 @@ See [docs/REPRODUCTION.md](docs/REPRODUCTION.md) for environment tips and common
 ## ⏰ Upcoming deadlines
 
 > Conferences where watermarking papers get published (selected from the venues of the curated papers, plus key Chinese venues).
-> Synced weekly from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · last sync 2026-12-31 · days counted at build time.
+> Synced weekly from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · last sync 2027-01-01 · days counted at build time.
 > **Live countdown, CCF filters and calendar export on the [website](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar).** Always double-check the official CFP.
 
 | Conference | CCF | Area | Deadline (AoE) | Beijing time | Days left | Conference date | WM papers here |
