@@ -19,7 +19,7 @@
 
 **English** | [简体中文](README_zh.md)
 
-**123** curated papers with code (**121** repositories) · **157** auto-tracked recent papers · last updated 2027-01-01
+**123** curated papers with code (**121** repositories) · **157** auto-tracked recent papers · last updated 2027-01-02
 
 </div>
 
@@ -73,23 +73,23 @@ See [docs/REPRODUCTION.md](docs/REPRODUCTION.md) for environment tips and common
 ## ⏰ Upcoming deadlines
 
 > Conferences where watermarking papers get published (selected from the venues of the curated papers, plus key Chinese venues).
-> Synced weekly from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · last sync 2027-01-01 · days counted at build time.
+> Synced weekly from [ccf-deadlines](https://github.com/ccfddl/ccf-deadlines) · last sync 2027-01-02 · days counted at build time.
 > **Live countdown, CCF filters and calendar export on the [website](https://littlefish202306.github.io/Awesome-Watermarking-Code/#radar).** Always double-check the official CFP.
 
 | Conference | CCF | Area | Deadline (AoE) | Beijing time | Days left | Conference date | WM papers here |
 |---|:-:|:-:|:-:|:-:|:-:|---|:-:|
-| [**ACL 2027**](https://2027.aclweb.org/) | A | NLP | 2027-01-04 23:59 (paper) | 2027-01-05 19:59 | **3** | August 20-22, 2027 · Kyoto, Japan | 9 |
-| [**IJCAI 2027**](https://2027.ijcai.org/) | B | ML / AI | 2027-01-04 23:59 (abstract) | 2027-01-05 19:59 | **3** | August 7-13, 2027 · Kyoto, Japan | – |
-| [**ICME 2027**](https://2027.ieeeicme.org/) | B | Multimedia & Signal | 2027-01-10 23:59 (paper) | 2027-01-11 19:59 | **9** | July 13-17, 2027 · Xiamen, China | – |
-| [**CCS 2027**](https://www.sigsac.org/ccs/CCS2027/) | A | Security | 2027-01-11 23:59 (abstract) | 2027-01-12 19:59 | **10** | October 11-15, 2027 · Atlanta, USA | – |
-| [**ICML 2027**](https://icml.cc/Conferences/2027) | A | ML / AI | 2027-01-14 23:59 (abstract) | 2027-01-15 19:59 | **13** | August 2-4, 2027 · Riocentro, Rio de Janeiro, Brazil | 9 |
-| [**USENIX Security 2027**](https://www.usenix.org/conference/usenixsecurity27) | A | Security | 2027-01-19 23:59 (abstract) | 2027-01-20 19:59 | **18** | August 11-13, 2027 · Denver, CO, USA | 3 |
-| [**ICMR 2027**](https://www.icmr2027.org/) | B | Multimedia & Signal | 2027-01-31 23:59 (paper) | 2027-02-01 19:59 | **30** | June 7-10, 2027 · Singapore | 1 |
-| [**InterSpeech 2027**](https://interspeech2027.org/) | B | Multimedia & Signal | 2027-02-09 23:59 (paper) | 2027-02-10 19:59 | **39** | August 29 - September 2, 2027 · São Paulo, Brazil | 1 |
-| [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027) | A | Computer Vision | 2027-03-04 23:59 (abstract) | 2027-03-05 19:59 | **62** | October 5-7, 2027 · Hong Kong, China | 5 |
-| [**ICIP 2027**](https://2027.ieeeicip.org/) | C | Multimedia & Signal | 2027-03-31 23:59 (paper) | 2027-04-01 19:59 | **89** | November 29-December 3, 2027 · Singapore | – |
-| [**EMNLP 2027**](https://2027.emnlp.org/) | B | NLP | 2027-04-05 23:59 (paper) | 2027-04-06 19:59 | **94** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 5 |
-| [**PRCV 2027**](https://www.prcv.cn/) 🇨🇳 | C | Computer Vision | 2027-06-10 03:59 (paper) | 2027-06-10 23:59 | **159** | October 15-17, 2027 · Dunhuang, China | – |
+| [**ACL 2027**](https://2027.aclweb.org/) | A | NLP | 2027-01-04 23:59 (paper) | 2027-01-05 19:59 | **2** | August 20-22, 2027 · Kyoto, Japan | 9 |
+| [**IJCAI 2027**](https://2027.ijcai.org/) | B | ML / AI | 2027-01-04 23:59 (abstract) | 2027-01-05 19:59 | **2** | August 7-13, 2027 · Kyoto, Japan | – |
+| [**ICME 2027**](https://2027.ieeeicme.org/) | B | Multimedia & Signal | 2027-01-10 23:59 (paper) | 2027-01-11 19:59 | **8** | July 13-17, 2027 · Xiamen, China | – |
+| [**CCS 2027**](https://www.sigsac.org/ccs/CCS2027/) | A | Security | 2027-01-11 23:59 (abstract) | 2027-01-12 19:59 | **9** | October 11-15, 2027 · Atlanta, USA | – |
+| [**ICML 2027**](https://icml.cc/Conferences/2027) | A | ML / AI | 2027-01-14 23:59 (abstract) | 2027-01-15 19:59 | **12** | August 2-4, 2027 · Riocentro, Rio de Janeiro, Brazil | 9 |
+| [**USENIX Security 2027**](https://www.usenix.org/conference/usenixsecurity27) | A | Security | 2027-01-19 23:59 (abstract) | 2027-01-20 19:59 | **17** | August 11-13, 2027 · Denver, CO, USA | 3 |
+| [**ICMR 2027**](https://www.icmr2027.org/) | B | Multimedia & Signal | 2027-01-31 23:59 (paper) | 2027-02-01 19:59 | **29** | June 7-10, 2027 · Singapore | 1 |
+| [**InterSpeech 2027**](https://interspeech2027.org/) | B | Multimedia & Signal | 2027-02-09 23:59 (paper) | 2027-02-10 19:59 | **38** | August 29 - September 2, 2027 · São Paulo, Brazil | 1 |
+| [**ICCV 2027**](https://iccv.thecvf.com/Conferences/2027) | A | Computer Vision | 2027-03-04 23:59 (abstract) | 2027-03-05 19:59 | **61** | October 5-7, 2027 · Hong Kong, China | 5 |
+| [**ICIP 2027**](https://2027.ieeeicip.org/) | C | Multimedia & Signal | 2027-03-31 23:59 (paper) | 2027-04-01 19:59 | **88** | November 29-December 3, 2027 · Singapore | – |
+| [**EMNLP 2027**](https://2027.emnlp.org/) | B | NLP | 2027-04-05 23:59 (paper) | 2027-04-06 19:59 | **93** | November 2-7, 2027 · Barceló Maya Riviera, Mexico | 5 |
+| [**PRCV 2027**](https://www.prcv.cn/) 🇨🇳 | C | Computer Vision | 2027-06-10 03:59 (paper) | 2027-06-10 23:59 | **158** | October 15-17, 2027 · Dunhuang, China | – |
 
 ## 🧭 Reading roadmaps
 
